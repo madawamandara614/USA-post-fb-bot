@@ -1,20 +1,20 @@
 {
-  "niche": "Heritage Quilting & Rustic Charm",
+  "niche": "Porch vs Sunroom Comforts",
   "style": "split",
-  "banner_text": "TRADITIONAL OR MINIMAL?",
-  "caption": "Are you team intricate heirloom patterns or clean, modern rustic lines? Pick your favorite aesthetic for autumn fiber arts in the comments! \ud83c\udf42\n\n#QuiltLovers #HandmadeLiving #FallCrafts #CozyHome #AmericanMade #TextileArt",
+  "banner_text": "PORCH OR SUNROOM?",
+  "caption": "Both soak up the autumn vibes, but which one wins your heart for a cozy evening? 1. Breezy open porch with a fan. 2. Enclosed sunroom with full views. Tell us in the comments! \ud83c\udf42\u2615\n\n#FallVibes #AmericanHome #CozySeason #HomeDecor #AutumnLife #ThisOrThat",
   "hashtags": [
-    "#QuiltLovers",
-    "#HandmadeLiving",
-    "#FallCrafts",
-    "#CozyHome",
-    "#AmericanMade",
-    "#TextileArt"
+    "#FallVibes",
+    "#AmericanHome",
+    "#CozySeason",
+    "#HomeDecor",
+    "#AutumnLife",
+    "#ThisOrThat"
   ],
-  "first_comment": "Which fabric color palette do you prefer for your next project?",
-  "image_prompt_1": "A close-up of a traditional patchwork quilt with intricate geometric star patterns made from rich reds, oranges, and purples, draped over a rustic wooden rocking chair in a sunlit farmhouse living room, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "A minimalist modern quilt with bold color blocks in sage green, cream, and charcoal, hanging neatly on a white modern fence in a minimalist backyard with crisp fall air, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Side-by-side comparison of a traditional geometric autumn quilt versus a modern minimalist color-block quilt",
+  "first_comment": "Do you prefer the fresh air or the protection from the chill? Let me know below!",
+  "image_prompt_1": "Split-screen left side: A rustic wooden front porch in rural Vermont during peak autumn foliage, featuring a traditional wooden swing, a stack of colorful throw pillows, and a steaming mug of cider on a small side table, surrounded by vibrant red and orange maple leaves, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "Split-screen right side: A bright enclosed sunroom in the Pacific Northwest with floor-to-ceiling windows overlooking a misty forest, featuring a modern sectional sofa, a knitted blanket, and a cat sleeping on a cushion, warm interior lighting contrasting with the cool outdoor autumn tones, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Comparison of a rustic outdoor porch swing and an enclosed indoor sunroom, both decorated for autumn comfort.",
   "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261129_050134.jpg"
+  "image_path": "generated_fb_posts/fb_viral_20261129_220352.jpg"
 }
