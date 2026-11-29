@@ -1,20 +1,20 @@
 {
-  "niche": "Classic American Diner Breakfasts",
+  "niche": "Heritage Quilting & Rustic Charm",
   "style": "split",
-  "banner_text": "WHICH ONE IS YOUR GO-TO?",
-  "caption": "Nothing beats waking up on a crisp fall morning and heading to the local diner for a hearty breakfast. Are you ordering the classic buttery pancakes or going all-in on the loaded hashbrown skillet? \ud83e\udd5e\ud83c\udf73\n\n#DinerBreakfast #WeekendVibes #ComfortFood #AmericanEats #MorningFuel #FallVibes",
+  "banner_text": "TRADITIONAL OR MINIMAL?",
+  "caption": "Are you team intricate heirloom patterns or clean, modern rustic lines? Pick your favorite aesthetic for autumn fiber arts in the comments! \ud83c\udf42\n\n#QuiltLovers #HandmadeLiving #FallCrafts #CozyHome #AmericanMade #TextileArt",
   "hashtags": [
-    "#DinerBreakfast",
-    "#WeekendVibes",
-    "#ComfortFood",
-    "#AmericanEats",
-    "#MorningFuel",
-    "#FallVibes"
+    "#QuiltLovers",
+    "#HandmadeLiving",
+    "#FallCrafts",
+    "#CozyHome",
+    "#AmericanMade",
+    "#TextileArt"
   ],
-  "first_comment": "Are you adding hot sauce or sticking to maple syrup? Let's settle the debate!",
-  "image_prompt_1": "Split-screen view showing a stack of golden buttermilk pancakes dripping with maple syrup and melting butter on a red checkered diner table, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "Split-screen view showing a sizzling cast iron skillet of crispy hashbrowns, fried eggs, and bacon on a vintage diner counter, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Side by side comparison of fluffy pancakes and a loaded breakfast skillet in a cozy American diner.",
-  "ai_source": "gemini:gemini-3.5-flash-lite",
-  "image_path": "generated_fb_posts/fb_viral_20261129_043136.jpg"
+  "first_comment": "Which fabric color palette do you prefer for your next project?",
+  "image_prompt_1": "A close-up of a traditional patchwork quilt with intricate geometric star patterns made from rich reds, oranges, and purples, draped over a rustic wooden rocking chair in a sunlit farmhouse living room, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "A minimalist modern quilt with bold color blocks in sage green, cream, and charcoal, hanging neatly on a white modern fence in a minimalist backyard with crisp fall air, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Side-by-side comparison of a traditional geometric autumn quilt versus a modern minimalist color-block quilt",
+  "ai_source": "groq:qwen/qwen3.8-27b",
+  "image_path": "generated_fb_posts/fb_viral_20261129_050134.jpg"
 }
