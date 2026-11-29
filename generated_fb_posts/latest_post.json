@@ -1,20 +1,20 @@
 {
-  "niche": "Vintage Truck Autumn Markets",
+  "niche": "Classic American Diner Breakfasts",
   "style": "split",
-  "banner_text": "WHICH TRUCK DO YOU DRIVE?",
-  "caption": "Nothing says crisp fall weekend quite like cruising to the local farmers market in a classic American pickup. Are you loading up the bed of a faded cherry red 1965 stepside or a trusty turquoise 1978 farm truck? \ud83c\udf42\n\n#VintageTrucks #FallFoliage #AutumnVibes #FarmersMarket #ClassicTrucks #USALife",
+  "banner_text": "WHICH ONE IS YOUR GO-TO?",
+  "caption": "Nothing beats waking up on a crisp fall morning and heading to the local diner for a hearty breakfast. Are you ordering the classic buttery pancakes or going all-in on the loaded hashbrown skillet? \ud83e\udd5e\ud83c\udf73\n\n#DinerBreakfast #WeekendVibes #ComfortFood #AmericanEats #MorningFuel #FallVibes",
   "hashtags": [
-    "#VintageTrucks",
-    "#FallFoliage",
-    "#AutumnVibes",
-    "#FarmersMarket",
-    "#ClassicTrucks",
-    "#USALife"
+    "#DinerBreakfast",
+    "#WeekendVibes",
+    "#ComfortFood",
+    "#AmericanEats",
+    "#MorningFuel",
+    "#FallVibes"
   ],
-  "first_comment": "Are you Team Cherry Red or Team Turquoise for your autumn apple picking trip?",
-  "image_prompt_1": "A restored cherry red 1965 vintage American pickup truck parked on a New England country road filled with bright orange fall leaves, the truck bed filled with pumpkins and wooden bushel baskets of apples, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "A vintage turquoise 1978 American pickup truck parked in front of a rustic red barn in Vermont during peak autumn foliage, decorated with cornstalks and mums, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split-screen comparison showing a vintage red pickup truck and a turquoise pickup truck loaded with autumn pumpkins in New England.",
+  "first_comment": "Are you adding hot sauce or sticking to maple syrup? Let's settle the debate!",
+  "image_prompt_1": "Split-screen view showing a stack of golden buttermilk pancakes dripping with maple syrup and melting butter on a red checkered diner table, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "Split-screen view showing a sizzling cast iron skillet of crispy hashbrowns, fried eggs, and bacon on a vintage diner counter, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Side by side comparison of fluffy pancakes and a loaded breakfast skillet in a cozy American diner.",
   "ai_source": "gemini:gemini-3.5-flash-lite",
-  "image_path": "generated_fb_posts/fb_viral_20261129_031841.jpg"
+  "image_path": "generated_fb_posts/fb_viral_20261129_043136.jpg"
 }
