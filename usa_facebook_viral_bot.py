@@ -2,12 +2,14 @@
 """
 USA Viral Facebook Photo Auto-Publisher Bot (100% Free Stack)
 -------------------------------------------------------------
-- Idea, Image Prompts & USA Engagement Captions:
-    1) Google Gemini API (GEMINI_API_KEY — auto-tries gemini-3.8-flash / 3.6-flash / 3.5-flash-lite
+- Diverse USA Trending Ideas & Viral Hashtags:
+    1) Seasonal USA Trend Engine (auto-detects current US season + optional live Google Trends US RSS)
+       combined with 20+ diverse American lifestyle viral niches (never repeats recent topics!)
+    2) Google Gemini API (GEMINI_API_KEY — auto-tries gemini-3.8-flash / 3.6-flash / 3.5-flash-lite
        + automatic model discovery & comma-separated key rotation)
-    2) Groq API fallback (GROQ_API_KEY — auto-tries openai/gpt-oss-120b / openai/gpt-oss-20b
-       + automatic model discovery)
-    3) Built-in Dynamic USA Viral Combinatorial Generator (zero-failure fallback)
+    3) Groq API fallback (GROQ_API_KEY — auto-tries openai/gpt-oss-120b / openai/gpt-oss-20b /
+       qwen/qwen3.8-27b + automatic model discovery)
+    4) Automatic 5–7 viral USA hashtags appended cleanly to every Facebook caption
 - Image Generation:
     Cloudflare Workers AI (@cf/black-forest-labs/flux-1-schnell, 10,000 free neurons/day)
     + Pillow Studio Compositor for crisp 1080x1350 (4:5) "This or That (1 vs 2)"
@@ -30,6 +32,7 @@ import os
 import random
 import re
 import sys
+import xml.etree.ElementTree as ET
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
@@ -53,187 +56,224 @@ DEFAULT_GROQ_MODELS = [
 ]
 GROQ_CHAT_URL = "https://api.groq.com/openai/v1/chat/completions"
 GROQ_MODELS_URL = "https://api.groq.com/openai/v1/models"
+GOOGLE_TRENDS_US_RSS = "https://trends.google.com/trending/rss?geo=US"
 
 # ---------------------------------------------------------------------------
-# High-Engagement USA Facebook Niche Pools (Adults 30+ USA Lifestyle Focus)
+# Diverse USA Viral Niche & Trend Pools (20+ High-Reach American Categories)
 # ---------------------------------------------------------------------------
-USA_SPLIT_NICHES: list[dict[str, Any]] = [
+USA_TREND_ANGLES: list[dict[str, Any]] = [
     {
         "niche": "Mountain Cabin vs Lakefront",
         "banner": "WHICH ONE ARE YOU PICKING?",
-        "scene_1": (
-            "cozy rustic wooden cabin porch in the Great Smoky Mountains during autumn golden hour, "
-            "warm glowing string lights, two wooden rocking chairs with plaid blankets, steaming coffee mugs, "
-            "pumpkins on wooden steps, vibrant red and orange fall foliage"
-        ),
-        "scene_2": (
-            "peaceful American lakefront wooden deck at sunset, two classic Adirondack chairs with cozy cushions, "
-            "glowing round stone fire pit, warm lanterns, glassy calm lake reflecting pink and amber sunset sky framed by pine trees"
-        ),
+        "scene_1": "cozy rustic wooden cabin porch in the Great Smoky Mountains during golden hour, warm string lights, rocking chairs with plaid blankets, steaming coffee mugs, misty mountain view",
+        "scene_2": "peaceful American lakefront wooden deck at sunset, two classic Adirondack chairs with cozy cushions, glowing stone fire pit, warm lanterns, glassy calm lake framed by pine trees",
         "caption_hook": "Your weekend just opened up—no phone service, just peace and quiet. Are you picking the mountain cabin porch (1) or the lakefront fire pit (2)? Drop your number below!",
         "first_comment": "Honest question—are you bringing coffee or s'mores to your pick? ☕🔥",
+        "hashtags": ["CabinLife", "LakeHouse", "MountainLiving", "CozyVibes", "WeekendGetaway", "ThisOrThat"],
     },
     {
-        "niche": "Backyard Patio vs Garden Oasis",
+        "niche": "Backyard Patio vs Vegetable Garden",
         "banner": "DREAM BACKYARD: 1 OR 2?",
-        "scene_1": (
-            "inviting American suburban backyard stone patio at twilight, wooden pergola draped in warm fairy lights, "
-            "cozy outdoor sectional sofa around a crackling stone fire pit, potted hydrangeas, lush green lawn"
-        ),
-        "scene_2": (
-            "charming sun-drenched American backyard vegetable garden with cedar raised garden beds bursting with ripe red tomatoes, "
-            "marigolds, gravel pathways, wooden garden arch covered in climbing roses, warm morning sunlight"
-        ),
+        "scene_1": "inviting American suburban backyard stone patio at twilight, wooden pergola draped in warm fairy lights, cozy outdoor sectional around a stone fire pit, lush green lawn",
+        "scene_2": "sun-drenched American backyard vegetable garden with cedar raised garden beds bursting with ripe red tomatoes, marigolds, pea gravel paths, wooden garden arch with climbing roses",
         "caption_hook": "If you could wake up to one of these backyards tomorrow morning, which one wins—1 or 2? Let us know in the comments!",
         "first_comment": "Number 2 with fresh tomatoes right off the vine is hard to beat—what about you?",
+        "hashtags": ["BackyardGoals", "GardeningLife", "PatioDesign", "HomeAndGarden", "OutdoorLiving", "ThisOrThat"],
     },
     {
         "niche": "Classic American Muscle Cars",
         "banner": "WHICH CLASSIC ARE YOU DRIVING?",
-        "scene_1": (
-            "restored 1969 cherry red Ford Mustang Fastback parked on a scenic American country highway at sunset, "
-            "gleaming chrome bumpers, warm golden hour reflections on glossy paint, classic Americana vibe"
-        ),
-        "scene_2": (
-            "restored 1970 midnight blue Chevrolet Chevelle SS with white racing stripes parked outside a vintage "
-            "American roadside diner at dusk, glowing neon lights reflected on polished hood, crisp automotive photography"
-        ),
+        "scene_1": "restored 1969 cherry red Ford Mustang Fastback parked on a scenic American country highway at sunset, gleaming chrome bumpers, golden hour reflections",
+        "scene_2": "restored 1970 midnight blue Chevrolet Chevelle SS with white racing stripes parked outside a vintage American roadside diner at dusk, glowing neon lights reflected on polished hood",
         "caption_hook": "You get the keys to one for a Sunday cross-country drive—no traffic, full tank of gas. Are you taking 1 or 2?",
         "first_comment": "Tell us the year and model of the very first car you ever owned! 🚗",
+        "hashtags": ["ClassicCars", "MuscleCars", "AmericanMuscle", "VintageCars", "CarLovers", "ThisOrThat"],
+    },
+    {
+        "niche": "Vintage American Pickup Trucks",
+        "banner": "OLD SCHOOL TRUCKS: 1 OR 2?",
+        "scene_1": "restored 1956 turquoise Ford F-100 pickup truck with wooden bed parked beside a red country barn in Texas at golden hour",
+        "scene_2": "restored 1972 two-tone cream and burnt orange Chevy C10 pickup truck parked along a tree-lined rural autumn road in Tennessee",
+        "caption_hook": "They really don't build trucks like they used to! Which classic pickup would you park in your driveway—1 or 2?",
+        "first_comment": "Ford, Chevy, or Dodge—which team are you on? 🛻",
+        "hashtags": ["ClassicTrucks", "VintageTrucks", "ChevyC10", "FordF100", "CountryLife", "TruckLovers"],
     },
     {
         "niche": "Cozy Farmhouse Kitchens",
         "banner": "WHICH KITCHEN WOULD YOU COOK IN?",
-        "scene_1": (
-            "warm sunlit American country farmhouse kitchen with rustic reclaimed wood island, white apron-front sink, "
-            "hanging copper pots, freshly baked sourdough loaf on cutting board, soft morning light through window"
-        ),
-        "scene_2": (
-            "cozy sage green cottage kitchen with butcher block countertops, vintage brass hardware, open wooden shelves "
-            "with ceramic mugs, cast iron Dutch oven on stove, potted herbs on windowsill, golden afternoon sunlight"
-        ),
+        "scene_1": "sunlit American country farmhouse kitchen with rustic reclaimed wood island, white apron-front sink, hanging copper pots, freshly baked sourdough loaf on cutting board",
+        "scene_2": "cozy sage green cottage kitchen with butcher block countertops, vintage brass hardware, open wooden shelves with ceramic mugs, cast iron Dutch oven on stove",
         "caption_hook": "Sunday morning breakfast is calling! Which kitchen feels more like home to you—1 or 2?",
         "first_comment": "What's the very first meal you're cooking in your dream kitchen? 🍳",
+        "hashtags": ["FarmhouseKitchen", "DreamKitchen", "HomeDecor", "CozyHome", "KitchenInspo", "ThisOrThat"],
     },
     {
-        "niche": "RV Camping Adventures",
+        "niche": "RV & National Park Camping",
         "banner": "PICK YOUR CAMPING SPOT!",
-        "scene_1": (
-            "classic silver Airstream travel trailer parked in a peaceful pine forest clearing in Montana at sunrise, "
-            "warm camp chairs by a small campfire, glowing string lights under awning, misty mountains behind"
-        ),
-        "scene_2": (
-            "cozy American RV camper parked overlooking a dramatic red rock canyon in Utah at golden sunset, "
-            "folding table with dinner set up outside, warm glowing lanterns, endless desert horizon"
-        ),
+        "scene_1": "classic silver Airstream travel trailer parked in a peaceful pine forest clearing in Montana at sunrise, camp chairs by a small campfire, glowing string lights under awning",
+        "scene_2": "cozy American RV camper parked overlooking a dramatic red rock canyon in Utah at golden sunset, camp table set for dinner, glowing lanterns, endless horizon",
         "caption_hook": "Pack the cooler and hit the open road! Are you parking in the Montana pines (1) or the Utah red rocks (2)?",
         "first_comment": "Drop the best state you've ever camped or road-tripped through! 🚐🌲",
+        "hashtags": ["RVLife", "CampingUSA", "RoadTrip", "AirstreamLife", "OutdoorAdventure", "ExploreUSA"],
     },
     {
-        "niche": "Sunday Comfort Food",
+        "niche": "Sunday Comfort Food Feasts",
         "banner": "SUNDAY DINNER: 1 OR 2?",
-        "scene_1": (
-            "overhead rustic wooden table shot of a bubbling cast iron skillet of golden-brown southern fried chicken, "
-            "fluffy buttermilk biscuits, creamy mashed potatoes with gravy, and green beans, warm homey lighting"
-        ),
-        "scene_2": (
-            "cozy rustic dinner table with a rich slow-cooked American beef pot roast with tender carrots, baby potatoes, "
-            "fresh rosemary, and warm crusty sourdough bread on a stoneware platter, steam rising, golden lighting"
-        ),
+        "scene_1": "rustic wooden dinner table with bubbling cast iron skillet of golden southern fried chicken, fluffy buttermilk biscuits, creamy mashed potatoes with gravy, and green beans",
+        "scene_2": "cozy dinner table with rich slow-cooked American beef pot roast with tender carrots, baby potatoes, fresh rosemary, and warm crusty sourdough bread on a stoneware platter",
         "caption_hook": "It's Sunday evening and dinner is hot on the table. Are you grabbing a plate of 1 or 2?",
         "first_comment": "And don't forget—what's for dessert? Apple pie or peach cobbler? 🥧",
+        "hashtags": ["ComfortFood", "SundayDinner", "HomeCooking", "SouthernFood", "FoodLovers", "ThisOrThat"],
     },
     {
-        "niche": "Cozy Living Rooms",
+        "niche": "Backyard BBQ & Smoker Classics",
+        "banner": "BACKYARD BBQ: 1 OR 2?",
+        "scene_1": "thick slices of smoky Texas beef brisket with dark peppery bark on butcher paper alongside pickles, cheddar jalapeno sausage, and cornbread on a picnic table",
+        "scene_2": "glazing racks of slow-smoked sticky barbecue pork ribs on a wooden cutting board with creamy coleslaw, baked beans, and grilled corn on the cob in warm backyard sunlight",
+        "caption_hook": "The smoker has been running since 5 AM and the plate is yours! Are you going brisket (1) or ribs (2)?",
+        "first_comment": "Sweet BBQ sauce, spicy, or dry rub only? 🔥🍖",
+        "hashtags": ["BBQTime", "TexasBBQ", "SmokedBrisket", "BBQRibs", "GrillingSeason", "FoodieUSA"],
+    },
+    {
+        "niche": "Cozy Rainy Day Living Rooms",
         "banner": "RAINY DAY SPOT: 1 OR 2?",
-        "scene_1": (
-            "cozy American cabin living room with floor-to-ceiling stone fireplace glowing with a warm fire, "
-            "plush leather sofa with knit throw blankets, large windows showing rain on pine trees outside"
-        ),
-        "scene_2": (
-            "bright coastal New England sunroom living room with wicker armchairs, soft blue and cream pillows, "
-            "built-in bookshelves, steaming mug of tea on wooden coffee table, gentle rain on panoramic windows"
-        ),
+        "scene_1": "cozy American cabin living room with floor-to-ceiling stone fireplace glowing with a warm fire, plush leather sofa with knit blankets, rain falling on pine trees outside",
+        "scene_2": "bright coastal New England sunroom living room with wicker armchairs, soft blue and cream pillows, built-in bookshelves, steaming mug of tea, gentle rain on panoramic windows",
         "caption_hook": "It's pouring rain outside and you have nowhere to be all day. Are you curling up in 1 or 2?",
         "first_comment": "Book, movie marathon, or afternoon nap—how are you spending the day? 🌧️☕",
+        "hashtags": ["CozyLivingRoom", "RainyDayVibes", "HomeInspo", "FireplaceGoals", "CozyHome", "ThisOrThat"],
     },
     {
         "niche": "Golden Retrievers & Scenic Walks",
         "banner": "BEST MORNING WALK: 1 OR 2?",
-        "scene_1": (
-            "happy golden retriever sitting on a leaf-covered wooden trail in a sunlit New England autumn forest, "
-            "warm golden rays filtering through maple trees, crisp candid pet photography"
-        ),
-        "scene_2": (
-            "joyful golden retriever sitting on a peaceful sandy American beach at sunrise, gentle ocean waves, "
-            "soft pastel pink and gold sky, natural candid photography"
-        ),
-        "caption_hook": "Grab the leash! Would your pup love the autumn forest trail (1) or the sunrise beach walk (2)?",
-        "first_comment": "Drop a photo or the name of your furry best friend below! 🐾",
+        "scene_1": "happy golden retriever sitting on a leaf-covered wooden trail in a sunlit New England forest, warm golden rays filtering through trees, crisp candid pet photography",
+        "scene_2": "joyful golden retriever sitting on a peaceful sandy American beach at sunrise, gentle ocean waves, soft pastel pink and gold sky",
+        "caption_hook": "Grab the leash! Would your pup love the forest trail (1) or the sunrise beach walk (2)?",
+        "first_comment": "Drop the name or breed of your furry best friend below! 🐾",
+        "hashtags": ["GoldenRetriever", "DogLovers", "DogsOfFacebook", "PetLife", "MorningWalk", "CuteDogs"],
     },
     {
         "niche": "Tiny Homes & Off-Grid Retreats",
         "banner": "COULD YOU LIVE HERE? 1 OR 2?",
-        "scene_1": (
-            "charming cedar-sided A-frame tiny cabin nestled in a snowy Colorado pine forest at dusk, "
-            "warm golden light glowing from large triangular front windows, chimney smoke rising into twilight sky"
-        ),
-        "scene_2": (
-            "quaint stone and timber English-style tiny cottage surrounded by blooming wildflowers in a green Virginia valley, "
-            "curved wooden front door, warm lantern by the entrance, golden sunset light"
-        ),
+        "scene_1": "charming cedar-sided A-frame tiny cabin nestled in a snowy Colorado pine forest at dusk, warm golden light glowing from large triangular windows, chimney smoke rising",
+        "scene_2": "quaint stone and timber tiny cottage surrounded by blooming wildflowers in a green Virginia valley, curved wooden front door, warm lantern by the entrance",
         "caption_hook": "Debt-free, peaceful, and surrounded by nature. Which tiny home are you moving into—1 or 2?",
         "first_comment": "Could you really downsize to a tiny home, or do you need more closet space? 😄",
+        "hashtags": ["TinyHome", "OffGridLiving", "AFrameCabin", "SimpleLiving", "DreamCabin", "ThisOrThat"],
     },
     {
         "niche": "80s & 90s American Nostalgia",
         "banner": "WHICH ONE DO YOU MISS MORE?",
-        "scene_1": (
-            "nostalgic 1990s Friday night American living room scene, glowing CRT TV, stack of VHS movie tapes, "
-            "open pepperoni pizza box and soda cans on a wood coffee table, warm cozy lamp lighting"
-        ),
-        "scene_2": (
-            "nostalgic 1980s American summer evening neighborhood street at dusk, kids' BMX bicycles parked on a green front lawn, "
-            "warm streetlights turning on, fireflies glowing, classic golden sunset nostalgia"
-        ),
+        "scene_1": "nostalgic 1990s Friday night American living room, glowing CRT TV, stack of VHS movie tapes, open pepperoni pizza box and soda cans on a wood coffee table, warm lamp lighting",
+        "scene_2": "nostalgic 1980s American summer evening neighborhood street at dusk, kids BMX bicycles parked on a green front lawn, warm streetlights turning on, fireflies glowing",
         "caption_hook": "Take a quick trip back in time—which memory hits closer to home for you, 1 or 2?",
         "first_comment": "Only legends remember rewinding the tape before returning it! 📼",
+        "hashtags": ["90sNostalgia", "80sKids", "ThrowbackVibes", "GoodOldDays", "GenX", "Nostalgia"],
+    },
+    {
+        "niche": "Dream Home Coffee Bars",
+        "banner": "MORNING COFFEE BAR: 1 OR 2?",
+        "scene_1": "cozy rustic farmhouse home coffee station with walnut floating shelves, ceramic mugs, espresso machine, glass jars of beans, warm under-cabinet lighting",
+        "scene_2": "bright sunlit vintage cottage coffee nook by a window with French press, hanging copper mugs, potted trailing pothos plant, fresh croissants on a small plate",
+        "caption_hook": "First cup of the day hits different in the right spot! Which home coffee bar are you choosing—1 or 2?",
+        "first_comment": "Black coffee, cream & sugar, or iced latte all year round? ☕",
+        "hashtags": ["CoffeeBar", "CoffeeLovers", "MorningCoffee", "KitchenDecor", "CozyMornings", "ThisOrThat"],
+    },
+    {
+        "niche": "Woodworking Workshops & Dream Garages",
+        "banner": "DREAM WORKSHOP: 1 OR 2?",
+        "scene_1": "immaculate American backyard woodworking shed with solid oak workbench, neatly organized hand tools on a pegboard wall, warm sunlight streaming through barn windows, wood shavings",
+        "scene_2": "classic American dream two-car garage with checkered floor tiles, vintage tin signs, red rolling tool chest, bright LED shop lights, classic car tucked inside",
+        "caption_hook": "Saturday morning project mode! Would you rather spend all weekend in workshop 1 or garage 2?",
+        "first_comment": "What's the best DIY project you've ever built yourself? 🛠️",
+        "hashtags": ["Woodworking", "DreamGarage", "DIYProjects", "WorkshopGoals", "Craftsmanship", "ThisOrThat"],
+    },
+    {
+        "niche": "Cozy Reading Nooks & Home Libraries",
+        "banner": "DREAM READING NOOK: 1 OR 2?",
+        "scene_1": "built-in wooden window seat reading nook surrounded by floor-to-ceiling bookshelves, plush velvet cushions, soft knitted throw, warm reading lamp, misty forest outside window",
+        "scene_2": "cozy attic loft library with slanted timber beams, oversized worn leather armchair, vintage Persian rug, fairy lights, steaming teacup on a small wooden side table",
+        "caption_hook": "Pick your favorite book and disappear for three hours! Are you picking nook 1 or 2?",
+        "first_comment": "What book are you currently reading (or recommending)? 📚",
+        "hashtags": ["ReadingNook", "BookLovers", "CozySpaces", "HomeLibrary", "InteriorDesign", "ThisOrThat"],
+    },
+    {
+        "niche": "Coastal Beach Cottages vs Mountain Chalets",
+        "banner": "RETIREMENT DREAM: 1 OR 2?",
+        "scene_1": "charming white shingle Cape Cod beach cottage with blue shutters, hydrangea bushes along a white picket fence, sandy footpath leading to the ocean at golden hour",
+        "scene_2": "picturesque timber mountain chalet in North Carolina Blue Ridge Mountains with stone chimney, wraparound deck, glowing warm windows overlooking rolling green peaks at sunset",
+        "caption_hook": "You just retired and can pick one forever home—coastal beach cottage (1) or mountain chalet (2)?",
+        "first_comment": "Ocean breeze or cool mountain air—which one wins every time? 🌊🏔️",
+        "hashtags": ["RetirementGoals", "BeachCottage", "MountainHome", "DreamHome", "CoastalLiving", "ThisOrThat"],
+    },
+    {
+        "niche": "Classic American Diner Breakfasts",
+        "banner": "BREAKFAST PLATE: 1 OR 2?",
+        "scene_1": "tall stack of fluffy golden buttermilk pancakes dripping with real Vermont maple syrup, melting butter pat, crispy bacon strips, and hot diner coffee mug",
+        "scene_2": "hearty cast iron breakfast skillet with crispy hash browns, two sunny-side-up eggs, sizzling country sausage links, and warm buttered sourdough toast",
+        "caption_hook": "Saturday morning at the local diner—are you going sweet (1) or savory (2)?",
+        "first_comment": "Be honest: crispy bacon or chewy bacon? 🥓🥞",
+        "hashtags": ["BreakfastTime", "Pancakes", "DinerFood", "AmericanBreakfast", "FoodLovers", "ThisOrThat"],
+    },
+    {
+        "niche": "Cozy Treehouses & Glamping Stays",
+        "banner": "WOULD YOU STAY HERE? 1 OR 2?",
+        "scene_1": "luxury cedar wood treehouse perched high among towering Pacific Northwest redwoods, warm glowing lanterns on suspension bridge, misty evergreen forest",
+        "scene_2": "stylish geodesic glamping dome under a starry night sky in Sedona Arizona, glowing warm interior with plush bed, private wooden deck with fire pit",
+        "caption_hook": "One free night away from everything—forest treehouse (1) or stargazing dome (2)?",
+        "first_comment": "Tag the person you'd bring on this getaway! 🌲✨",
+        "hashtags": ["Treehouse", "GlampingUSA", "UniqueStays", "TravelUSA", "BucketList", "ThisOrThat"],
+    },
+    {
+        "niche": "Front Porch Swings & Sunrooms",
+        "banner": "EVENING RELAX SPOT: 1 OR 2?",
+        "scene_1": "classic Southern wrap-around front porch with a wide wooden porch swing piled with striped pillows, hanging ferns, sweet tea pitchers on side table, golden sunset",
+        "scene_2": "bright glass-enclosed four-season sunroom filled with lush houseplants, cozy rattan sofa, warm woven rug, evening sunbeams streaming across hardwood floor",
+        "caption_hook": "The workday is finally over and the evening breeze is perfect. Are you relaxing on porch 1 or sunroom 2?",
+        "first_comment": "Nothing beats a porch swing on a warm evening! 🌿",
+        "hashtags": ["PorchLife", "SouthernLiving", "Sunroom", "FrontPorch", "HomeSweetHome", "ThisOrThat"],
+    },
+    {
+        "niche": "Handmade Quilts & Cozy Crafts",
+        "banner": "COZY HANDMADE QUILT: 1 OR 2?",
+        "scene_1": "intricate handmade vintage star patchwork quilt in warm autumn rust, mustard, and navy fabrics draped neatly over a wooden farmhouse bed in soft morning light",
+        "scene_2": "chunky hand-knitted cream and sage green heirloom blanket folded in a woven basket next to a rocking chair and glowing fireplace",
+        "caption_hook": "Nothing feels warmer than handmade craftsmanship! Which cozy style do you love more—1 or 2?",
+        "first_comment": "Did your grandma ever make quilts or crochet blankets? 🧵❤️",
+        "hashtags": ["Quilting", "HandmadeCrafts", "CrochetLove", "CozyHome", "VintageStyle", "ThisOrThat"],
     },
 ]
 
-USA_SINGLE_NICHES: list[dict[str, str]] = [
+USA_SINGLE_NICHES: list[dict[str, Any]] = [
     {
-        "niche": "Dream Autumn Porch",
+        "niche": "Dream Country Porch",
         "banner": "WOULD YOU LIVE HERE?",
-        "prompt": (
-            "breathtaking wrap-around wooden porch of a classic American country house in Vermont during peak autumn, "
-            "warm glowing string lights, rocking chairs with cozy plaid blankets, steaming coffee mug, pumpkins, "
-            "misty colorful mountains in the background, editorial magazine photography, golden hour"
-        ),
-        "caption": "No alarm clocks, no traffic, just crisp morning air and hot coffee on this porch. Would you live here? Yes or no? 🍂☕",
+        "prompt": "breathtaking wrap-around wooden porch of a classic American country house in Vermont, warm glowing string lights, rocking chairs with cozy plaid blankets, steaming coffee mug, misty colorful mountains in the background, golden hour",
+        "caption": "No alarm clocks, no traffic, just crisp morning air and hot coffee on this porch. Would you live here? Yes or no? ☕🍂",
         "first_comment": "Who are you inviting over for morning coffee first?",
+        "hashtags": ["CountryLiving", "DreamHome", "PorchLife", "CabinVibes", "SimpleLiving", "USAHome"],
     },
     {
-        "niche": "Sourdough & Home Baking",
+        "niche": "Artisan Sourdough Baking",
         "banner": "RATE THIS LOAF 1–10!",
-        "prompt": (
-            "freshly baked artisan golden-crust sourdough bread sliced open on a rustic wooden cutting board "
-            "with melting salted butter and flaky sea salt, warm sunlit American farmhouse kitchen background, "
-            "crisp food magazine photography, steam gently rising"
-        ),
+        "prompt": "freshly baked artisan golden-crust sourdough bread sliced open on a rustic wooden cutting board with melting salted butter and flaky sea salt, warm sunlit American farmhouse kitchen background, steam rising",
         "caption": "Nothing beats the smell of fresh homemade sourdough right out of the oven with real butter! Rate this crust 1 to 10! 🍞🧈",
         "first_comment": "Team butter, team honey, or team jam?",
+        "hashtags": ["Sourdough", "HomeBaking", "FreshBread", "FarmhouseKitchen", "BakingLove", "FoodLovers"],
     },
     {
         "niche": "Backyard Raised Garden",
         "banner": "DREAM GARDEN GOALS?",
-        "prompt": (
-            "lush American backyard garden with neatly built cedar raised garden beds overflowing with bright red heirloom tomatoes, "
-            "basil, peppers, and marigolds, pea gravel paths, wooden arbor with climbing vines, warm golden morning sunlight"
-        ),
+        "prompt": "lush American backyard garden with neatly built cedar raised garden beds overflowing with bright red heirloom tomatoes, basil, peppers, and marigolds, pea gravel paths, wooden arbor with climbing vines, warm morning sunlight",
         "caption": "Imagine stepping outside to pick your own dinner every evening. What's the #1 vegetable you'd plant first? 🍅🌿",
         "first_comment": "Nothing tastes like a homegrown summer tomato!",
+        "hashtags": ["RaisedGardenBeds", "BackyardGarden", "GrowYourOwnFood", "GardeningUSA", "Homesteading", "GardenInspo"],
     },
+]
+
+GENERAL_USA_VIRAL_TAGS = [
+    "USALife", "CozyVibes", "DreamHome", "ThisOrThat", "HomeInspo",
+    "SimpleLiving", "WeekendVibes", "AmericanStyle", "DailyInspo",
 ]
 
 
@@ -243,6 +283,7 @@ class FacebookPostContent:
     style: str  # "split" or "single"
     banner_text: str
     caption: str
+    hashtags: list[str]
     first_comment: str
     image_prompt_1: str
     image_prompt_2: str  # empty for "single"
@@ -258,15 +299,95 @@ class FacebookTarget:
 
 
 # ---------------------------------------------------------------------------
-# History & Deduplication
+# History, Seasonal Context & Live USA Trend Helper
 # ---------------------------------------------------------------------------
+def _get_current_us_season() -> str:
+    month = datetime.datetime.now(datetime.timezone.utc).month
+    if month in {12, 1, 2}:
+        return "Winter / Cozy Holiday season in the USA (snowy cabins, fireplaces, warm comfort food, indoor nooks)"
+    if month in {3, 4, 5}:
+        return "Spring in the USA (gardening, raised beds, blooming patios, road trips, porch refresh)"
+    if month in {6, 7, 8}:
+        return "Summer in the USA (lakefront decks, backyard BBQs, RV camping, beach cottages, classic cars)"
+    return "Autumn / Fall in the USA (fall foliage porches, cozy kitchens, pumpkins, cabin getaways, comfort food)"
+
+
+def _fetch_live_us_trends(max_items: int = 8) -> list[str]:
+    """
+    Optionally fetch live US daily trending keywords from Google Trends RSS (100% free, no key).
+    Filters out politics/crime/tragedy terms so only safe lifestyle/culture/seasonal signals pass.
+    """
+    if os.getenv("USE_LIVE_US_TRENDS", "true").lower() != "true":
+        return []
+    blocked = (
+        "trump", "biden", "election", "senate", "congress", "war", "shooting",
+        "murder", "arrest", "death", "killed", "crash", "lawsuit", "scandal",
+        "earthquake", "hurricane", "strike", "protest",
+    )
+    try:
+        resp = requests.get(
+            GOOGLE_TRENDS_US_RSS,
+            headers={"User-Agent": "Mozilla/5.0"},
+            timeout=10,
+        )
+        if not resp.ok:
+            return []
+        root = ET.fromstring(resp.text)
+        trends: list[str] = []
+        for item in root.findall(".//item/title"):
+            t = (item.text or "").strip()
+            if t and not any(b in t.lower() for b in blocked):
+                trends.append(t)
+            if len(trends) >= max_items:
+                break
+        return trends
+    except Exception:
+        return []
+
+
+def _format_hashtags(raw_tags: Any, fallback_tags: list[str]) -> list[str]:
+    """Normalize hashtags into 5–7 clean #PascalCase viral tags (no duplicates, no spam)."""
+    pool: list[str] = []
+    if isinstance(raw_tags, list):
+        pool.extend(str(t) for t in raw_tags)
+    elif isinstance(raw_tags, str):
+        pool.extend(re.split(r"[\s,]+", raw_tags))
+
+    pool.extend(fallback_tags)
+    pool.extend(random.sample(GENERAL_USA_VIRAL_TAGS, k=3))
+
+    seen: set[str] = set()
+    cleaned: list[str] = []
+    for tag in pool:
+        alnum = re.sub(r"[^A-Za-z0-9]", "", str(tag))
+        if len(alnum) < 3 or len(alnum) > 28:
+            continue
+        key = alnum.lower()
+        if key not in seen:
+            seen.add(key)
+            cleaned.append(f"#{alnum}")
+        if len(cleaned) >= 6:
+            break
+    return cleaned
+
+
+def _attach_hashtags_to_caption(caption: str, hashtags: list[str]) -> str:
+    """Strip any stray trailing hashtags from caption and append the clean viral hashtag block."""
+    # Remove any hashtags already embedded at the end so we don't duplicate
+    clean_body = re.sub(r"(?:\s+#[A-Za-z0-9_]+)+\s*$", "", caption).strip()
+    tag_line = " ".join(hashtags)
+    if not tag_line:
+        return clean_body
+    return f"{clean_body}\n\n{tag_line}"
+
+
 def _load_recent_niches(history_path: Path) -> list[str]:
     if not history_path.exists():
         return []
     try:
         data = json.loads(history_path.read_text(encoding="utf-8"))
         if isinstance(data, list):
-            return [str(x) for x in data[-25:]]
+            return [str(x) for x in data[-40:]]
     except Exception:
         pass
     return []
@@ -277,7 +398,7 @@ def _save_recent_niche(history_path: Path, entry: str) -> None:
         recent = _load_recent_niches(history_path)
         recent.append(entry)
         history_path.parent.mkdir(parents=True, exist_ok=True)
-        history_path.write_text(json.dumps(recent[-30:], indent=2), encoding="utf-8")
+        history_path.write_text(json.dumps(recent[-40:], indent=2), encoding="utf-8")
     except Exception:
         pass
 
@@ -307,45 +428,65 @@ def _extract_json_object(raw_text: str) -> dict[str, Any] | None:
 # ---------------------------------------------------------------------------
 # AI Idea Generators: Gemini API + Groq API + Auto-Discovery + Pool Fallback
 # ---------------------------------------------------------------------------
-def _build_llm_prompts(style: str, seed_niche: str, recent_topics: list[str]) -> tuple[str, str]:
-    avoid_str = ", ".join(recent_topics[-8:]) if recent_topics else "none"
+def _build_llm_prompts(
+    style: str,
+    seed_niche: str,
+    recent_topics: list[str],
+    season_ctx: str,
+    live_trends: list[str],
+) -> tuple[str, str]:
+    avoid_str = ", ".join(recent_topics[-12:]) if recent_topics else "none"
+    trends_hint = (
+        f"Current US trending buzzwords (use ONLY if it naturally fits a wholesome visual lifestyle post, otherwise ignore): {', '.join(live_trends)}."
+        if live_trends
+        else ""
+    )
+
     if style == "split":
         system_msg = (
-            "You are a viral USA Facebook Page strategist specializing in high-reach photo posts "
-            "for American adults (30+). Output ONLY a valid JSON object (no markdown, no prose) with keys: "
-            "niche, banner_text, caption, first_comment, image_prompt_1, image_prompt_2, alt_text.\n"
+            "You are a viral USA Facebook Page strategist creating scroll-stopping photo posts "
+            "for American adults (30+). Every single post must feel fresh, diverse, and genuinely relatable. "
+            "Output ONLY a valid JSON object (no markdown, no prose) with keys: "
+            "niche, banner_text, caption, hashtags, first_comment, image_prompt_1, image_prompt_2, alt_text.\n"
             "Rules:\n"
+            "- niche: short unique topic name (<= 45 chars).\n"
             "- banner_text: short, punchy ALL-CAPS headline (<= 28 chars), e.g. 'WHICH ONE ARE YOU PICKING?'\n"
             "- caption: warm, natural American English 2-3 sentence question asking viewers to pick 1 or 2 "
-            "(<= 280 chars). NO external links, NO spammy 'like and share' bait, max 2 tasteful emojis, 0-2 hashtags.\n"
+            "(<= 260 chars, do NOT put hashtags inside caption—put them in the hashtags array). "
+            "NO external links, NO spammy 'like and share' bait, max 2 tasteful emojis.\n"
+            "- hashtags: JSON array of 5-6 high-reach viral USA Facebook hashtags (without # symbol, PascalCase, "
+            "mixing niche-specific + broad USA lifestyle tags like ['CabinLife', 'DreamHome', 'CozyVibes', 'USALife', 'ThisOrThat']).\n"
             "- first_comment: friendly follow-up question to spark extra replies (<= 140 chars).\n"
             "- image_prompt_1 and image_prompt_2: two distinct, ultra-realistic horizontal editorial photography "
-            "prompts of appealing American scenes (cozy homes, cabins, gardens, classic cars, comfort food, "
-            "camping, pets, or 80s/90s nostalgia). Each MUST end with: "
+            "prompts of appealing American scenes. Vary locations/states/moods every time. Each MUST end with: "
             "'photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers'.\n"
             "- alt_text: concise accessible description (<= 150 chars)."
         )
         user_msg = (
-            f"Create a fresh viral USA 'This or That (1 vs 2)' Facebook split-screen photo post inspired by "
-            f"the topic '{seed_niche}' (or a fresh angle within it). Avoid repeating these recent topics: {avoid_str}."
+            f"Current US Season: {season_ctx}. {trends_hint}\n"
+            f"Create a totally fresh viral USA 'This or That (1 vs 2)' split-screen photo post inspired by "
+            f"'{seed_niche}' — invent a creative, specific American angle so it feels brand new. "
+            f"Strictly avoid repeating any of these recent topics: {avoid_str}."
         )
     else:
         system_msg = (
-            "You are a viral USA Facebook Page strategist specializing in high-reach photo posts "
+            "You are a viral USA Facebook Page strategist creating scroll-stopping photo posts "
             "for American adults (30+). Output ONLY a valid JSON object (no markdown, no prose) with keys: "
-            "niche, banner_text, caption, first_comment, image_prompt_1, alt_text.\n"
+            "niche, banner_text, caption, hashtags, first_comment, image_prompt_1, alt_text.\n"
             "Rules:\n"
-            "- banner_text: short punchy ALL-CAPS hook (<= 26 chars), e.g. 'WOULD YOU LIVE HERE?' "
-            "(or empty string if pure photo).\n"
+            "- niche: short unique topic name (<= 45 chars).\n"
+            "- banner_text: short punchy ALL-CAPS hook (<= 26 chars), e.g. 'WOULD YOU LIVE HERE?'\n"
             "- caption: warm, conversational American English 2-3 sentence question inviting easy comments "
-            "(<= 280 chars). NO external links, NO spammy engagement bait, max 2 emojis.\n"
+            "(<= 260 chars, put hashtags in the hashtags array). NO external links, max 2 emojis.\n"
+            "- hashtags: JSON array of 5-6 viral USA Facebook hashtags (without # symbol, PascalCase).\n"
             "- first_comment: short friendly follow-up question (<= 140 chars).\n"
             "- image_prompt_1: ultra-realistic vertical 4:5 editorial photography prompt of a breathtaking "
-            "relatable American scene. MUST end with: "
+            "American scene. MUST end with: "
             "'photorealistic editorial photography, rich natural lighting, sharp focus, no text, no watermark'.\n"
             "- alt_text: concise accessible description (<= 150 chars)."
         )
         user_msg = (
+            f"Current US Season: {season_ctx}. {trends_hint}\n"
             f"Create a fresh viral USA single-photo Facebook post inspired by '{seed_niche}'. "
             f"Avoid repeating these recent topics: {avoid_str}."
         )
@@ -396,8 +537,8 @@ def _call_gemini_api(
         "system_instruction": {"parts": [{"text": system_msg}]},
         "contents": [{"role": "user", "parts": [{"text": user_msg}]}],
         "generationConfig": {
-            "temperature": 0.9,
-            "maxOutputTokens": 700,
+            "temperature": 0.95,
+            "maxOutputTokens": 750,
             "responseMimeType": "application/json",
         },
     }
@@ -497,8 +638,8 @@ def _call_groq_api(
                 {"role": "system", "content": system_msg},
                 {"role": "user", "content": user_msg},
             ],
-            "temperature": 0.9,
-            "max_tokens": 700,
+            "temperature": 0.95,
+            "max_tokens": 750,
             "response_format": {"type": "json_object"},
         }
         try:
@@ -534,8 +675,8 @@ def build_facebook_post_content(
     history_path: Path = Path("generated_fb_posts/history.json"),
 ) -> FacebookPostContent:
     """
-    Generate a fresh USA viral Facebook photo post concept using:
-      Gemini API -> Groq API -> Dynamic USA Combinatorial Pool fallback.
+    Generate a fresh, varied USA viral Facebook photo post with viral hashtags using:
+      Live US Season/Trends + Gemini API -> Groq API -> 20+ Diverse USA Pool fallback.
     """
     style = post_style.lower().strip()
     if style == "random":
@@ -547,13 +688,15 @@ def build_facebook_post_content(
     recent_set = set(recent)
 
     if style == "split":
-        fresh_pool = [item for item in USA_SPLIT_NICHES if item["niche"] not in recent_set]
-        seed = random.choice(fresh_pool or USA_SPLIT_NICHES)
+        fresh_pool = [item for item in USA_TREND_ANGLES if item["niche"] not in recent_set]
+        seed = random.choice(fresh_pool or USA_TREND_ANGLES)
     else:
         fresh_pool = [item for item in USA_SINGLE_NICHES if item["niche"] not in recent_set]
         seed = random.choice(fresh_pool or USA_SINGLE_NICHES)
 
-    system_msg, user_msg = _build_llm_prompts(style, seed["niche"], recent)
+    season_ctx = _get_current_us_season()
+    live_trends = _fetch_live_us_trends(max_items=6)
+    system_msg, user_msg = _build_llm_prompts(style, seed["niche"], recent, season_ctx, live_trends)
 
     provider = ai_provider.lower().strip()
     order = ["groq", "gemini"] if provider == "groq" else ["gemini", "groq"]
@@ -576,20 +719,23 @@ def build_facebook_post_content(
     if parsed:
         niche = str(parsed.get("niche") or seed["niche"]).strip()[:80]
         banner = str(parsed.get("banner_text") or seed["banner"]).strip().upper()[:32]
-        caption = str(parsed.get("caption") or "").strip()[:500]
-        first_comment = str(parsed.get("first_comment") or "").strip()[:240]
+        raw_caption = str(parsed.get("caption") or "").strip()[:400]
+        hashtags = _format_hashtags(parsed.get("hashtags"), list(seed.get("hashtags", [])))
+        final_caption = _attach_hashtags_to_caption(raw_caption, hashtags)[:550]
+        first_comment = str(parsed.get("first_comment") or seed["first_comment"]).strip()[:240]
         p1 = str(parsed.get("image_prompt_1") or "").strip()
         p2 = str(parsed.get("image_prompt_2") or "").strip() if style == "split" else ""
         alt_text = str(parsed.get("alt_text") or niche).strip()[:200]
 
         valid_prompts = bool(p1 and (style == "single" or p2))
-        if caption and valid_prompts:
+        if raw_caption and valid_prompts:
             _save_recent_niche(history_path, niche)
             return FacebookPostContent(
                 niche=niche,
                 style=style,
                 banner_text=banner,
-                caption=caption,
+                caption=final_caption,
+                hashtags=hashtags,
                 first_comment=first_comment,
                 image_prompt_1=p1,
                 image_prompt_2=p2,
@@ -597,18 +743,20 @@ def build_facebook_post_content(
                 ai_source=used_source,
             )
 
-    # Zero-failure built-in fallback
+    # Zero-failure built-in fallback (also includes tailored viral hashtags)
     quality_suffix = (
         ", photorealistic editorial photography, rich natural golden lighting, "
         "sharp focus, magazine quality, 8k, no text, no watermark, no numbers"
     )
+    hashtags = _format_hashtags(seed.get("hashtags", []), [])
     if style == "split":
         _save_recent_niche(history_path, seed["niche"])
         return FacebookPostContent(
             niche=seed["niche"],
             style="split",
             banner_text=seed["banner"],
-            caption=seed["caption_hook"],
+            caption=_attach_hashtags_to_caption(seed["caption_hook"], hashtags),
+            hashtags=hashtags,
             first_comment=seed["first_comment"],
             image_prompt_1=seed["scene_1"] + quality_suffix,
             image_prompt_2=seed["scene_2"] + quality_suffix,
@@ -621,7 +769,8 @@ def build_facebook_post_content(
         niche=seed["niche"],
         style="single",
         banner_text=seed["banner"],
-        caption=seed["caption"],
+        caption=_attach_hashtags_to_caption(seed["caption"], hashtags),
+        hashtags=hashtags,
         first_comment=seed["first_comment"],
         image_prompt_1=seed["prompt"] + quality_suffix,
         image_prompt_2="",
@@ -1043,7 +1192,7 @@ def list_channels_command(api_key: str) -> None:
 # ---------------------------------------------------------------------------
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="USA Viral Facebook Photo Auto-Publisher Bot (Gemini/Groq + Cloudflare FLUX + Buffer)"
+        description="USA Viral Facebook Photo Auto-Publisher Bot (Trends + Gemini/Groq + Cloudflare FLUX + Buffer)"
     )
     parser.add_argument("--list-channels", action="store_true", help="List Buffer channels and exit.")
     parser.add_argument("--generate-only", action="store_true", help="Generate and save the image + metadata JSON only.")
@@ -1074,8 +1223,9 @@ def _generate_and_save_post(
         groq_model=groq_model,
     )
     print(f"[1/3] Concept ({post_content.ai_source}) | Niche: {post_content.niche} | Style: {post_content.style}")
-    print(f"      Banner:  {post_content.banner_text}")
-    print(f"      Caption: {post_content.caption}")
+    print(f"      Banner:   {post_content.banner_text}")
+    print(f"      Hashtags: {' '.join(post_content.hashtags)}")
+    print(f"      Caption:\n{post_content.caption}")
 
     timestamp = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%d_%H%M%S")
     img_rel_path = Path("generated_fb_posts") / f"fb_viral_{timestamp}.jpg"
@@ -1100,6 +1250,7 @@ def _generate_and_save_post(
                 "style": post_content.style,
                 "banner_text": post_content.banner_text,
                 "caption": post_content.caption,
+                "hashtags": post_content.hashtags,
                 "first_comment": post_content.first_comment,
                 "image_prompt_1": post_content.image_prompt_1,
                 "image_prompt_2": post_content.image_prompt_2,
@@ -1154,6 +1305,7 @@ def main() -> int:
             style=saved.get("style", "split"),
             banner_text=saved.get("banner_text", ""),
             caption=saved["caption"],
+            hashtags=saved.get("hashtags", []),
             first_comment=saved.get("first_comment", ""),
             image_prompt_1=saved.get("image_prompt_1", ""),
             image_prompt_2=saved.get("image_prompt_2", ""),
