@@ -3,8 +3,10 @@
 USA Viral Facebook Photo Auto-Publisher Bot (100% Free Stack)
 -------------------------------------------------------------
 - Idea, Image Prompts & USA Engagement Captions:
-    1) Google Gemini API (GEMINI_API_KEY — supports comma-separated key rotation)
-    2) Groq API fallback (GROQ_API_KEY — Llama 3.3 70B Versatile)
+    1) Google Gemini API (GEMINI_API_KEY — auto-tries gemini-3.8-flash / 3.6-flash / 3.5-flash-lite
+       + automatic model discovery & comma-separated key rotation)
+    2) Groq API fallback (GROQ_API_KEY — auto-tries openai/gpt-oss-120b / openai/gpt-oss-20b
+       + automatic model discovery)
     3) Built-in Dynamic USA Viral Combinatorial Generator (zero-failure fallback)
 - Image Generation:
     Cloudflare Workers AI (@cf/black-forest-labs/flux-1-schnell, 10,000 free neurons/day)
@@ -38,9 +40,19 @@ from PIL import Image, ImageDraw, ImageEnhance, ImageFont
 
 BUFFER_GRAPHQL_URL = "https://api.buffer.com"
 CLOUDFLARE_FLUX_MODEL = "@cf/black-forest-labs/flux-1-schnell"
-DEFAULT_GEMINI_MODEL = "gemini-2.5-flash"
-DEFAULT_GROQ_MODEL = "llama-3.3-70b-versatile"
+DEFAULT_GEMINI_MODELS = [
+    "gemini-3.8-flash",
+    "gemini-3.6-flash",
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite",
+]
+DEFAULT_GROQ_MODELS = [
+    "openai/gpt-oss-120b",
+    "openai/gpt-oss-20b",
+    "qwen/qwen3.8-27b",
+]
 GROQ_CHAT_URL = "https://api.groq.com/openai/v1/chat/completions"
+GROQ_MODELS_URL = "https://api.groq.com/openai/v1/models"
 
 # ---------------------------------------------------------------------------
 # High-Engagement USA Facebook Niche Pools (Adults 30+ USA Lifestyle Focus)
@@ -293,7 +305,7 @@ def _extract_json_object(raw_text: str) -> dict[str, Any] | None:
 
 
 # ---------------------------------------------------------------------------
-# AI Idea Generators: Gemini API + Groq API + Combinatorial Fallback
+# AI Idea Generators: Gemini API + Groq API + Auto-Discovery + Pool Fallback
 # ---------------------------------------------------------------------------
 def _build_llm_prompts(style: str, seed_niche: str, recent_topics: list[str]) -> tuple[str, str]:
     avoid_str = ", ".join(recent_topics[-8:]) if recent_topics else "none"
@@ -340,17 +352,45 @@ def _build_llm_prompts(style: str, seed_niche: str, recent_topics: list[str]) ->
     return system_msg, user_msg
 
 
+def _discover_gemini_flash_models(api_key: str) -> list[str]:
+    """Query Google's /v1beta/models endpoint to find active generateContent flash models."""
+    try:
+        resp = requests.get(
+            "https://generativelanguage.googleapis.com/v1beta/models",
+            headers={"x-goog-api-key": api_key},
+            timeout=20,
+        )
+        if not resp.ok:
+            return []
+        found: list[str] = []
+        for m in resp.json().get("models", []):
+            name = str(m.get("name", "")).replace("models/", "")
+            methods = m.get("supportedGenerationMethods") or []
+            if "generateContent" in methods and "flash" in name.lower() and "tts" not in name.lower():
+                found.append(name)
+        return sorted(found, reverse=True)[:4]
+    except Exception:
+        return []
+
+
 def _call_gemini_api(
     api_keys_raw: str,
-    model: str,
+    preferred_model: str,
     system_msg: str,
     user_msg: str,
-) -> dict[str, Any] | None:
-    """Call Google Gemini REST API (supports comma-separated keys for automatic rotation)."""
+) -> tuple[dict[str, Any] | None, str]:
+    """Call Google Gemini REST API with automatic model fallback + key rotation."""
     keys = [k.strip() for k in api_keys_raw.split(",") if k.strip()]
     if not keys:
-        return None
+        return None, ""
     random.shuffle(keys)
+
+    candidate_models: list[str] = []
+    if preferred_model:
+        candidate_models.append(preferred_model)
+    for m in DEFAULT_GEMINI_MODELS:
+        if m not in candidate_models:
+            candidate_models.append(m)
 
     payload = {
         "system_instruction": {"parts": [{"text": system_msg}]},
@@ -362,65 +402,126 @@ def _call_gemini_api(
         },
     }
 
-    last_err: Exception | None = None
+    discovered = False
     for idx, key in enumerate(keys, start=1):
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}"
-        try:
-            resp = requests.post(url, json=payload, timeout=45)
-            if resp.status_code in {429, 503}:
-                print(f"[WARN] Gemini key #{idx} rate-limited (HTTP {resp.status_code}), trying next key...")
-                continue
-            resp.raise_for_status()
-            data = resp.json()
-            parts = (
-                data.get("candidates", [{}])[0]
-                .get("content", {})
-                .get("parts", [])
-            )
-            raw_text = "".join(str(p.get("text", "")) for p in parts)
-            parsed = _extract_json_object(raw_text)
-            if parsed:
-                return parsed
-        except Exception as exc:
-            last_err = exc
-            print(f"[WARN] Gemini key #{idx} failed: {exc}")
+        i = 0
+        while i < len(candidate_models):
+            model = candidate_models[i]
+            i += 1
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+            try:
+                resp = requests.post(
+                    url,
+                    headers={"x-goog-api-key": key, "Content-Type": "application/json"},
+                    json=payload,
+                    timeout=45,
+                )
+                if resp.status_code == 404:
+                    print(f"[WARN] Gemini model '{model}' returned 404, trying next model...")
+                    if not discovered and i == len(candidate_models):
+                        discovered = True
+                        for dm in _discover_gemini_flash_models(key):
+                            if dm not in candidate_models:
+                                candidate_models.append(dm)
+                    continue
+                if resp.status_code in {429, 503}:
+                    print(f"[WARN] Gemini key #{idx} ({model}) rate-limited (HTTP {resp.status_code}), rotating...")
+                    break
+                if not resp.ok:
+                    print(f"[WARN] Gemini key #{idx} ({model}) HTTP {resp.status_code}: {resp.text[:200]}")
+                    continue
+                data = resp.json()
+                parts = data.get("candidates", [{}])[0].get("content", {}).get("parts", [])
+                raw_text = "".join(str(p.get("text", "")) for p in parts)
+                parsed = _extract_json_object(raw_text)
+                if parsed:
+                    return parsed, model
+            except Exception as exc:
+                print(f"[WARN] Gemini key #{idx} ({model}) failed: {exc}")
 
-    if last_err:
-        print(f"[INFO] All Gemini keys failed, will try Groq/fallback. Last error: {last_err}")
-    return None
+    print("[INFO] Gemini unavailable, will try Groq/fallback.")
+    return None, ""
+
+
+def _discover_groq_chat_models(api_key: str) -> list[str]:
+    """Query Groq's /openai/v1/models endpoint to find active text-generation models."""
+    try:
+        resp = requests.get(
+            GROQ_MODELS_URL,
+            headers={"Authorization": f"Bearer {api_key}"},
+            timeout=20,
+        )
+        if not resp.ok:
+            return []
+        skip_words = ("whisper", "guard", "tts", "orpheus", "safeguard", "embed")
+        found: list[str] = []
+        for item in resp.json().get("data", []):
+            mid = str(item.get("id", ""))
+            if mid and not any(w in mid.lower() for w in skip_words):
+                found.append(mid)
+        return found[:5]
+    except Exception:
+        return []
 
 
 def _call_groq_api(
     api_key: str,
-    model: str,
+    preferred_model: str,
     system_msg: str,
     user_msg: str,
-) -> dict[str, Any] | None:
-    """Call Groq OpenAI-compatible Chat Completions API (fast free tier)."""
+) -> tuple[dict[str, Any] | None, str]:
+    """Call Groq OpenAI-compatible Chat Completions API with automatic model discovery."""
     if not api_key:
-        return None
+        return None, ""
+
+    candidate_models: list[str] = []
+    if preferred_model:
+        candidate_models.append(preferred_model)
+    for m in DEFAULT_GROQ_MODELS:
+        if m not in candidate_models:
+            candidate_models.append(m)
+
     headers = {
         "Authorization": f"Bearer {api_key}",
         "Content-Type": "application/json",
     }
-    payload = {
-        "model": model,
-        "messages": [
-            {"role": "system", "content": system_msg},
-            {"role": "user", "content": user_msg},
-        ],
-        "temperature": 0.9,
-        "max_tokens": 700,
-        "response_format": {"type": "json_object"},
-    }
-    try:
-        resp = requests.post(GROQ_CHAT_URL, headers=headers, json=payload, timeout=45)
-        resp.raise_for_status()
-        raw_text = resp.json()["choices"][0]["message"]["content"]
-        return _extract_json_object(raw_text)
-    except Exception as exc:
-        print(f"[WARN] Groq API failed: {exc}")
-        return None
+
+    discovered = False
+    i = 0
+    while i < len(candidate_models):
+        model = candidate_models[i]
+        i += 1
+        payload = {
+            "model": model,
+            "messages": [
+                {"role": "system", "content": system_msg},
+                {"role": "user", "content": user_msg},
+            ],
+            "temperature": 0.9,
+            "max_tokens": 700,
+            "response_format": {"type": "json_object"},
+        }
+        try:
+            resp = requests.post(GROQ_CHAT_URL, headers=headers, json=payload, timeout=45)
+            if resp.status_code in {400, 404}:
+                print(f"[WARN] Groq model '{model}' failed (HTTP {resp.status_code}): {resp.text[:200]}")
+                if not discovered and i == len(candidate_models):
+                    discovered = True
+                    for dm in _discover_groq_chat_models(api_key):
+                        if dm not in candidate_models:
+                            candidate_models.append(dm)
+                continue
+            if not resp.ok:
+                print(f"[WARN] Groq ({model}) HTTP {resp.status_code}: {resp.text[:200]}")
+                continue
+            raw_text = resp.json()["choices"][0]["message"]["content"]
+            parsed = _extract_json_object(raw_text)
+            if parsed:
+                return parsed, model
+        except Exception as exc:
+            print(f"[WARN] Groq ({model}) failed: {exc}")
+
+    return None, ""
 
 
 def build_facebook_post_content(
@@ -428,8 +529,8 @@ def build_facebook_post_content(
     groq_api_key: str = "",
     ai_provider: str = "auto",
     post_style: str = "split",
-    gemini_model: str = DEFAULT_GEMINI_MODEL,
-    groq_model: str = DEFAULT_GROQ_MODEL,
+    gemini_model: str = "",
+    groq_model: str = "",
     history_path: Path = Path("generated_fb_posts/history.json"),
 ) -> FacebookPostContent:
     """
@@ -455,27 +556,21 @@ def build_facebook_post_content(
     system_msg, user_msg = _build_llm_prompts(style, seed["niche"], recent)
 
     provider = ai_provider.lower().strip()
-    order: list[str]
-    if provider == "gemini":
-        order = ["gemini", "groq"]
-    elif provider == "groq":
-        order = ["groq", "gemini"]
-    else:
-        order = ["gemini", "groq"]
+    order = ["groq", "gemini"] if provider == "groq" else ["gemini", "groq"]
 
     parsed: dict[str, Any] | None = None
     used_source = "built-in-pool"
 
     for eng in order:
         if eng == "gemini" and gemini_api_key:
-            parsed = _call_gemini_api(gemini_api_key, gemini_model, system_msg, user_msg)
+            parsed, used_model = _call_gemini_api(gemini_api_key, gemini_model, system_msg, user_msg)
             if parsed:
-                used_source = f"gemini:{gemini_model}"
+                used_source = f"gemini:{used_model}"
                 break
         elif eng == "groq" and groq_api_key:
-            parsed = _call_groq_api(groq_api_key, groq_model, system_msg, user_msg)
+            parsed, used_model = _call_groq_api(groq_api_key, groq_model, system_msg, user_msg)
             if parsed:
-                used_source = f"groq:{groq_model}"
+                used_source = f"groq:{used_model}"
                 break
 
     if parsed:
@@ -625,7 +720,6 @@ def _draw_top_banner(canvas: Image.Image, banner_text: str, banner_h: int) -> No
     w = canvas.width
     draw.rectangle([(0, 0), (w, banner_h)], fill=(31, 41, 51))
 
-    # Auto-fit font size so headline never overflows horizontally
     font_size = 54
     font = _load_bold_font(font_size)
     while font_size > 26:
@@ -651,10 +745,8 @@ def _paste_number_badge(canvas: Image.Image, number_str: str, x: int, y: int, di
     badge = Image.new("RGBA", (size, size), (0, 0, 0, 0))
     d = ImageDraw.Draw(badge)
 
-    # Subtle drop shadow
     pad = 8 * scale
     d.ellipse([(pad, pad + 3 * scale), (size - pad, size - pad + 3 * scale)], fill=(0, 0, 0, 75))
-    # Crisp white circle
     d.ellipse([(pad, pad), (size - pad, size - pad)], fill=(255, 255, 255, 250))
 
     font = _load_bold_font(int(diameter * 0.56 * scale))
@@ -968,9 +1060,9 @@ def _generate_and_save_post(
     meta_path: Path,
 ) -> tuple[FacebookPostContent, Path]:
     ai_provider = os.getenv("AI_PROVIDER", "auto").strip()
-    post_style = os.getenv("POST_STYLE", "split").strip()  # "split", "single", or "random"
-    gemini_model = os.getenv("GEMINI_MODEL", DEFAULT_GEMINI_MODEL).strip() or DEFAULT_GEMINI_MODEL
-    groq_model = os.getenv("GROQ_MODEL", DEFAULT_GROQ_MODEL).strip() or DEFAULT_GROQ_MODEL
+    post_style = os.getenv("POST_STYLE", "split").strip()
+    gemini_model = os.getenv("GEMINI_MODEL", "").strip()
+    groq_model = os.getenv("GROQ_MODEL", "").strip()
     steps = int(os.getenv("FLUX_STEPS", "6"))
 
     post_content = build_facebook_post_content(
