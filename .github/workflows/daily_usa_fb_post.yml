@@ -1,0 +1,121 @@
+name: Daily USA Viral Facebook Photo Post
+
+on:
+  schedule:
+    # Daily at 15:00 UTC = 10:00 AM EST / 9:00 AM CST (USA Morning Peak) / 8:30 PM Sri Lanka Time
+    - cron: "0 15 * * *"
+  repository_dispatch:
+    types: [run-fb-bot]
+  workflow_dispatch:
+    inputs:
+      post_style:
+        description: "Image style (split = 1 vs 2, single = 1 photo, random)"
+        required: false
+        default: "split"
+        type: choice
+        options:
+          - split
+          - single
+          - random
+      buffer_post_mode:
+        description: "Buffer publishing mode"
+        required: false
+        default: "shareNow"
+        type: choice
+        options:
+          - shareNow
+          - addToQueue
+          - shareNext
+      list_channels:
+        description: "Only list Buffer channels & Facebook Page IDs (does not post)"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  publish-usa-fb-post:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: List Buffer Channels (Diagnostic Mode)
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.list_channels == true }}
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python usa_facebook_viral_bot.py --list-channels
+
+      - name: Generate USA Viral Photo Post
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.list_channels == true) }}
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          AI_PROVIDER: "auto"
+          POST_STYLE: ${{ inputs.post_style || 'split' }}
+          FLUX_STEPS: "6"
+        run: python usa_facebook_viral_bot.py --generate-only
+
+      - name: Commit generated image & history
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.list_channels == true) }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add generated_fb_posts/
+          git diff --staged --quiet || git commit -m "Auto-add daily USA viral FB photo post"
+          git push
+
+      - name: Publish to Facebook via Buffer
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.list_channels == true) }}
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_FACEBOOK_CHANNEL_ID: ${{ secrets.BUFFER_FACEBOOK_CHANNEL_ID }}
+          IMGBB_API_KEY: ${{ secrets.IMGBB_API_KEY }}
+          BUFFER_POST_MODE: ${{ inputs.buffer_post_mode || 'shareNow' }}
+          FB_FIRST_COMMENT: "false"
+        run: |
+          python - << 'PY'
+          import json, os, subprocess, sys, time
+          from pathlib import Path
+          from urllib.parse import quote
+          import usa_facebook_viral_bot as bot
+
+          meta_path = Path("generated_fb_posts/latest_post.json")
+          meta = json.loads(meta_path.read_text(encoding="utf-8"))
+          img_path = Path(meta["image_path"])
+
+          imgbb_key = os.getenv("IMGBB_API_KEY", "").strip()
+          if imgbb_key:
+              print("[HOST] Uploading image to ImgBB (Private Repo compatible)...")
+              image_url = bot.upload_image_imgbb(img_path, imgbb_key)
+          else:
+              repo = os.environ["GITHUB_REPOSITORY"]
+              branch = os.environ["GITHUB_REF_NAME"]
+              image_url = f"https://raw.githubusercontent.com/{repo}/{branch}/{quote(img_path.as_posix())}"
+              print(f"[HOST] Using GitHub Raw URL (Public Repo): {image_url}")
+              time.sleep(6)
+
+          cmd = [
+              sys.executable,
+              "usa_facebook_viral_bot.py",
+              "--publish-image-url",
+              image_url,
+          ]
+          raise SystemExit(subprocess.call(cmd))
+          PY
