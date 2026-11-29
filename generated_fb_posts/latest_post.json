@@ -1,12 +1,20 @@
 {
-  "niche": "80s & 90s American Nostalgia",
+  "niche": "Vintage Truck Autumn Markets",
   "style": "split",
-  "banner_text": "1 OR 2: WHICH ERA?",
-  "caption": "Take us back to the good old days! Which vibe feels more like home to you: the neon glow of an 80s arcade or the rainbow cereal box of the 90s? Drop a 1 or 2 below! \ud83d\udd79\ufe0f\ud83d\udcfc",
-  "first_comment": "What was your favorite snack at the arcade back then? I miss the ring pops!",
-  "image_prompt_1": "A vibrant 1980s American arcade interior with rows of glowing CRT screens and classic cabinet silhouettes, neon pink and blue lighting reflecting on the carpet, nostalgic atmosphere, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "A cozy late 1990s American living room with a beige loveseat, a CRT television showing static, and a bowl of fruit on a glass coffee table, warm afternoon sunlight streaming through blinds, nostalgic comfort, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split screen comparing a neon-lit 80s arcade with a cozy 90s living room featuring a CRT TV and natural light.",
-  "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261129_030727.jpg"
+  "banner_text": "WHICH TRUCK DO YOU DRIVE?",
+  "caption": "Nothing says crisp fall weekend quite like cruising to the local farmers market in a classic American pickup. Are you loading up the bed of a faded cherry red 1965 stepside or a trusty turquoise 1978 farm truck? \ud83c\udf42\n\n#VintageTrucks #FallFoliage #AutumnVibes #FarmersMarket #ClassicTrucks #USALife",
+  "hashtags": [
+    "#VintageTrucks",
+    "#FallFoliage",
+    "#AutumnVibes",
+    "#FarmersMarket",
+    "#ClassicTrucks",
+    "#USALife"
+  ],
+  "first_comment": "Are you Team Cherry Red or Team Turquoise for your autumn apple picking trip?",
+  "image_prompt_1": "A restored cherry red 1965 vintage American pickup truck parked on a New England country road filled with bright orange fall leaves, the truck bed filled with pumpkins and wooden bushel baskets of apples, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "A vintage turquoise 1978 American pickup truck parked in front of a rustic red barn in Vermont during peak autumn foliage, decorated with cornstalks and mums, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split-screen comparison showing a vintage red pickup truck and a turquoise pickup truck loaded with autumn pumpkins in New England.",
+  "ai_source": "gemini:gemini-3.5-flash-lite",
+  "image_path": "generated_fb_posts/fb_viral_20261129_031841.jpg"
 }
