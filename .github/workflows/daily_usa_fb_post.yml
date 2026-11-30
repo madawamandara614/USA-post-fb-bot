@@ -2,8 +2,10 @@ name: Daily USA Viral Facebook Photo Post
 
 on:
   schedule:
-    # Daily at 15:00 UTC = 10:00 AM EST / 9:00 AM CST (USA Morning Peak) / 8:30 PM Sri Lanka Time
+    # Slot 1: 15:00 UTC = 10:00 AM EST / 9:00 AM CST (USA Morning Peak) = 8:30 PM Sri Lanka Time
     - cron: "0 15 * * *"
+    # Slot 2: 23:00 UTC = 6:00 PM EST / 5:00 PM CST (USA Evening Peak) = 4:30 AM Sri Lanka Time
+    - cron: "0 23 * * *"
   repository_dispatch:
     types: [run-fb-bot]
   workflow_dispatch:
