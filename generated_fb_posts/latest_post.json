@@ -1,20 +1,20 @@
 {
-  "niche": "Muscle Car Winter Garages",
+  "niche": "Midwest Farmhouse Coffee Nooks",
   "style": "split",
-  "banner_text": "COZY GARAGE VS SNOW DRIP?",
-  "caption": "Which one gives you more winter comfort? 1: Heating up a heated garage with a classic V8. 2: Warm cocoa while watching snow pile up on your '67 Mustang. Pick your dream winter garage scene! \u2744\ufe0f\ud83d\ude97\n\n#MuscleCars #WinterVibes #CarLover #USA #CozyLife #ThisOrThat",
+  "banner_text": "PICK YOUR WINTER POUR",
+  "caption": "Are you team sunrise frost or cozy crackling fire? Let us know which morning ritual you'd love to wake up to this winter. \u2615\u2744\ufe0f\n\n#FarmhouseCore #CoffeeLovers #WinterVibes #MidwestLiving #CozyHome #CoffeeBar",
   "hashtags": [
-    "#MuscleCars",
+    "#FarmhouseCore",
+    "#CoffeeLovers",
     "#WinterVibes",
-    "#CarLover",
-    "#USA",
-    "#CozyLife",
-    "#ThisOrThat"
+    "#MidwestLiving",
+    "#CozyHome",
+    "#CoffeeBar"
   ],
-  "first_comment": "What's your go-to winter playlist for garage days? \ud83c\udfb6",
-  "image_prompt_1": "Interior shot of a warm, well-lit insulated garage in a suburban Michigan home, featuring a pristine vintage Ford Mustang parked under a heat lamp, snow visible through the small windows, steam rising from a nearby coffee mug on the dashboard, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "Wide shot of a rustic wooden garage exterior in rural Vermont, heavy snow dusting the roof and hood of a classic Chevrolet Camaro parked outside, warm string lights glowing around the entryway, a thermos of hot chocolate sitting on a rustic bench nearby, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Two scenes: a warm indoor garage with a classic car and a snowy outdoor garage entrance with a classic car.",
+  "first_comment": "Do you prefer your coffee hot or iced even in the snow?",
+  "image_prompt_1": "A sleek minimalist concrete coffee bar in a modern Chicago loft, featuring a matte black espresso machine sitting on a matte white countertop, with a view of frost-covered skyscrapers through a large floor-to-ceiling window, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "A rustic reclaimed wood coffee station in a snowy rural Vermont cabin, featuring a vintage brass moka pot and ceramic mugs on a distressed oak table, with gentle snow falling outside a rustic frame, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split image showing a modern urban coffee bar versus a rustic cabin coffee station in the snow.",
   "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261201_042056.jpg"
+  "image_path": "generated_fb_posts/fb_viral_20261201_053636.jpg"
 }
