@@ -1,20 +1,20 @@
 {
-  "niche": "Midwest Farmhouse Coffee Nooks",
+  "niche": "Holiday Hearth Comparisons",
   "style": "split",
-  "banner_text": "PICK YOUR WINTER POUR",
-  "caption": "Are you team sunrise frost or cozy crackling fire? Let us know which morning ritual you'd love to wake up to this winter. \u2615\u2744\ufe0f\n\n#FarmhouseCore #CoffeeLovers #WinterVibes #MidwestLiving #CozyHome #CoffeeBar",
+  "banner_text": "SIDE 1 OR SIDE 2?",
+  "caption": "It\u2019s officially the coziest week of the year. Which corner of the house do you claim for your holiday hangout? Pick your spot below! \ud83c\udfe1\u2744\ufe0f\n\n#FarmhouseLife #WinterVibes #USAHolidays #CozyCorner #ThisOrThat #HomeSweetHome",
   "hashtags": [
-    "#FarmhouseCore",
-    "#CoffeeLovers",
+    "#FarmhouseLife",
     "#WinterVibes",
-    "#MidwestLiving",
-    "#CozyHome",
-    "#CoffeeBar"
+    "#USAHolidays",
+    "#CozyCorner",
+    "#ThisOrThat",
+    "#HomeSweetHome"
   ],
-  "first_comment": "Do you prefer your coffee hot or iced even in the snow?",
-  "image_prompt_1": "A sleek minimalist concrete coffee bar in a modern Chicago loft, featuring a matte black espresso machine sitting on a matte white countertop, with a view of frost-covered skyscrapers through a large floor-to-ceiling window, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "A rustic reclaimed wood coffee station in a snowy rural Vermont cabin, featuring a vintage brass moka pot and ceramic mugs on a distressed oak table, with gentle snow falling outside a rustic frame, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split image showing a modern urban coffee bar versus a rustic cabin coffee station in the snow.",
+  "first_comment": "Do you prefer the view of the snow or the glow of the fire? \ud83d\udd6f\ufe0f",
+  "image_prompt_1": "A rustic reclaimed wood kitchen counter in a Vermont farmhouse, featuring a steaming mug of spiced cider and a small pine wreath, overlooking a snow-covered maple forest through a fogged-up window, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "An open-air sunroom in a Texas bungalow with double glass doors propped open to light snowfall, a fluffy white throw blanket draped over a leather armchair, warm ambient lamp glow contrasting with the cool blue exterior twilight, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Two cozy American winter scenes: a snowy Vermont kitchen nook and a warm Texas sunroom with light snow outside.",
   "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261201_053636.jpg"
+  "image_path": "generated_fb_posts/fb_viral_20261201_113940.jpg"
 }
