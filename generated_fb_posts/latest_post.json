@@ -1,20 +1,20 @@
 {
-  "niche": "Porch vs Sunroom Comforts",
+  "niche": "Muscle Car Winter Garages",
   "style": "split",
-  "banner_text": "PORCH OR SUNROOM?",
-  "caption": "Both soak up the autumn vibes, but which one wins your heart for a cozy evening? 1. Breezy open porch with a fan. 2. Enclosed sunroom with full views. Tell us in the comments! \ud83c\udf42\u2615\n\n#FallVibes #AmericanHome #CozySeason #HomeDecor #AutumnLife #ThisOrThat",
+  "banner_text": "COZY GARAGE VS SNOW DRIP?",
+  "caption": "Which one gives you more winter comfort? 1: Heating up a heated garage with a classic V8. 2: Warm cocoa while watching snow pile up on your '67 Mustang. Pick your dream winter garage scene! \u2744\ufe0f\ud83d\ude97\n\n#MuscleCars #WinterVibes #CarLover #USA #CozyLife #ThisOrThat",
   "hashtags": [
-    "#FallVibes",
-    "#AmericanHome",
-    "#CozySeason",
-    "#HomeDecor",
-    "#AutumnLife",
+    "#MuscleCars",
+    "#WinterVibes",
+    "#CarLover",
+    "#USA",
+    "#CozyLife",
     "#ThisOrThat"
   ],
-  "first_comment": "Do you prefer the fresh air or the protection from the chill? Let me know below!",
-  "image_prompt_1": "Split-screen left side: A rustic wooden front porch in rural Vermont during peak autumn foliage, featuring a traditional wooden swing, a stack of colorful throw pillows, and a steaming mug of cider on a small side table, surrounded by vibrant red and orange maple leaves, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "Split-screen right side: A bright enclosed sunroom in the Pacific Northwest with floor-to-ceiling windows overlooking a misty forest, featuring a modern sectional sofa, a knitted blanket, and a cat sleeping on a cushion, warm interior lighting contrasting with the cool outdoor autumn tones, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Comparison of a rustic outdoor porch swing and an enclosed indoor sunroom, both decorated for autumn comfort.",
+  "first_comment": "What's your go-to winter playlist for garage days? \ud83c\udfb6",
+  "image_prompt_1": "Interior shot of a warm, well-lit insulated garage in a suburban Michigan home, featuring a pristine vintage Ford Mustang parked under a heat lamp, snow visible through the small windows, steam rising from a nearby coffee mug on the dashboard, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "Wide shot of a rustic wooden garage exterior in rural Vermont, heavy snow dusting the roof and hood of a classic Chevrolet Camaro parked outside, warm string lights glowing around the entryway, a thermos of hot chocolate sitting on a rustic bench nearby, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Two scenes: a warm indoor garage with a classic car and a snowy outdoor garage entrance with a classic car.",
   "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261129_220352.jpg"
+  "image_path": "generated_fb_posts/fb_viral_20261201_042056.jpg"
 }
