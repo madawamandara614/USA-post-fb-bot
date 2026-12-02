@@ -1,20 +1,20 @@
 {
-  "niche": "Winter Morning Rituals",
+  "niche": "The 4 AM Novel Devourer",
   "style": "split",
-  "banner_text": "CABIN OR LAKESIDE?",
-  "caption": "Coffee in hand, what\u2019s your ideal snowy morning escape? Pick your cozy corner and tell us why! \u2615\u2744\ufe0f\n\n#SnowyMornings #CozyHome #USAWinter #CabinLife #LakeHouse #ThisOrThat",
+  "banner_text": "AFTER THE KIDS SLEEP IN",
+  "caption": "It\u2019s the only 45 minutes of silence you get all week. Are you guarding your first chapter with Option 1 or chasing that plot twist with Option 2? \ud83d\udcd6\u2744\ufe0f\n\n#CozyReader #HomeLibrary #WinterComfort #BookLoversUSA #QuietTime #ThisOrThat",
   "hashtags": [
-    "#SnowyMornings",
-    "#CozyHome",
-    "#USAWinter",
-    "#CabinLife",
-    "#LakeHouse",
+    "#CozyReader",
+    "#HomeLibrary",
+    "#WinterComfort",
+    "#BookLoversUSA",
+    "#QuietTime",
     "#ThisOrThat"
   ],
-  "first_comment": "Do you prefer the silence of the woods or the quiet rustle of water?",
-  "image_prompt_1": "Interior of a rustic American mountain cabin in Vermont, heavy snow visible through large window, stone fireplace with burning logs, thick wool blanket on armchair, warm amber light, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "Interior of a modern lakefront home in Minnesota, large glass door open to snowy lake view, plush sofa facing the water, snowflakes falling gently outside, soft morning light, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split screen showing a snowy mountain cabin interior by a fire and a lakefront home interior with a view of the frozen lake.",
+  "first_comment": "What\u2019s the one series you\u2019re currently obsessed with?",
+  "image_prompt_1": "A split-screen comparison image showing the left side as a warm, golden-lit reading chair by a snowy window in a New England farmhouse, featuring a thick wool blanket, a lit beeswax candle, and a stack of hardcovers with no visible pages, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "A split-screen comparison image showing the right side as a relaxed, slightly messy floor cushion in a modern Chicago loft living room, featuring a steaming mug of hot cocoa, an open paperback with visible spine but no text, and soft ambient lamp light, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Two cozy winter reading scenes: one in a rustic farmhouse chair by a snowy window, the other on a floor cushion in a modern loft.",
   "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261202_125857.jpg"
+  "image_path": "generated_fb_posts/fb_viral_20261202_180536.jpg"
 }
