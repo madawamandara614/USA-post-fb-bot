@@ -1,20 +1,20 @@
 {
-  "niche": "Holiday Hearth Comparisons",
+  "niche": "Winter Morning Rituals",
   "style": "split",
-  "banner_text": "SIDE 1 OR SIDE 2?",
-  "caption": "It\u2019s officially the coziest week of the year. Which corner of the house do you claim for your holiday hangout? Pick your spot below! \ud83c\udfe1\u2744\ufe0f\n\n#FarmhouseLife #WinterVibes #USAHolidays #CozyCorner #ThisOrThat #HomeSweetHome",
+  "banner_text": "CABIN OR LAKESIDE?",
+  "caption": "Coffee in hand, what\u2019s your ideal snowy morning escape? Pick your cozy corner and tell us why! \u2615\u2744\ufe0f\n\n#SnowyMornings #CozyHome #USAWinter #CabinLife #LakeHouse #ThisOrThat",
   "hashtags": [
-    "#FarmhouseLife",
-    "#WinterVibes",
-    "#USAHolidays",
-    "#CozyCorner",
-    "#ThisOrThat",
-    "#HomeSweetHome"
+    "#SnowyMornings",
+    "#CozyHome",
+    "#USAWinter",
+    "#CabinLife",
+    "#LakeHouse",
+    "#ThisOrThat"
   ],
-  "first_comment": "Do you prefer the view of the snow or the glow of the fire? \ud83d\udd6f\ufe0f",
-  "image_prompt_1": "A rustic reclaimed wood kitchen counter in a Vermont farmhouse, featuring a steaming mug of spiced cider and a small pine wreath, overlooking a snow-covered maple forest through a fogged-up window, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "An open-air sunroom in a Texas bungalow with double glass doors propped open to light snowfall, a fluffy white throw blanket draped over a leather armchair, warm ambient lamp glow contrasting with the cool blue exterior twilight, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Two cozy American winter scenes: a snowy Vermont kitchen nook and a warm Texas sunroom with light snow outside.",
+  "first_comment": "Do you prefer the silence of the woods or the quiet rustle of water?",
+  "image_prompt_1": "Interior of a rustic American mountain cabin in Vermont, heavy snow visible through large window, stone fireplace with burning logs, thick wool blanket on armchair, warm amber light, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "Interior of a modern lakefront home in Minnesota, large glass door open to snowy lake view, plush sofa facing the water, snowflakes falling gently outside, soft morning light, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split screen showing a snowy mountain cabin interior by a fire and a lakefront home interior with a view of the frozen lake.",
   "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261201_113940.jpg"
+  "image_path": "generated_fb_posts/fb_viral_20261202_125857.jpg"
 }
