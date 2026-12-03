@@ -1,20 +1,20 @@
 {
-  "niche": "The 4 AM Novel Devourer",
+  "niche": "Winter RV Camping Vibes",
   "style": "split",
-  "banner_text": "AFTER THE KIDS SLEEP IN",
-  "caption": "It\u2019s the only 45 minutes of silence you get all week. Are you guarding your first chapter with Option 1 or chasing that plot twist with Option 2? \ud83d\udcd6\u2744\ufe0f\n\n#CozyReader #HomeLibrary #WinterComfort #BookLoversUSA #QuietTime #ThisOrThat",
+  "banner_text": "PICK YOUR COLD WEATHER BASE",
+  "caption": "Undecided on your winter escape vibe? \ud83c\udfd4\ufe0f Are you dreaming of cozying up in a heated A-frame at Smoky Mountains or tackling a snowmobile adventure in Yellowstone? Drop your pick below! \u2744\ufe0f\n\n#WinterCamping #RVLife #NationalParksUSA #SnowSeason #OutdoorAdventures #CozyVibes",
   "hashtags": [
-    "#CozyReader",
-    "#HomeLibrary",
-    "#WinterComfort",
-    "#BookLoversUSA",
-    "#QuietTime",
-    "#ThisOrThat"
+    "#WinterCamping",
+    "#RVLife",
+    "#NationalParksUSA",
+    "#SnowSeason",
+    "#OutdoorAdventures",
+    "#CozyVibes"
   ],
-  "first_comment": "What\u2019s the one series you\u2019re currently obsessed with?",
-  "image_prompt_1": "A split-screen comparison image showing the left side as a warm, golden-lit reading chair by a snowy window in a New England farmhouse, featuring a thick wool blanket, a lit beeswax candle, and a stack of hardcovers with no visible pages, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "A split-screen comparison image showing the right side as a relaxed, slightly messy floor cushion in a modern Chicago loft living room, featuring a steaming mug of hot cocoa, an open paperback with visible spine but no text, and soft ambient lamp light, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Two cozy winter reading scenes: one in a rustic farmhouse chair by a snowy window, the other on a floor cushion in a modern loft.",
+  "first_comment": "What\u2019s one non-negotiable item you bring for cold-weather camping trips?",
+  "image_prompt_1": "A cozy, wood-fired stone cabin with warm glowing windows nestled in deep snow under pine trees, morning mist rising, American Smoky Mountains atmosphere, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "A modern Class A RV with heated side panels parked next to a pristine blue glacier in Yellowstone, snow-covered bison in the distance, crisp cold air visible, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split view of a cozy snowy cabin in Smoky Mountains and a modern RV near a Yellowstone glacier.",
   "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261202_180536.jpg"
+  "image_path": "generated_fb_posts/fb_viral_20261203_170555.jpg"
 }
