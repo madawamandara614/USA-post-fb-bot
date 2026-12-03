@@ -1,20 +1,20 @@
 {
-  "niche": "Winter RV Camping Vibes",
+  "niche": "Historic Victorian Library Nooks",
   "style": "split",
-  "banner_text": "PICK YOUR COLD WEATHER BASE",
-  "caption": "Undecided on your winter escape vibe? \ud83c\udfd4\ufe0f Are you dreaming of cozying up in a heated A-frame at Smoky Mountains or tackling a snowmobile adventure in Yellowstone? Drop your pick below! \u2744\ufe0f\n\n#WinterCamping #RVLife #NationalParksUSA #SnowSeason #OutdoorAdventures #CozyVibes",
+  "banner_text": "WHICH NOOK IS CALLING YOU?",
+  "caption": "Imagine curling up here with a massive mug of tea while the snow falls outside. If you had to claim one of these sunlit home library corners for the whole weekend, which one are you picking? \u2615\ud83d\udcda\n\n#BookNook #HomeLibrary #VictorianHome #CozyVibes #ReadingCorner #USALife",
   "hashtags": [
-    "#WinterCamping",
-    "#RVLife",
-    "#NationalParksUSA",
-    "#SnowSeason",
-    "#OutdoorAdventures",
-    "#CozyVibes"
+    "#BookNook",
+    "#HomeLibrary",
+    "#VictorianHome",
+    "#CozyVibes",
+    "#ReadingCorner",
+    "#USALife"
   ],
-  "first_comment": "What\u2019s one non-negotiable item you bring for cold-weather camping trips?",
-  "image_prompt_1": "A cozy, wood-fired stone cabin with warm glowing windows nestled in deep snow under pine trees, morning mist rising, American Smoky Mountains atmosphere, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "A modern Class A RV with heated side panels parked next to a pristine blue glacier in Yellowstone, snow-covered bison in the distance, crisp cold air visible, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split view of a cozy snowy cabin in Smoky Mountains and a modern RV near a Yellowstone glacier.",
-  "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261203_170555.jpg"
+  "first_comment": "Are you taking the bay window with the velvet cushions, or the dark wood corner by the fireplace?",
+  "image_prompt_1": "Split screen left side, a sunlit Victorian bay window reading nook in an old Massachusetts home, plush emerald green velvet window seat, tall wooden bookshelves packed with vintage leather-bound books, soft falling snow visible outside the glass, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "Split screen right side, a cozy dark mahogany home library corner with a deep leather armchair, glowing amber reading lamp, tall wooden bookshelves filled with classic literature, heavy patterned rug on hardwood floors, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split screen photo showing two cozy home library reading nooks with bookshelves and comfortable seating in a historic American home.",
+  "ai_source": "gemini:gemini-3.5-flash-lite",
+  "image_path": "generated_fb_posts/fb_viral_20261203_220407.jpg"
 }
