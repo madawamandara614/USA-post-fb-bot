@@ -1,20 +1,20 @@
 {
-  "niche": "Winter Garden Chore Battle",
+  "niche": "Appalachian Winter Porch Scapes",
   "style": "split",
-  "banner_text": "FROZEN BACKYARD OR GREENHOUSE?",
-  "caption": "Fighting a losing battle against the January frost? \ud83e\udde4 Tell me straight: do you brave the icy dirt to start spring seeds, or do you curate the perfect plant collection in a heated glasshouse? Pick your poison, my friends.\n\n#WinterGardening #UrbanFarmers #GreenhouseLove #USAHobby #ThisOrThat #PlantParent",
+  "banner_text": "PORCH SIDE OR INSIDE?",
+  "caption": "It\u2019s freezing outside, but the warm cocoa and that snow view make the front porch swing so inviting. Do you brave the cold for the perfect winter photo, or do you stay wrapped in a blanket by the window? Pick 1 or 2. \ud83e\udde3\u2744\ufe0f\n\n#AppalachianLife #WinterChic #FrontPorchLiving #USATravel #CozySeason #SustainableLiving",
   "hashtags": [
-    "#WinterGardening",
-    "#UrbanFarmers",
-    "#GreenhouseLove",
-    "#USAHobby",
-    "#ThisOrThat",
-    "#PlantParent"
+    "#AppalachianLife",
+    "#WinterChic",
+    "#FrontPorchLiving",
+    "#USATravel",
+    "#CozySeason",
+    "#SustainableLiving"
   ],
-  "first_comment": "Be honest, what is the single most annoying winter gardening chore for you?",
-  "image_prompt_1": "A wide-angle shot of a frost-covered backyard vegetable garden in rural Pennsylvania, frozen soil beds with dormant stalks, quiet overcast winter sky, realism, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "A cozy interior view of a heated glass greenhouse in suburban New Jersey, lush potted tomato plants and leafy greens thriving, warm bulbs illuminating the greenery against the cold outside, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split image showing a frosted outdoor garden bed versus a lush indoor greenhouse with potted plants.",
+  "first_comment": "What\u2019s the one non-negotiable item you need on your porch in January?",
+  "image_prompt_1": "A wide shot of a rustic wooden front porch in the Blue Ridge Mountains, North Carolina, featuring a classic wrought-iron swing. The scene is blanketed in fresh, pristine snow, with icicles hanging from the roof eaves. In the foreground, a ceramic mug of hot cocoa with marshmallows sits on a small wooden side table. The background shows misty, snow-covered pine trees and distant blue mountains. The mood is serene and cold but inviting. photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "An interior view of a cozy sunroom attached to a cottage in Vermont. A large bay window looks out onto a heavy snowfall, with maple branches visible outside. Inside, thick wool blankets are draped over a leather armchair, and a fire pit insert glows warmly in the corner. A cat sleeps on a knitted cushion. The atmosphere is warm, yellow-lit, and extremely comfortable, contrasting with the cold blue tones of the snow outside. photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split image showing a snowy front porch swing with cocoa versus a warm sunroom with a cat and view of snowfall.",
   "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261204_112917.jpg"
+  "image_path": "generated_fb_posts/fb_viral_20261204_222331.jpg"
 }
