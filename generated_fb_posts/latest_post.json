@@ -1,20 +1,20 @@
 {
-  "niche": "Family Quilting Traditions",
+  "niche": "Snowy Mountain Chalet vs Coastal Winter Cottage",
   "style": "split",
-  "banner_text": "QUILT NIGHT PICK?",
-  "caption": "Is it the pressure of a tight deadline or the joy of a relaxed group project? Which quilter friend are you? Tell us below! \ud83e\uddf5\u2728\n\n#QuiltNight #HandmadeHome #USACrafts #CozyWinter #FamilyTraditions #ThisOrThat",
+  "banner_text": "WHICH WINTER ESCAPE?",
+  "caption": "If you could pack your bags today, would you choose a cozy alpine chalet tucked deep in the snowy Vermont woods or a breezy historic coastal cottage in Maine? Tell us your ultimate winter getaway spot below! \ud83c\udfd4\ufe0f\ud83c\udf0a\n\n#WinterGetaway #CozyVibes #CabinLife #USALife #ThisOrThat #TravelUSA",
   "hashtags": [
-    "#QuiltNight",
-    "#HandmadeHome",
-    "#USACrafts",
-    "#CozyWinter",
-    "#FamilyTraditions",
-    "#ThisOrThat"
+    "#WinterGetaway",
+    "#CozyVibes",
+    "#CabinLife",
+    "#USALife",
+    "#ThisOrThat",
+    "#TravelUSA"
   ],
-  "first_comment": "What kind of fabric do you keep in your 'emergency' stash? \ud83e\uddf6",
-  "image_prompt_1": "A close-up view of a cluttered sewing table in a cozy basement studio, featuring a half-finished patchwork quilt with vibrant autumn colors, a cup of warm tea with steam rising, scattered pins, and a vintage radio playing softly in the background, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "A wide shot of three women laughing while sitting on a heated porch swing in Tennessee, holding square quilt blocks, wearing thick wool sweaters, with a snowy mountain landscape and string lights in the background, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split screen showing a solitary quilter at a desk versus a group of friends crafting on a snowy porch.",
-  "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261205_041013.jpg"
+  "first_comment": "Are you heading for the snowy mountains or staying near the ocean this season?",
+  "image_prompt_1": "Split-screen side A: A warm, glowing rustic timber chalet nestled in the snowy woods of Vermont, smoke rising from the stone chimney, soft warm lights glowing from frosted windows, fresh white snow on pine trees, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "Split-screen side B: A charming weathered coastal New England cottage in Maine overlooking a moody winter ocean, soft warm interior light spilling onto a weathered wooden porch with a plaid blanket on a rocking chair, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split-screen comparison of a snowy Vermont mountain chalet on the left and a coastal Maine winter cottage on the right.",
+  "ai_source": "gemini:gemini-3.5-flash-lite",
+  "image_path": "generated_fb_posts/fb_viral_20261205_221332.jpg"
 }
