@@ -1,20 +1,20 @@
 {
-  "niche": "Appalachian Winter Porch Scapes",
+  "niche": "Family Quilting Traditions",
   "style": "split",
-  "banner_text": "PORCH SIDE OR INSIDE?",
-  "caption": "It\u2019s freezing outside, but the warm cocoa and that snow view make the front porch swing so inviting. Do you brave the cold for the perfect winter photo, or do you stay wrapped in a blanket by the window? Pick 1 or 2. \ud83e\udde3\u2744\ufe0f\n\n#AppalachianLife #WinterChic #FrontPorchLiving #USATravel #CozySeason #SustainableLiving",
+  "banner_text": "QUILT NIGHT PICK?",
+  "caption": "Is it the pressure of a tight deadline or the joy of a relaxed group project? Which quilter friend are you? Tell us below! \ud83e\uddf5\u2728\n\n#QuiltNight #HandmadeHome #USACrafts #CozyWinter #FamilyTraditions #ThisOrThat",
   "hashtags": [
-    "#AppalachianLife",
-    "#WinterChic",
-    "#FrontPorchLiving",
-    "#USATravel",
-    "#CozySeason",
-    "#SustainableLiving"
+    "#QuiltNight",
+    "#HandmadeHome",
+    "#USACrafts",
+    "#CozyWinter",
+    "#FamilyTraditions",
+    "#ThisOrThat"
   ],
-  "first_comment": "What\u2019s the one non-negotiable item you need on your porch in January?",
-  "image_prompt_1": "A wide shot of a rustic wooden front porch in the Blue Ridge Mountains, North Carolina, featuring a classic wrought-iron swing. The scene is blanketed in fresh, pristine snow, with icicles hanging from the roof eaves. In the foreground, a ceramic mug of hot cocoa with marshmallows sits on a small wooden side table. The background shows misty, snow-covered pine trees and distant blue mountains. The mood is serene and cold but inviting. photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "An interior view of a cozy sunroom attached to a cottage in Vermont. A large bay window looks out onto a heavy snowfall, with maple branches visible outside. Inside, thick wool blankets are draped over a leather armchair, and a fire pit insert glows warmly in the corner. A cat sleeps on a knitted cushion. The atmosphere is warm, yellow-lit, and extremely comfortable, contrasting with the cold blue tones of the snow outside. photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split image showing a snowy front porch swing with cocoa versus a warm sunroom with a cat and view of snowfall.",
+  "first_comment": "What kind of fabric do you keep in your 'emergency' stash? \ud83e\uddf6",
+  "image_prompt_1": "A close-up view of a cluttered sewing table in a cozy basement studio, featuring a half-finished patchwork quilt with vibrant autumn colors, a cup of warm tea with steam rising, scattered pins, and a vintage radio playing softly in the background, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "A wide shot of three women laughing while sitting on a heated porch swing in Tennessee, holding square quilt blocks, wearing thick wool sweaters, with a snowy mountain landscape and string lights in the background, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split screen showing a solitary quilter at a desk versus a group of friends crafting on a snowy porch.",
   "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261204_222331.jpg"
+  "image_path": "generated_fb_posts/fb_viral_20261205_041013.jpg"
 }
