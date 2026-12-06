@@ -1,20 +1,20 @@
 {
-  "niche": "Snowy Mountain Reading Nooks",
+  "niche": "Regional Sunday Night Diner Traditions",
   "style": "split",
-  "banner_text": "WHICH NOOK ARE YOU CLAIMING?",
-  "caption": "There is nothing quite like snow falling outside while you curl up with a blanket and a good book. Which of these cozy winter window nooks are you choosing for your weekend reading marathon? \ud83d\udcda\u2744\ufe0f\n\n#CozyVibes #WinterReading #SnowyCabin #BookNook #USALife #ThisOrThat",
+  "banner_text": "NORTHERN OR SOUTHERN?",
+  "caption": "There is no arguing with local comfort. Which Sunday night tradition makes your soul feel warm? 1 or 2? \ud83c\udf72\u2744\ufe0f\n\n#ComfortFood #SundayFun #USALife #DinerVibes #WinterComfort #Foodies",
   "hashtags": [
-    "#CozyVibes",
-    "#WinterReading",
-    "#SnowyCabin",
-    "#BookNook",
+    "#ComfortFood",
+    "#SundayFun",
     "#USALife",
-    "#ThisOrThat"
+    "#DinerVibes",
+    "#WinterComfort",
+    "#Foodies"
   ],
-  "first_comment": "Be honest, are you finishing the whole book in one afternoon or taking a nap halfway through?",
-  "image_prompt_1": "Split-screen left side: A cozy wooden window seat in an Aspen Colorado cabin, thick knit blanket, steaming mug of tea, soft falling snow visible through the frosted glass, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "Split-screen right side: A plush velvet armchair by a large picture window in a Vermont farmhouse, stacked vintage books, warm lamp glow, heavy snow blankets the pine trees outside, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Two cozy indoor winter reading nooks with snow falling outside large windows, set up for a relaxing weekend indoors.",
-  "ai_source": "gemini:gemini-3.5-flash-lite",
-  "image_path": "generated_fb_posts/fb_viral_20261206_034606.jpg"
+  "first_comment": "Do you cook it fresh or eat out? Tell me your pick!",
+  "image_prompt_1": "A rustic New England stone farmhouse kitchen with heavy snow falling outside the window, featuring a large pot of rich, steaming clam chowder with oyster crackers on the side, accompanied by a slice of cornbread and a mug of black coffee, warm candlelight illuminating the scene, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "A cozy Southwestern adobe home interior with a distant view of snow dusting the mesas outside, featuring a cast-iron skillet of hearty beef and bean chili with shredded cheese and sour cream, served with warm tortillas, soft ambient lighting from a paper lantern, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split display of two cozy indoor winter dinner scenes: a New England chowder meal and a Southwestern chili spread.",
+  "ai_source": "groq:qwen/qwen3.8-27b",
+  "image_path": "generated_fb_posts/fb_viral_20261206_221730.jpg"
 }
