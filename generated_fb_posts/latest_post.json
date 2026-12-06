@@ -1,20 +1,20 @@
 {
-  "niche": "Snowy Mountain Chalet vs Coastal Winter Cottage",
+  "niche": "Snowy Mountain Reading Nooks",
   "style": "split",
-  "banner_text": "WHICH WINTER ESCAPE?",
-  "caption": "If you could pack your bags today, would you choose a cozy alpine chalet tucked deep in the snowy Vermont woods or a breezy historic coastal cottage in Maine? Tell us your ultimate winter getaway spot below! \ud83c\udfd4\ufe0f\ud83c\udf0a\n\n#WinterGetaway #CozyVibes #CabinLife #USALife #ThisOrThat #TravelUSA",
+  "banner_text": "WHICH NOOK ARE YOU CLAIMING?",
+  "caption": "There is nothing quite like snow falling outside while you curl up with a blanket and a good book. Which of these cozy winter window nooks are you choosing for your weekend reading marathon? \ud83d\udcda\u2744\ufe0f\n\n#CozyVibes #WinterReading #SnowyCabin #BookNook #USALife #ThisOrThat",
   "hashtags": [
-    "#WinterGetaway",
     "#CozyVibes",
-    "#CabinLife",
+    "#WinterReading",
+    "#SnowyCabin",
+    "#BookNook",
     "#USALife",
-    "#ThisOrThat",
-    "#TravelUSA"
+    "#ThisOrThat"
   ],
-  "first_comment": "Are you heading for the snowy mountains or staying near the ocean this season?",
-  "image_prompt_1": "Split-screen side A: A warm, glowing rustic timber chalet nestled in the snowy woods of Vermont, smoke rising from the stone chimney, soft warm lights glowing from frosted windows, fresh white snow on pine trees, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "Split-screen side B: A charming weathered coastal New England cottage in Maine overlooking a moody winter ocean, soft warm interior light spilling onto a weathered wooden porch with a plaid blanket on a rocking chair, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split-screen comparison of a snowy Vermont mountain chalet on the left and a coastal Maine winter cottage on the right.",
+  "first_comment": "Be honest, are you finishing the whole book in one afternoon or taking a nap halfway through?",
+  "image_prompt_1": "Split-screen left side: A cozy wooden window seat in an Aspen Colorado cabin, thick knit blanket, steaming mug of tea, soft falling snow visible through the frosted glass, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "Split-screen right side: A plush velvet armchair by a large picture window in a Vermont farmhouse, stacked vintage books, warm lamp glow, heavy snow blankets the pine trees outside, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Two cozy indoor winter reading nooks with snow falling outside large windows, set up for a relaxing weekend indoors.",
   "ai_source": "gemini:gemini-3.5-flash-lite",
-  "image_path": "generated_fb_posts/fb_viral_20261205_221332.jpg"
+  "image_path": "generated_fb_posts/fb_viral_20261206_034606.jpg"
 }
