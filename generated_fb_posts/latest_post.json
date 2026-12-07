@@ -1,20 +1,20 @@
 {
-  "niche": "Regional Sunday Night Diner Traditions",
+  "niche": "Ski Chalet vs Ice Fishing Cabin",
   "style": "split",
-  "banner_text": "NORTHERN OR SOUTHERN?",
-  "caption": "There is no arguing with local comfort. Which Sunday night tradition makes your soul feel warm? 1 or 2? \ud83c\udf72\u2744\ufe0f\n\n#ComfortFood #SundayFun #USALife #DinerVibes #WinterComfort #Foodies",
+  "banner_text": "WHICH WINTER ESCAPE?",
+  "caption": "Nothing beats a cozy weekend getaway when the snow starts falling across the country. If you had to pick just one, are you heading to the modern ski chalet or the rustic ice fishing cabin?\n\n#CabinLife #WinterGetaway #CozyVibes #USALife #ThisOrThat #WeekendVibes",
   "hashtags": [
-    "#ComfortFood",
-    "#SundayFun",
+    "#CabinLife",
+    "#WinterGetaway",
+    "#CozyVibes",
     "#USALife",
-    "#DinerVibes",
-    "#WinterComfort",
-    "#Foodies"
+    "#ThisOrThat",
+    "#WeekendVibes"
   ],
-  "first_comment": "Do you cook it fresh or eat out? Tell me your pick!",
-  "image_prompt_1": "A rustic New England stone farmhouse kitchen with heavy snow falling outside the window, featuring a large pot of rich, steaming clam chowder with oyster crackers on the side, accompanied by a slice of cornbread and a mug of black coffee, warm candlelight illuminating the scene, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "A cozy Southwestern adobe home interior with a distant view of snow dusting the mesas outside, featuring a cast-iron skillet of hearty beef and bean chili with shredded cheese and sour cream, served with warm tortillas, soft ambient lighting from a paper lantern, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split display of two cozy indoor winter dinner scenes: a New England chowder meal and a Southwestern chili spread.",
-  "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261206_221730.jpg"
+  "first_comment": "Be honest, are you team hot cocoa by the slopes or team warming up by the ice hole? Let's hear it!",
+  "image_prompt_1": "A stunning modern glass and timber ski chalet nestled in the snowy mountains of Colorado, warm glowing lights from inside, towering pine trees heavy with snow, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "A cozy rustic wooden ice fishing cabin sitting on a frozen lake in Minnesota at dusk, smoke gently rising from the chimney, string lights on the porch, snow-covered landscape, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split screen showing a modern snow-covered ski chalet on the left and a cozy ice fishing cabin on a frozen lake on the right.",
+  "ai_source": "gemini:gemini-3.5-flash-lite",
+  "image_path": "generated_fb_posts/fb_viral_20261207_040848.jpg"
 }
