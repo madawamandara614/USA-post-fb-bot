@@ -1,20 +1,20 @@
 {
-  "niche": "Ski Chalet vs Ice Fishing Cabin",
+  "niche": "Restored Muscle Car Garage",
   "style": "split",
-  "banner_text": "WHICH WINTER ESCAPE?",
-  "caption": "Nothing beats a cozy weekend getaway when the snow starts falling across the country. If you had to pick just one, are you heading to the modern ski chalet or the rustic ice fishing cabin?\n\n#CabinLife #WinterGetaway #CozyVibes #USALife #ThisOrThat #WeekendVibes",
+  "banner_text": "GARAGE FRESH: 1 OR 2?",
+  "caption": "There\u2019s nothing quite like the smell of fresh paint and a rumbling engine after a long restoration. One is parked in a snowy Phoenix garage, the other in a smoky Detroit shop. Which one would you hop into first? \ud83c\udfce\ufe0f\n\n#MuscleCarLove #USACars #GarageDay #AmericanClassic #CarEnthusiast #ThisOrThat",
   "hashtags": [
-    "#CabinLife",
-    "#WinterGetaway",
-    "#CozyVibes",
-    "#USALife",
-    "#ThisOrThat",
-    "#WeekendVibes"
+    "#MuscleCarLove",
+    "#USACars",
+    "#GarageDay",
+    "#AmericanClassic",
+    "#CarEnthusiast",
+    "#ThisOrThat"
   ],
-  "first_comment": "Be honest, are you team hot cocoa by the slopes or team warming up by the ice hole? Let's hear it!",
-  "image_prompt_1": "A stunning modern glass and timber ski chalet nestled in the snowy mountains of Colorado, warm glowing lights from inside, towering pine trees heavy with snow, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "A cozy rustic wooden ice fishing cabin sitting on a frozen lake in Minnesota at dusk, smoke gently rising from the chimney, string lights on the porch, snow-covered landscape, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split screen showing a modern snow-covered ski chalet on the left and a cozy ice fishing cabin on a frozen lake on the right.",
-  "ai_source": "gemini:gemini-3.5-flash-lite",
-  "image_path": "generated_fb_posts/fb_viral_20261207_040848.jpg"
+  "first_comment": "Do you prefer the bright colors for winter or the matte blacks? Let us know your hot take!",
+  "image_prompt_1": "A vibrant orange 1969 Ford Mustang fastback parked inside a rustic, snow-covered barn garage in Arizona, steam rising from the engine, warm interior lighting contrasting with the cold blue snow outside, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "A matte black 1970 Dodge Charger inside a dimly lit, brick-walled auto shop in Detroit, snow falling outside the large industrial windows, cinematic moody lighting highlighting the chrome details, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Two classic American muscle cars, one orange in a snowy barn and one black in a shop, shown side-by-side for a preference choice.",
+  "ai_source": "groq:qwen/qwen3.8-27b",
+  "image_path": "generated_fb_posts/fb_viral_20261208_040352.jpg"
 }
