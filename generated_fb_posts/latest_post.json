@@ -1,20 +1,20 @@
 {
-  "niche": "Coastal Fog vs. Alpine Snow",
+  "niche": "Holiday Kitchen Coffee Rituals",
   "style": "split",
-  "banner_text": "FOGGY COAST OR SNOWY PEAKS?",
-  "caption": "Some of us chase the salty mist rolling off the Pacific, while others crave the silent white hush of the Rockies. Which winter escape makes your soul settle? \ud83e\udde3\ud83c\udfd4\ufe0f\n\n#CoastalVibes #MountainWinter #USATravel #CozySeason #ThisOrThat #HikingBliss",
+  "banner_text": "PICK YOUR WINTER BREW",
+  "caption": "Are you a 'Warm Kitchen' lover who grabs coffee by the stove, or a 'Balcony Breeze' fan who likes fresh winter air? Let us know if you're Team 1 or Team 2! \u2615\ufe0f\u2744\ufe0f\n\n#CoffeeLovers #WinterVibes #HomeDesign #USAFacebook #CozyCorner #ThisOrThat",
   "hashtags": [
-    "#CoastalVibes",
-    "#MountainWinter",
-    "#USATravel",
-    "#CozySeason",
-    "#ThisOrThat",
-    "#HikingBliss"
+    "#CoffeeLovers",
+    "#WinterVibes",
+    "#HomeDesign",
+    "#USAFacebook",
+    "#CozyCorner",
+    "#ThisOrThat"
   ],
-  "first_comment": "Do you prefer the sound of crashing waves or the crunch of fresh snow underfoot?",
-  "image_prompt_1": "A cozy cedar-planked beach cottage in Oregon with large windows looking out onto a foggy, gray winter ocean, warm interior light glowing from inside, bare trees silhouetted against the mist, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "A rustic log cabin in the Colorado Rockies surrounded by towering snow-covered pines, a wood-burning stove visible through the window, soft sunlight breaking through clouds, fluffy snow on the roof, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split image showing a foggy coastal cottage in Oregon next to a snowy mountain cabin in Colorado.",
+  "first_comment": "What is the first thing you add to your cup? Cream, sugar, or just pure black?",
+  "image_prompt_1": "A cozy, sun-drenched kitchen in a New England farmhouse with white shaker cabinets, a marble island, and steam rising from a ceramic mug on the counter, warm wood floors and soft morning light, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "A glass-paneled balcony overlooking a snowy cityscape in Chicago, featuring a heated stand, a chunky knit blanket, and a steaming mug of spiced coffee, crisp winter atmosphere with distant skyscrapers, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split screen showing a cozy indoor farmhouse kitchen coffee scene on the left and a snowy outdoor balcony coffee view on the right.",
   "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261208_080527.jpg"
+  "image_path": "generated_fb_posts/fb_viral_20261209_011242.jpg"
 }
