@@ -1,20 +1,20 @@
 {
-  "niche": "Holiday Kitchen Coffee Rituals",
+  "niche": "Southern Sunday Potluck vs Midwest Pie",
   "style": "split",
-  "banner_text": "PICK YOUR WINTER BREW",
-  "caption": "Are you a 'Warm Kitchen' lover who grabs coffee by the stove, or a 'Balcony Breeze' fan who likes fresh winter air? Let us know if you're Team 1 or Team 2! \u2615\ufe0f\u2744\ufe0f\n\n#CoffeeLovers #WinterVibes #HomeDesign #USAFacebook #CozyCorner #ThisOrThat",
+  "banner_text": "SUNDAY FEAST FIGHT",
+  "caption": "Set the table for the ultimate Sunday comfort show. Which spread makes your heart fuller: a slow-cooked low-country shrimp boil or a towering 4-layer apple crumble with vanilla ice cream? Pick your winning plate below. \ud83c\udf64\ud83e\udd67\n\n#SundayComfort #USAFoodie #CozyKitchen #ThisOrThat #SlowLiving #AmericanEats",
   "hashtags": [
-    "#CoffeeLovers",
-    "#WinterVibes",
-    "#HomeDesign",
-    "#USAFacebook",
-    "#CozyCorner",
-    "#ThisOrThat"
+    "#SundayComfort",
+    "#USAFoodie",
+    "#CozyKitchen",
+    "#ThisOrThat",
+    "#SlowLiving",
+    "#AmericanEats"
   ],
-  "first_comment": "What is the first thing you add to your cup? Cream, sugar, or just pure black?",
-  "image_prompt_1": "A cozy, sun-drenched kitchen in a New England farmhouse with white shaker cabinets, a marble island, and steam rising from a ceramic mug on the counter, warm wood floors and soft morning light, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "A glass-paneled balcony overlooking a snowy cityscape in Chicago, featuring a heated stand, a chunky knit blanket, and a steaming mug of spiced coffee, crisp winter atmosphere with distant skyscrapers, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split screen showing a cozy indoor farmhouse kitchen coffee scene on the left and a snowy outdoor balcony coffee view on the right.",
+  "first_comment": "What\u2019s the one side dish that absolutely MUST be on your chosen table? \ud83e\udd6c",
+  "image_prompt_1": "Close-up overhead shot of a rustic low-country shrimp boil on a blue-checkered tablecloth in a sunny Southern farmhouse kitchen, featuring cooked shrimp, corn, potatoes, and lemon wedges, steam rising in a cozy winter morning setting, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "Extreme close-up of a gooey, lattice-top apple crumble on a vintage plate inside a warm Midwestern cabin kitchen, with a scoop of melting vanilla ice cream and a dusting of cinnamon, snow visible through the window behind, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split screen comparing a steaming Southern shrimp boil and a warm apple crumble with ice cream in cozy American kitchens.",
   "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261209_011242.jpg"
+  "image_path": "generated_fb_posts/fb_viral_20261209_073444.jpg"
 }
