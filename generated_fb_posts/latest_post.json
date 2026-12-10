@@ -1,20 +1,20 @@
 {
-  "niche": "Winter BBQ & Smokehouse Comforts",
+  "niche": "Home Barista Aesthetics",
   "style": "split",
-  "banner_text": "SMOKE OR FIRE? PICK ONE",
-  "caption": "It\u2019s a snowy Saturday and the craving is real. Are you team slow-smoked brisket by the window or the crackling open fire pit for hot dogs? Tell me which one is calling your name right now. \ud83e\udd69\u2744\ufe0f\n\n#WinterBBQ #SmokeAndFire #USALife #CozyVibes #FoodieUSA #ThisOrThat",
+  "banner_text": "PICK YOUR POUR",
+  "caption": "Start your winter mornings by checking out these two stunning home coffee setups. Which setup would you choose to brew a perfect cup in the snow? 1 or 2? \u2615\u2744\ufe0f\n\n#CoffeeLovers #HomeBarista #CozyWinter #USHomeDecor #CafeAtHome #ThisOrThat",
   "hashtags": [
-    "#WinterBBQ",
-    "#SmokeAndFire",
-    "#USALife",
-    "#CozyVibes",
-    "#FoodieUSA",
+    "#CoffeeLovers",
+    "#HomeBarista",
+    "#CozyWinter",
+    "#USHomeDecor",
+    "#CafeAtHome",
     "#ThisOrThat"
   ],
-  "first_comment": "What\u2019s your secret sauce or topping for cold-weather grilling?",
-  "image_prompt_1": "Ultra-realistic horizontal editorial photo of a rustic Tennessee cabin interior with a large window overlooking heavy snowfall, featuring a professional offset smoker on the covered porch feeding into the scene, steam rising from a tray of sliced brisket on a wooden table, warm amber light, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "Ultra-realistic horizontal editorial photo of a cozy Midwest screened-in porch on a blustery winter evening, featuring a traditional charcoal kettle grill with glowing embers and hot dogs skewering, thick wool blankets draped over Adirondack chairs, snow accumulation on the roof, inviting warm string lights, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split screen showing a snowy cabin with a smoker on one side and a lit charcoal grill on a cozy porch on the other.",
+  "first_comment": "What\u2019s your absolute go-to hot drink when it\u2019s freezing outside?",
+  "image_prompt_1": "A rustic reclaimed wood shelf built into a snowy brick fireplace wall in a Vermont cabin, featuring vintage copper coffee kettles, stacks of paper bags, and a warm amber pendant light, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "A sleek modern quartz countertop corner in a Pacific Northwest contemporary home, featuring a matte black espresso machine, minimalist ceramic mugs, and a view of snow-dusted evergreens through a large window, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split image showing two different cozy home coffee station designs: one rustic near a fireplace, one modern with a snowy view.",
   "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261210_053453.jpg"
+  "image_path": "generated_fb_posts/fb_viral_20261210_111118.jpg"
 }
