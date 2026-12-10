@@ -1,20 +1,20 @@
 {
-  "niche": "Southern Sunday Potluck vs Midwest Pie",
+  "niche": "Winter BBQ & Smokehouse Comforts",
   "style": "split",
-  "banner_text": "SUNDAY FEAST FIGHT",
-  "caption": "Set the table for the ultimate Sunday comfort show. Which spread makes your heart fuller: a slow-cooked low-country shrimp boil or a towering 4-layer apple crumble with vanilla ice cream? Pick your winning plate below. \ud83c\udf64\ud83e\udd67\n\n#SundayComfort #USAFoodie #CozyKitchen #ThisOrThat #SlowLiving #AmericanEats",
+  "banner_text": "SMOKE OR FIRE? PICK ONE",
+  "caption": "It\u2019s a snowy Saturday and the craving is real. Are you team slow-smoked brisket by the window or the crackling open fire pit for hot dogs? Tell me which one is calling your name right now. \ud83e\udd69\u2744\ufe0f\n\n#WinterBBQ #SmokeAndFire #USALife #CozyVibes #FoodieUSA #ThisOrThat",
   "hashtags": [
-    "#SundayComfort",
-    "#USAFoodie",
-    "#CozyKitchen",
-    "#ThisOrThat",
-    "#SlowLiving",
-    "#AmericanEats"
+    "#WinterBBQ",
+    "#SmokeAndFire",
+    "#USALife",
+    "#CozyVibes",
+    "#FoodieUSA",
+    "#ThisOrThat"
   ],
-  "first_comment": "What\u2019s the one side dish that absolutely MUST be on your chosen table? \ud83e\udd6c",
-  "image_prompt_1": "Close-up overhead shot of a rustic low-country shrimp boil on a blue-checkered tablecloth in a sunny Southern farmhouse kitchen, featuring cooked shrimp, corn, potatoes, and lemon wedges, steam rising in a cozy winter morning setting, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "Extreme close-up of a gooey, lattice-top apple crumble on a vintage plate inside a warm Midwestern cabin kitchen, with a scoop of melting vanilla ice cream and a dusting of cinnamon, snow visible through the window behind, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split screen comparing a steaming Southern shrimp boil and a warm apple crumble with ice cream in cozy American kitchens.",
+  "first_comment": "What\u2019s your secret sauce or topping for cold-weather grilling?",
+  "image_prompt_1": "Ultra-realistic horizontal editorial photo of a rustic Tennessee cabin interior with a large window overlooking heavy snowfall, featuring a professional offset smoker on the covered porch feeding into the scene, steam rising from a tray of sliced brisket on a wooden table, warm amber light, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "Ultra-realistic horizontal editorial photo of a cozy Midwest screened-in porch on a blustery winter evening, featuring a traditional charcoal kettle grill with glowing embers and hot dogs skewering, thick wool blankets draped over Adirondack chairs, snow accumulation on the roof, inviting warm string lights, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split screen showing a snowy cabin with a smoker on one side and a lit charcoal grill on a cozy porch on the other.",
   "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261209_073444.jpg"
+  "image_path": "generated_fb_posts/fb_viral_20261210_053453.jpg"
 }
