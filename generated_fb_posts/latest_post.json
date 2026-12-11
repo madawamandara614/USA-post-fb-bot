@@ -1,20 +1,20 @@
 {
-  "niche": "Home Barista Aesthetics",
+  "niche": "Historic Brownstone Fireplace Nooks",
   "style": "split",
-  "banner_text": "PICK YOUR POUR",
-  "caption": "Start your winter mornings by checking out these two stunning home coffee setups. Which setup would you choose to brew a perfect cup in the snow? 1 or 2? \u2615\u2744\ufe0f\n\n#CoffeeLovers #HomeBarista #CozyWinter #USHomeDecor #CafeAtHome #ThisOrThat",
+  "banner_text": "WHICH CORNER ARE YOU CLAIMING?",
+  "caption": "Nothing beats curling up indoors with a great book while the winter wind blows outside. Would you rather claim the sunlit bay window seat or the deep velvet armchair right by the roaring brick fireplace? \ud83d\udecb\ufe0f\u2728\n\n#BrownstoneLiving #CozyVibes #HistoricHome #WinterNooks #USALife #ThisOrThat",
   "hashtags": [
-    "#CoffeeLovers",
-    "#HomeBarista",
-    "#CozyWinter",
-    "#USHomeDecor",
-    "#CafeAtHome",
+    "#BrownstoneLiving",
+    "#CozyVibes",
+    "#HistoricHome",
+    "#WinterNooks",
+    "#USALife",
     "#ThisOrThat"
   ],
-  "first_comment": "What\u2019s your absolute go-to hot drink when it\u2019s freezing outside?",
-  "image_prompt_1": "A rustic reclaimed wood shelf built into a snowy brick fireplace wall in a Vermont cabin, featuring vintage copper coffee kettles, stacks of paper bags, and a warm amber pendant light, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "A sleek modern quartz countertop corner in a Pacific Northwest contemporary home, featuring a matte black espresso machine, minimalist ceramic mugs, and a view of snow-dusted evergreens through a large window, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split image showing two different cozy home coffee station designs: one rustic near a fireplace, one modern with a snowy view.",
-  "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261210_111118.jpg"
+  "first_comment": "If you had to spend the entire weekend in one of these spots with no phone, which one are you picking?",
+  "image_prompt_1": "Split-screen photography showing a sunlit historic Boston brownstone bay window reading nook with plush velvet pillows and a steaming mug of tea, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "Split-screen photography showing a cozy historic Chicago brownstone living room corner with a roaring wood-burning fireplace and a deep leather armchair, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Side-by-side comparison of a sunlit historic brownstone window seat and a warm fireplace armchair.",
+  "ai_source": "gemini:gemini-3.5-flash-lite",
+  "image_path": "generated_fb_posts/fb_viral_20261211_073032.jpg"
 }
