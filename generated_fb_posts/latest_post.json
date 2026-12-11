@@ -1,20 +1,20 @@
 {
-  "niche": "Historic Brownstone Fireplace Nooks",
+  "niche": "Vintage Pickup Holiday Trees",
   "style": "split",
-  "banner_text": "WHICH CORNER ARE YOU CLAIMING?",
-  "caption": "Nothing beats curling up indoors with a great book while the winter wind blows outside. Would you rather claim the sunlit bay window seat or the deep velvet armchair right by the roaring brick fireplace? \ud83d\udecb\ufe0f\u2728\n\n#BrownstoneLiving #CozyVibes #HistoricHome #WinterNooks #USALife #ThisOrThat",
+  "banner_text": "WHICH TRUCK SIPS BETTER?",
+  "caption": "Nothing beats cruising down a snow-dusted Montana backroad to pick out the holiday evergreen. Are you riding in the classic red Ford or the vintage blue Chevy? Drop your pick below! \ud83c\udf32\u2744\ufe0f\n\n#VintageTrucks #HolidaySeason #WinterVibes #ClassicTrucks #MontanaLife #USALife",
   "hashtags": [
-    "#BrownstoneLiving",
-    "#CozyVibes",
-    "#HistoricHome",
-    "#WinterNooks",
-    "#USALife",
-    "#ThisOrThat"
+    "#VintageTrucks",
+    "#HolidaySeason",
+    "#WinterVibes",
+    "#ClassicTrucks",
+    "#MontanaLife",
+    "#USALife"
   ],
-  "first_comment": "If you had to spend the entire weekend in one of these spots with no phone, which one are you picking?",
-  "image_prompt_1": "Split-screen photography showing a sunlit historic Boston brownstone bay window reading nook with plush velvet pillows and a steaming mug of tea, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "Split-screen photography showing a cozy historic Chicago brownstone living room corner with a roaring wood-burning fireplace and a deep leather armchair, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Side-by-side comparison of a sunlit historic brownstone window seat and a warm fireplace armchair.",
+  "first_comment": "If you had to pick one to drive through a snowstorm this weekend, which keys are you grabbing?",
+  "image_prompt_1": "Split screen left side, a restored vintage cherry red 1950s pickup truck parked in a snow-covered pine forest in Montana, a fresh green Christmas tree tied securely in the truck bed, gentle snowflakes falling, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "Split screen right side, a vintage powder blue 1960s pickup truck parked outside a rustic wooden cabin with smoke rising from the stone chimney, holiday wreath on the grill, soft winter afternoon light, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Side by side comparison of a vintage red pickup truck and a vintage blue pickup truck in snowy winter settings.",
   "ai_source": "gemini:gemini-3.5-flash-lite",
-  "image_path": "generated_fb_posts/fb_viral_20261211_073032.jpg"
+  "image_path": "generated_fb_posts/fb_viral_20261211_115830.jpg"
 }
