@@ -1,20 +1,20 @@
 {
-  "niche": "Cozy Farmhouse Kitchens",
+  "niche": "Handmade Wooden Toys & Holiday Scroll Saw Workshop",
   "style": "split",
-  "banner_text": "WHICH ONE ARE YOU BAKING IN?",
-  "caption": "Nothing beats warming up the whole house with a fresh homemade bake on a frosty winter afternoon. If you had to spend the weekend in one of these rustic farmhouse kitchens, which one are you picking?\n\n#FarmhouseKitchen #CozyVibes #BakingSeason #HomeSweetHome #USALife #ThisOrThat",
+  "banner_text": "WHICH TOY ARE YOU CARVING?",
+  "caption": "Nothing beats spending a snowy winter afternoon out in a warm garage workshop making heirloom wooden toys. If you had to pick just one to craft for the family this weekend, are you going with the classic rocking horse or the vintage pickup truck?\n\n#Woodworking #HandmadeToys #DIYWorkshop #MakerLife #CozyVibes #USALife",
   "hashtags": [
-    "#FarmhouseKitchen",
+    "#Woodworking",
+    "#HandmadeToys",
+    "#DIYWorkshop",
+    "#MakerLife",
     "#CozyVibes",
-    "#BakingSeason",
-    "#HomeSweetHome",
-    "#USALife",
-    "#ThisOrThat"
+    "#USALife"
   ],
-  "first_comment": "Be honest, are you team sourdough starter or team sweet cinnamon rolls?",
-  "image_prompt_1": "Split screen left side, a cozy rustic Vermont farmhouse kitchen with white shaker cabinets, a large flour-dusted wooden island, a warm cast iron dutch oven, and glowing golden sunlight streaming through frosted glass windows, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "Split screen right side, an antique Pennsylvania farmhouse kitchen featuring exposed timber ceiling beams, open shelving lined with stoneware, a large simmering pot on a vintage gas stove, and soft warm light, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split screen comparison of two warm rustic American farmhouse kitchens styled for winter baking with wood accents and natural light.",
+  "first_comment": "Are you more of a scroll saw fan or do you prefer working with a traditional hand plane?",
+  "image_prompt_1": "Split screen left side: A close-up of an American woodworker's hands carefully sanding a handcrafted wooden rocking horse on a workbench covered in sawdust, warm overhead pendant lamp light, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "Split screen right side: A finished handcrafted wooden toy pickup truck sitting on a rustic workbench next to vintage woodworking tools and wood shavings, warm cozy garage atmosphere, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split screen photo comparing a handmade wooden rocking horse and a vintage wooden toy truck in a cozy workshop.",
   "ai_source": "gemini:gemini-3.5-flash-lite",
-  "image_path": "generated_fb_posts/fb_viral_20261212_072740.jpg"
+  "image_path": "generated_fb_posts/fb_viral_20261212_121533.jpg"
 }
