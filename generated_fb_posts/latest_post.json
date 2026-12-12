@@ -1,20 +1,20 @@
 {
-  "niche": "Vintage Pickup Holiday Trees",
+  "niche": "Cozy Farmhouse Kitchens",
   "style": "split",
-  "banner_text": "WHICH TRUCK SIPS BETTER?",
-  "caption": "Nothing beats cruising down a snow-dusted Montana backroad to pick out the holiday evergreen. Are you riding in the classic red Ford or the vintage blue Chevy? Drop your pick below! \ud83c\udf32\u2744\ufe0f\n\n#VintageTrucks #HolidaySeason #WinterVibes #ClassicTrucks #MontanaLife #USALife",
+  "banner_text": "WHICH ONE ARE YOU BAKING IN?",
+  "caption": "Nothing beats warming up the whole house with a fresh homemade bake on a frosty winter afternoon. If you had to spend the weekend in one of these rustic farmhouse kitchens, which one are you picking?\n\n#FarmhouseKitchen #CozyVibes #BakingSeason #HomeSweetHome #USALife #ThisOrThat",
   "hashtags": [
-    "#VintageTrucks",
-    "#HolidaySeason",
-    "#WinterVibes",
-    "#ClassicTrucks",
-    "#MontanaLife",
-    "#USALife"
+    "#FarmhouseKitchen",
+    "#CozyVibes",
+    "#BakingSeason",
+    "#HomeSweetHome",
+    "#USALife",
+    "#ThisOrThat"
   ],
-  "first_comment": "If you had to pick one to drive through a snowstorm this weekend, which keys are you grabbing?",
-  "image_prompt_1": "Split screen left side, a restored vintage cherry red 1950s pickup truck parked in a snow-covered pine forest in Montana, a fresh green Christmas tree tied securely in the truck bed, gentle snowflakes falling, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "Split screen right side, a vintage powder blue 1960s pickup truck parked outside a rustic wooden cabin with smoke rising from the stone chimney, holiday wreath on the grill, soft winter afternoon light, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Side by side comparison of a vintage red pickup truck and a vintage blue pickup truck in snowy winter settings.",
+  "first_comment": "Be honest, are you team sourdough starter or team sweet cinnamon rolls?",
+  "image_prompt_1": "Split screen left side, a cozy rustic Vermont farmhouse kitchen with white shaker cabinets, a large flour-dusted wooden island, a warm cast iron dutch oven, and glowing golden sunlight streaming through frosted glass windows, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "Split screen right side, an antique Pennsylvania farmhouse kitchen featuring exposed timber ceiling beams, open shelving lined with stoneware, a large simmering pot on a vintage gas stove, and soft warm light, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split screen comparison of two warm rustic American farmhouse kitchens styled for winter baking with wood accents and natural light.",
   "ai_source": "gemini:gemini-3.5-flash-lite",
-  "image_path": "generated_fb_posts/fb_viral_20261211_115830.jpg"
+  "image_path": "generated_fb_posts/fb_viral_20261212_072740.jpg"
 }
