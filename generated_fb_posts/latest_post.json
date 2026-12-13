@@ -1,20 +1,20 @@
 {
-  "niche": "Porch Sitter Feast vs. Indoor Hearth",
+  "niche": "Vintage Pickup Truck Winter Tree Haul",
   "style": "split",
-  "banner_text": "OUTDOOR OR INDOOR HEARTH?",
-  "caption": "It\u2019s a crisp Saturday morning. Which side of the house are you settling into for breakfast? 1. Warm air and snow view or 2. Deep cozy glow? \ud83c\udf4e\u2615\n\n#PorchSeason #CozyBreakfast #USAWinter #ThisOrThat #SlowLiving #HomeComforts",
+  "banner_text": "WHICH TRUCK ARE YOU DRIVING?",
+  "caption": "Nothing beats the charm of an old-school classic haul through the snowy country roads. Would you take out the vintage red Ford or the classic blue Chevy for the weekend tree hunt?\n\n#VintageTrucks #ClassicTrucks #WinterVibes #CountryLiving #USALife #ThisOrThat",
   "hashtags": [
-    "#PorchSeason",
-    "#CozyBreakfast",
-    "#USAWinter",
-    "#ThisOrThat",
-    "#SlowLiving",
-    "#HomeComforts"
+    "#VintageTrucks",
+    "#ClassicTrucks",
+    "#WinterVibes",
+    "#CountryLiving",
+    "#USALife",
+    "#ThisOrThat"
   ],
-  "first_comment": "Do you eat outside even when it\u2019s freezing? Be honest! \u2744\ufe0f",
-  "image_prompt_1": "A rustic wooden porch in Vermont covered in fresh snow, a heavy wool blanket draped over a chair, a steaming mug of hot apple cider on a small side table, view of snowy pine trees in the background, peaceful morning atmosphere, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "A narrow cozy nook inside a historic New England home, a crackling wood-burning fireplace casting warm orange light, a person reading a book in a plush armchair, a bowl of oatmeal on a low table nearby, intimate and warm interior design, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split image showing a snowy porch with cider vs. a cozy fireplace nook with breakfast.",
-  "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261213_055221.jpg"
+  "first_comment": "Are you taking the red or the blue out into the snow today?",
+  "image_prompt_1": "Split-screen side A: a vintage 1950s bright red pickup truck parked in a snowy New England pine forest, a freshly cut Christmas tree tied securely in the truck bed, soft snowfall, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "Split-screen side B: a vintage 1960s classic blue pickup truck parked on a frosty country dirt road in upstate New York, a pine tree loaded in the back, misty winter morning, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split screen photo showing a vintage red pickup truck and a classic blue pickup truck loaded with winter pine trees in snowy American landscapes.",
+  "ai_source": "gemini:gemini-3.5-flash-lite",
+  "image_path": "generated_fb_posts/fb_viral_20261213_095801.jpg"
 }
