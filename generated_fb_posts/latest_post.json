@@ -1,20 +1,20 @@
 {
-  "niche": "Handmade Wooden Toys & Holiday Scroll Saw Workshop",
+  "niche": "Porch Sitter Feast vs. Indoor Hearth",
   "style": "split",
-  "banner_text": "WHICH TOY ARE YOU CARVING?",
-  "caption": "Nothing beats spending a snowy winter afternoon out in a warm garage workshop making heirloom wooden toys. If you had to pick just one to craft for the family this weekend, are you going with the classic rocking horse or the vintage pickup truck?\n\n#Woodworking #HandmadeToys #DIYWorkshop #MakerLife #CozyVibes #USALife",
+  "banner_text": "OUTDOOR OR INDOOR HEARTH?",
+  "caption": "It\u2019s a crisp Saturday morning. Which side of the house are you settling into for breakfast? 1. Warm air and snow view or 2. Deep cozy glow? \ud83c\udf4e\u2615\n\n#PorchSeason #CozyBreakfast #USAWinter #ThisOrThat #SlowLiving #HomeComforts",
   "hashtags": [
-    "#Woodworking",
-    "#HandmadeToys",
-    "#DIYWorkshop",
-    "#MakerLife",
-    "#CozyVibes",
-    "#USALife"
+    "#PorchSeason",
+    "#CozyBreakfast",
+    "#USAWinter",
+    "#ThisOrThat",
+    "#SlowLiving",
+    "#HomeComforts"
   ],
-  "first_comment": "Are you more of a scroll saw fan or do you prefer working with a traditional hand plane?",
-  "image_prompt_1": "Split screen left side: A close-up of an American woodworker's hands carefully sanding a handcrafted wooden rocking horse on a workbench covered in sawdust, warm overhead pendant lamp light, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "Split screen right side: A finished handcrafted wooden toy pickup truck sitting on a rustic workbench next to vintage woodworking tools and wood shavings, warm cozy garage atmosphere, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split screen photo comparing a handmade wooden rocking horse and a vintage wooden toy truck in a cozy workshop.",
-  "ai_source": "gemini:gemini-3.5-flash-lite",
-  "image_path": "generated_fb_posts/fb_viral_20261212_121533.jpg"
+  "first_comment": "Do you eat outside even when it\u2019s freezing? Be honest! \u2744\ufe0f",
+  "image_prompt_1": "A rustic wooden porch in Vermont covered in fresh snow, a heavy wool blanket draped over a chair, a steaming mug of hot apple cider on a small side table, view of snowy pine trees in the background, peaceful morning atmosphere, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "A narrow cozy nook inside a historic New England home, a crackling wood-burning fireplace casting warm orange light, a person reading a book in a plush armchair, a bowl of oatmeal on a low table nearby, intimate and warm interior design, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split image showing a snowy porch with cider vs. a cozy fireplace nook with breakfast.",
+  "ai_source": "groq:qwen/qwen3.8-27b",
+  "image_path": "generated_fb_posts/fb_viral_20261213_055221.jpg"
 }
