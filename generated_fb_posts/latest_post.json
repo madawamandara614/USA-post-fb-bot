@@ -1,20 +1,20 @@
 {
-  "niche": "Vintage Pickup Truck Winter Tree Haul",
+  "niche": "Handmade Quilt Nooks",
   "style": "split",
-  "banner_text": "WHICH TRUCK ARE YOU DRIVING?",
-  "caption": "Nothing beats the charm of an old-school classic haul through the snowy country roads. Would you take out the vintage red Ford or the classic blue Chevy for the weekend tree hunt?\n\n#VintageTrucks #ClassicTrucks #WinterVibes #CountryLiving #USALife #ThisOrThat",
+  "banner_text": "WHICH QUILT RECALLS HOME?",
+  "caption": "There is nothing quite like wrapping up in a handmade patchwork quilt on a snowy afternoon. Do you love #1 with the classic Americana star block, or #2 with the cozy forest cabin log cabin design? \ud83d\udecb\ufe0f\n\n#QuiltLove #CozyVibes #HandmadeHome #WinterNooks #USALife #ThisOrThat",
   "hashtags": [
-    "#VintageTrucks",
-    "#ClassicTrucks",
-    "#WinterVibes",
-    "#CountryLiving",
+    "#QuiltLove",
+    "#CozyVibes",
+    "#HandmadeHome",
+    "#WinterNooks",
     "#USALife",
     "#ThisOrThat"
   ],
-  "first_comment": "Are you taking the red or the blue out into the snow today?",
-  "image_prompt_1": "Split-screen side A: a vintage 1950s bright red pickup truck parked in a snowy New England pine forest, a freshly cut Christmas tree tied securely in the truck bed, soft snowfall, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "Split-screen side B: a vintage 1960s classic blue pickup truck parked on a frosty country dirt road in upstate New York, a pine tree loaded in the back, misty winter morning, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split screen photo showing a vintage red pickup truck and a classic blue pickup truck loaded with winter pine trees in snowy American landscapes.",
+  "first_comment": "Tell me your favorite pattern below! Did your grandma make one just like these?",
+  "image_prompt_1": "Split-screen left side: A cozy Vermont living room featuring a vintage red, white, and blue patchwork star quilt draped elegantly over a weathered rocking chair by a stone fireplace, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "Split-screen right side: A sunlit Minnesota farmhouse reading corner with a green and earthy log cabin patterned handmade quilt piled high on a rustic wooden bench next to a frosted window, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Side by side comparison of two cozy American living spaces featuring handmade patchwork quilts draped over rustic furniture.",
   "ai_source": "gemini:gemini-3.5-flash-lite",
-  "image_path": "generated_fb_posts/fb_viral_20261213_095801.jpg"
+  "image_path": "generated_fb_posts/fb_viral_20261214_052951.jpg"
 }
