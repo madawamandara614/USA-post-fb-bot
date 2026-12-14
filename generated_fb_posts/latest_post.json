@@ -1,20 +1,20 @@
 {
-  "niche": "Handmade Quilt Nooks",
+  "niche": "Dream Garage & Workshop Zones",
   "style": "split",
-  "banner_text": "WHICH QUILT RECALLS HOME?",
-  "caption": "There is nothing quite like wrapping up in a handmade patchwork quilt on a snowy afternoon. Do you love #1 with the classic Americana star block, or #2 with the cozy forest cabin log cabin design? \ud83d\udecb\ufe0f\n\n#QuiltLove #CozyVibes #HandmadeHome #WinterNooks #USALife #ThisOrThat",
+  "banner_text": "WHERE DO YOU CREATE?",
+  "caption": "Are you a 'organized tool wall' person or do you live for the cluttered, creative chaos of a real project in progress? Be honest\u2014image 1 or image 2? \ud83c\udfd7\ufe0f\ud83d\udd28\n\n#ManCaveGoals #WorkshopLife #DreamGarage #USACraftsman #ThisOrThat #RestoProject",
   "hashtags": [
-    "#QuiltLove",
-    "#CozyVibes",
-    "#HandmadeHome",
-    "#WinterNooks",
-    "#USALife",
-    "#ThisOrThat"
+    "#ManCaveGoals",
+    "#WorkshopLife",
+    "#DreamGarage",
+    "#USACraftsman",
+    "#ThisOrThat",
+    "#RestoProject"
   ],
-  "first_comment": "Tell me your favorite pattern below! Did your grandma make one just like these?",
-  "image_prompt_1": "Split-screen left side: A cozy Vermont living room featuring a vintage red, white, and blue patchwork star quilt draped elegantly over a weathered rocking chair by a stone fireplace, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "Split-screen right side: A sunlit Minnesota farmhouse reading corner with a green and earthy log cabin patterned handmade quilt piled high on a rustic wooden bench next to a frosted window, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Side by side comparison of two cozy American living spaces featuring handmade patchwork quilts draped over rustic furniture.",
-  "ai_source": "gemini:gemini-3.5-flash-lite",
-  "image_path": "generated_fb_posts/fb_viral_20261214_052951.jpg"
+  "first_comment": "What's the one tool you absolutely cannot live without? \ud83d\udc47",
+  "image_prompt_1": "A pristine, modern suburban garage in Oregon featuring seamless epoxy floors, laser-organized pegboard walls with shiny hand tools, and a clean bench, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "A cozy, rustic detached workshop in Vermont filled with sawdust on the floor, a well-worn workbench with clamps and wood shavings, warm string lights, and a vintage ladder, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Two garage styles: one is tidy and modern with organized tools, the other is rustic and cluttered with wood shavings.",
+  "ai_source": "groq:qwen/qwen3.8-27b",
+  "image_path": "generated_fb_posts/fb_viral_20261214_103655.jpg"
 }
