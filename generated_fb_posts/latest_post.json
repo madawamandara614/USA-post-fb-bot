@@ -1,20 +1,20 @@
 {
-  "niche": "Winter RV Park Scenic Views",
+  "niche": "Garage Woodworking vs Studio Craft",
   "style": "split",
-  "banner_text": "SNOWY CAMPING PICK",
-  "caption": "Craving the quiet of a snowy national park or the cozy warmth of a heated slide-out? Drop your favorite winter camping vibe below. Which scene makes you want to book a trip immediately? \ud83c\udfd4\ufe0f\u2615\n\n#RVLife #NationalParksUSA #WinterCamping #SnowyVibes #TravelUSA #ThisOrThat",
+  "banner_text": "GARAGE OR STUDIO?",
+  "caption": "Are you team chaotic garage workshop with sawdust in the air, or the clean, silent retreat of a dedicated craft studio? Pick your winter crafting vibe below. \ud83e\ude9a\ud83c\udfe0\n\n#WoodworkingLife #DreamGarage #CraftyVibes #USALife #ThisOrThat #WinterHobby",
   "hashtags": [
-    "#RVLife",
-    "#NationalParksUSA",
-    "#WinterCamping",
-    "#SnowyVibes",
-    "#TravelUSA",
-    "#ThisOrThat"
+    "#WoodworkingLife",
+    "#DreamGarage",
+    "#CraftyVibes",
+    "#USALife",
+    "#ThisOrThat",
+    "#WinterHobby"
   ],
-  "first_comment": "What\u2019s the one essential winter camping gear item you never forget to pack?",
-  "image_prompt_1": "A pristine, snow-covered landscape in a remote national park with towering pine trees covered in heavy snow, a classic red RV parked in the distance on a gravel road, mist rising from the ground, serene and isolated atmosphere, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "Interior view of a cozy, modern RV living room with warm cinematic lighting, a small electric fireplace glowing, thick blankets on a sofa, a steaming mug on the table, snow visible through the window outside, inviting and warm atmosphere, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split image showing a snowy park landscape with an RV vs. the warm interior of an RV with a fireplace.",
+  "first_comment": "What\u2019s the one tool you absolutely cannot live without in your space?",
+  "image_prompt_1": "A cluttered but organized American garage workshop in a snowy suburb, featuring a workbench covered in wood shavings, power tools, and a half-finished wooden chair, warm overhead work lights contrasting with the cold blue light from the open garage door, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "A pristine, minimalist home craft studio with large windows overlooking a snowy pine forest, featuring a clean white desk, delicate hand tools, and a small potted plant, soft diffused daylight, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split screen showing a messy garage workshop with wood shavings versus a clean, bright craft studio with a snowy view.",
   "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261215_115424.jpg"
+  "image_path": "generated_fb_posts/fb_viral_20261215_163522.jpg"
 }
