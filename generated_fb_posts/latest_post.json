@@ -1,20 +1,20 @@
 {
-  "niche": "Snowbound Mountain Library Coffee Bars",
+  "niche": "Backyard Smoker Showdown",
   "style": "split",
-  "banner_text": "WHICH COZY NOOK?",
-  "caption": "Nothing beats a steaming hot brew while watching the snow fall deep in the mountains. If you had to claim one of these rustic library coffee bars for the weekend, are you picking cozy setup 1 or 2? \u2615\u2744\ufe0f\n\n#CabinLife #CozyVibes #CoffeeBar #MountainHome #ThisOrThat #USALife",
+  "banner_text": "PICK YOUR SMOKER",
+  "caption": "Folks, it\u2019s the ultimate backyard battle. \ud83c\udf56 Which setup do you trust for a flawless holiday feast: the classic offset or the efficient drum? Tell us your go-to for that perfect bark.\n\n#BackyardBBQ #SmokerLife #HolidayGrilling #USAFoodie #ThisOrThat #MeatLovers",
   "hashtags": [
-    "#CabinLife",
-    "#CozyVibes",
-    "#CoffeeBar",
-    "#MountainHome",
+    "#BackyardBBQ",
+    "#SmokerLife",
+    "#HolidayGrilling",
+    "#USAFoodie",
     "#ThisOrThat",
-    "#USALife"
+    "#MeatLovers"
   ],
-  "first_comment": "Tell us, what is your absolute go-to coffee flavor when you are snowed in?",
-  "image_prompt_1": "Split screen left side, a rustic log cabin library corner in Aspen, Colorado, featuring a built-in espresso bar with dark wood shelving, overflowing hardcover books, glowing amber reading lamp, and a steaming ceramic mug, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "Split screen right side, a cozy winter chalet coffee nook in Lake Tahoe, California, featuring a white stone hearth, French press coffee setup, stacked vintage novels, pine branch decor, and soft flickering candlelight, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Side-by-side split view of two cozy mountain cabin library coffee bars with warm lighting, books, and steaming mugs of coffee.",
-  "ai_source": "gemini:gemini-3.5-flash-lite",
-  "image_path": "generated_fb_posts/fb_viral_20261216_072014.jpg"
+  "first_comment": "Do you stick to beef ribs or switch to pork shoulders this time of year? Let\u2019s hear your strategy!",
+  "image_prompt_1": "A weathered, rust-colored offset barrel smoker saturated with wood smoke in a snowy Texas backyard at dusk, glowing embers visible through the door, snow piled on the lid, wooden pallets stacked nearby, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "A polished stainless steel kettle smoker sitting on a clean concrete patio in a New England suburb, visible heat haze rising from the vent, fresh snow on the ground, warm light spilling from the hallway door in the background, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split screen showing a rusty offset smoker in snow versus a stainless steel kettle smoker on a patio.",
+  "ai_source": "groq:qwen/qwen3.8-27b",
+  "image_path": "generated_fb_posts/fb_viral_20261216_100838.jpg"
 }
