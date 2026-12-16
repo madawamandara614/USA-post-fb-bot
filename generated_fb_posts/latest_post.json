@@ -1,20 +1,20 @@
 {
-  "niche": "Backyard Smoker Showdown",
+  "niche": "Prairie Quilt Snow Nights",
   "style": "split",
-  "banner_text": "PICK YOUR SMOKER",
-  "caption": "Folks, it\u2019s the ultimate backyard battle. \ud83c\udf56 Which setup do you trust for a flawless holiday feast: the classic offset or the efficient drum? Tell us your go-to for that perfect bark.\n\n#BackyardBBQ #SmokerLife #HolidayGrilling #USAFoodie #ThisOrThat #MeatLovers",
+  "banner_text": "QUILT OR KNIT?",
+  "caption": "There\u2019s a distinct kind of peace that settles in when the snow falls outside and your hands are busy. Are you more of a patchwork quilt maker or a chunky knit sweater crafter this winter? Tell us below!\u2744\ufe0f\ud83e\uddf6\n\n#HandmadeAmerica #WinterCrafts #CozyHomeDecor #USAFarmLife #SlowLiving #TextileArt",
   "hashtags": [
-    "#BackyardBBQ",
-    "#SmokerLife",
-    "#HolidayGrilling",
-    "#USAFoodie",
-    "#ThisOrThat",
-    "#MeatLovers"
+    "#HandmadeAmerica",
+    "#WinterCrafts",
+    "#CozyHomeDecor",
+    "#USAFarmLife",
+    "#SlowLiving",
+    "#TextileArt"
   ],
-  "first_comment": "Do you stick to beef ribs or switch to pork shoulders this time of year? Let\u2019s hear your strategy!",
-  "image_prompt_1": "A weathered, rust-colored offset barrel smoker saturated with wood smoke in a snowy Texas backyard at dusk, glowing embers visible through the door, snow piled on the lid, wooden pallets stacked nearby, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "A polished stainless steel kettle smoker sitting on a clean concrete patio in a New England suburb, visible heat haze rising from the vent, fresh snow on the ground, warm light spilling from the hallway door in the background, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split screen showing a rusty offset smoker in snow versus a stainless steel kettle smoker on a patio.",
+  "first_comment": "What\u2019s the first craft project you tackle when the heaters kick on? Share your favorite cozy hobby!",
+  "image_prompt_1": "A wide-angle shot of a rustic midwest farmhouse living room with snow visible through a large window, featuring a half-finished colorful patchwork quilt on a frame, warm lamp light, soft textures, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "A close-up horizontal view of hands wrapping thick cream-colored yarn around a wooden knitting needle near a crackling fireplace hearth, wool sweater in progress, cozy socks nearby, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split screen showing a hand-painted patchwork quilt on a frame versus chunky wool knitting near a fireplace.",
   "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261216_100838.jpg"
+  "image_path": "generated_fb_posts/fb_viral_20261216_223232.jpg"
 }
