@@ -1,20 +1,20 @@
 {
-  "niche": "Colorado Winter Getaway",
+  "niche": "Golden Retriever Scenic Hikes",
   "style": "split",
-  "banner_text": "WHICH CABIN IS YOURS?",
-  "caption": "If you could escape to Colorado for a snowy winter weekend, would you choose the Aspen ski-slope A-frame or the secluded pine-ridge chalet? Tell us your pick in the comments! \ud83c\udfd4\ufe0f\u2615\n\n#Colorado #CabinLife #WinterVibes #USALife #ThisOrThat #CozyHome",
+  "banner_text": "IDEAL WINTER TRAIL",
+  "caption": "Woof! Take your best friend out for a winter stroll. Which scenic route sounds like the perfect day off? 1 or 2? \ud83d\udc3e\u2744\ufe0f\n\n#GoldenRetrieverLife #WinterHiking #DogLovers #USATravel #NaturePhotography #ThisOrThat",
   "hashtags": [
-    "#Colorado",
-    "#CabinLife",
-    "#WinterVibes",
-    "#USALife",
-    "#ThisOrThat",
-    "#CozyHome"
+    "#GoldenRetrieverLife",
+    "#WinterHiking",
+    "#DogLovers",
+    "#USATravel",
+    "#NaturePhotography",
+    "#ThisOrThat"
   ],
-  "first_comment": "Are you heading straight for the ski slopes or staying inside by the fireplace with a warm drink?",
-  "image_prompt_1": "Split screen left side: A cozy modern A-frame ski cabin nestled in deep snow in the Colorado Rockies, glowing warm lights from large windows, majestic pine trees covered in fresh white powder, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "Split screen right side: A secluded rustic log chalet on a snowy ridge in Colorado overlooking a frozen valley, smoke gently rising from the stone chimney at sunset, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split-screen photo showing two snowy winter cabins in Colorado, one an A-frame and the other a rustic chalet.",
-  "ai_source": "gemini:gemini-3.5-flash-lite",
-  "image_path": "generated_fb_posts/fb_viral_20261217_030844.jpg"
+  "first_comment": "What\u2019s your pup\u2019s favorite trail in the Midwest or East Coast?",
+  "image_prompt_1": "A happy golden retriever wearing a red bandana hiking on a snowy trail through a dense pine forest in the Blue Ridge Mountains of North Carolina, frozen water droplets on branches, soft white snow on the ground, the dog paused looking up with anticipation, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "A golden retriever standing on a rocky overlook in the Great Smoky Mountains of Tennessee, overlooking a frozen lake and misty valleys, snow dusting the peaks, the dog wearing a cozy knitted harness, crisp winter morning air, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Two options for winter hiking with a golden retriever: snowy pine forest vs. mountain overlook.",
+  "ai_source": "groq:qwen/qwen3.8-27b",
+  "image_path": "generated_fb_posts/fb_viral_20261217_193628.jpg"
 }
