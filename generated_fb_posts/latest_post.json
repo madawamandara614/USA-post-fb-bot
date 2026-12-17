@@ -1,20 +1,20 @@
 {
-  "niche": "Prairie Quilt Snow Nights",
+  "niche": "Colorado Winter Getaway",
   "style": "split",
-  "banner_text": "QUILT OR KNIT?",
-  "caption": "There\u2019s a distinct kind of peace that settles in when the snow falls outside and your hands are busy. Are you more of a patchwork quilt maker or a chunky knit sweater crafter this winter? Tell us below!\u2744\ufe0f\ud83e\uddf6\n\n#HandmadeAmerica #WinterCrafts #CozyHomeDecor #USAFarmLife #SlowLiving #TextileArt",
+  "banner_text": "WHICH CABIN IS YOURS?",
+  "caption": "If you could escape to Colorado for a snowy winter weekend, would you choose the Aspen ski-slope A-frame or the secluded pine-ridge chalet? Tell us your pick in the comments! \ud83c\udfd4\ufe0f\u2615\n\n#Colorado #CabinLife #WinterVibes #USALife #ThisOrThat #CozyHome",
   "hashtags": [
-    "#HandmadeAmerica",
-    "#WinterCrafts",
-    "#CozyHomeDecor",
-    "#USAFarmLife",
-    "#SlowLiving",
-    "#TextileArt"
+    "#Colorado",
+    "#CabinLife",
+    "#WinterVibes",
+    "#USALife",
+    "#ThisOrThat",
+    "#CozyHome"
   ],
-  "first_comment": "What\u2019s the first craft project you tackle when the heaters kick on? Share your favorite cozy hobby!",
-  "image_prompt_1": "A wide-angle shot of a rustic midwest farmhouse living room with snow visible through a large window, featuring a half-finished colorful patchwork quilt on a frame, warm lamp light, soft textures, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "A close-up horizontal view of hands wrapping thick cream-colored yarn around a wooden knitting needle near a crackling fireplace hearth, wool sweater in progress, cozy socks nearby, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split screen showing a hand-painted patchwork quilt on a frame versus chunky wool knitting near a fireplace.",
-  "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261216_223232.jpg"
+  "first_comment": "Are you heading straight for the ski slopes or staying inside by the fireplace with a warm drink?",
+  "image_prompt_1": "Split screen left side: A cozy modern A-frame ski cabin nestled in deep snow in the Colorado Rockies, glowing warm lights from large windows, majestic pine trees covered in fresh white powder, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "Split screen right side: A secluded rustic log chalet on a snowy ridge in Colorado overlooking a frozen valley, smoke gently rising from the stone chimney at sunset, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split-screen photo showing two snowy winter cabins in Colorado, one an A-frame and the other a rustic chalet.",
+  "ai_source": "gemini:gemini-3.5-flash-lite",
+  "image_path": "generated_fb_posts/fb_viral_20261217_030844.jpg"
 }
