@@ -1,20 +1,20 @@
 {
-  "niche": "Snowy Craft Studio Winter Retreats",
+  "niche": "Off-Grid Tiny House Winter Comforts",
   "style": "split",
-  "banner_text": "PICK YOUR SHELTER",
-  "caption": "December deadline stress? Choose your escape zone: a woodsmoke-scented cabin studio or a heated glass-walled workshop? Which vibe keeps your creative spark alive this winter? \u2728\u2744\ufe0f\n\n#WoodworkingLife #WinterVibes #CabinCore #USALifestyle #CreativeSpaces #ThisOrThat",
+  "banner_text": "COZY OFF-GRID PICK?",
+  "caption": "Which tiny home winter view warms your heart more? Pick 1 or 2 and tell us why it\u2019s your dream retreat. \ud83c\udfd4\ufe0f\ud83d\udd25\n\n#TinyHomeLife #OffGridLiving #WinterVibes #CozyHomes #USAOutdoors #ThisOrThat",
   "hashtags": [
-    "#WoodworkingLife",
+    "#TinyHomeLife",
+    "#OffGridLiving",
     "#WinterVibes",
-    "#CabinCore",
-    "#USALifestyle",
-    "#CreativeSpaces",
+    "#CozyHomes",
+    "#USAOutdoors",
     "#ThisOrThat"
   ],
-  "first_comment": "Do you need total silence or just the crackle of a fire to focus?",
-  "image_prompt_1": "Ultra-realistic horizontal view of a rustic log cabin workshop interior in Vermont, snow piled against floor-to-ceiling windows, warm amber light from a central workbench, chisels and wood shavings visible, cozy flannel jacket hanging on hook, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "Ultra-realistic horizontal view of a modern glass-walled garage workshop in Colorado, heavy snowfall outside, interior heated to 70 degrees with industrial warm-white lighting, clean polished concrete floor, standing desk with power tools ready, view of snowy mountain peaks through glass, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split screen showing a cozy log cabin workshop with snow outside versus a modern glass-walled garage workshop with snow outside.",
+  "first_comment": "Do you prefer the snow-silence of a cabin or the warm glow of a wood stove?",
+  "image_prompt_1": "Interior view of a cozy modern tiny house in Montana, large floor-to-ceiling window showing deep blue snow outside, warm orange light from a small electric fireplace, soft knit blankets on a minimalist sofa, steam rising from a mug of tea, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "Exterior view of a compact off-grid cabin roof in Vermont, thick layer of fresh white snow, smoke gently rising from a small chimney into a crisp twilight sky, bare pine trees surrounding the structure, quiet serene atmosphere, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split screen showing a cozy snowy tiny house interior with a fireplace and an exterior of a snow-covered off-grid cabin.",
   "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261218_020203.jpg"
+  "image_path": "generated_fb_posts/fb_viral_20261218_193406.jpg"
 }
