@@ -1,20 +1,20 @@
 {
-  "niche": "Sunday Porch Craft Afternoons",
+  "niche": "Sunday Comfort Food Feasts",
   "style": "split",
-  "banner_text": "PORCH SIDE A OR B?",
-  "caption": "Which porch setup wins for a snowy Sunday? Pick 1 for the rustic charm or 2 for the modern warmth. Tag a friend who needs this cozy break! \u2744\ufe0f\ud83e\uddf6\n\n#CozyCrafts #PorchLife #WinterVibes #HandmadeLove #USAHolidays #ThisOrThat",
+  "banner_text": "WHICH COMFORT FEAST?",
+  "caption": "Nothing beats warming up after a chilly winter walk with an incredible homemade comfort meal. Are you grabbing a bowl of the classic cheesy baked ziti or diving into that crispy skillet cornbread chili? \ud83c\udf72\n\n#ComfortFood #SundayDinner #HomeCooking #WinterEats #USALife #ThisOrThat",
   "hashtags": [
-    "#CozyCrafts",
-    "#PorchLife",
-    "#WinterVibes",
-    "#HandmadeLove",
-    "#USAHolidays",
+    "#ComfortFood",
+    "#SundayDinner",
+    "#HomeCooking",
+    "#WinterEats",
+    "#USALife",
     "#ThisOrThat"
   ],
-  "first_comment": "What\u2019s your go-to hot drink while you quilt? I\u2019m all for vanilla latte!",
-  "image_prompt_1": "A split-screen comparison showing option A: a rustic wooden porch in Vermont with snow piled on the railing, a thick wool blanket draped over a wooden chair, and a half-finished patchwork quilt on a lap, featuring warm lanterns. photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "A split-screen comparison showing option B: a modern screened-in sunroom porch in the Pacific Northwest, large glass doors blurred by snow outside, a sleek mid-century armchair with a plush knitted throw, and a modern minimalist quilt on a side table, featuring soft interior string lights. photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Two cozy American porch scenes side-by-side: one rustic with snow and lanterns, the other modern with glass doors and string lights, both featuring knitting.",
-  "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261219_015839.jpg"
+  "first_comment": "Are you team pasta bake or team hearty chili for a cozy weekend in?",
+  "image_prompt_1": "Split screen style, left side showing a freshly baked bubbling pan of cheesy baked ziti in a rustic farmhouse kitchen, warm steam rising, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "Split screen style, right side showing a cast iron skillet filled with thick beef chili topped with melted cheddar and jalape\u00f1os on a wooden table, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split screen photo comparing a bubbling pan of baked ziti and a cast iron skillet of hearty chili on a wooden table.",
+  "ai_source": "gemini:gemini-3.5-flash-lite",
+  "image_path": "generated_fb_posts/fb_viral_20261219_190219.jpg"
 }
