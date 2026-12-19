@@ -1,20 +1,20 @@
 {
-  "niche": "Off-Grid Tiny House Winter Comforts",
+  "niche": "Sunday Porch Craft Afternoons",
   "style": "split",
-  "banner_text": "COZY OFF-GRID PICK?",
-  "caption": "Which tiny home winter view warms your heart more? Pick 1 or 2 and tell us why it\u2019s your dream retreat. \ud83c\udfd4\ufe0f\ud83d\udd25\n\n#TinyHomeLife #OffGridLiving #WinterVibes #CozyHomes #USAOutdoors #ThisOrThat",
+  "banner_text": "PORCH SIDE A OR B?",
+  "caption": "Which porch setup wins for a snowy Sunday? Pick 1 for the rustic charm or 2 for the modern warmth. Tag a friend who needs this cozy break! \u2744\ufe0f\ud83e\uddf6\n\n#CozyCrafts #PorchLife #WinterVibes #HandmadeLove #USAHolidays #ThisOrThat",
   "hashtags": [
-    "#TinyHomeLife",
-    "#OffGridLiving",
+    "#CozyCrafts",
+    "#PorchLife",
     "#WinterVibes",
-    "#CozyHomes",
-    "#USAOutdoors",
+    "#HandmadeLove",
+    "#USAHolidays",
     "#ThisOrThat"
   ],
-  "first_comment": "Do you prefer the snow-silence of a cabin or the warm glow of a wood stove?",
-  "image_prompt_1": "Interior view of a cozy modern tiny house in Montana, large floor-to-ceiling window showing deep blue snow outside, warm orange light from a small electric fireplace, soft knit blankets on a minimalist sofa, steam rising from a mug of tea, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "Exterior view of a compact off-grid cabin roof in Vermont, thick layer of fresh white snow, smoke gently rising from a small chimney into a crisp twilight sky, bare pine trees surrounding the structure, quiet serene atmosphere, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split screen showing a cozy snowy tiny house interior with a fireplace and an exterior of a snow-covered off-grid cabin.",
+  "first_comment": "What\u2019s your go-to hot drink while you quilt? I\u2019m all for vanilla latte!",
+  "image_prompt_1": "A split-screen comparison showing option A: a rustic wooden porch in Vermont with snow piled on the railing, a thick wool blanket draped over a wooden chair, and a half-finished patchwork quilt on a lap, featuring warm lanterns. photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "A split-screen comparison showing option B: a modern screened-in sunroom porch in the Pacific Northwest, large glass doors blurred by snow outside, a sleek mid-century armchair with a plush knitted throw, and a modern minimalist quilt on a side table, featuring soft interior string lights. photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Two cozy American porch scenes side-by-side: one rustic with snow and lanterns, the other modern with glass doors and string lights, both featuring knitting.",
   "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261218_193406.jpg"
+  "image_path": "generated_fb_posts/fb_viral_20261219_015839.jpg"
 }
