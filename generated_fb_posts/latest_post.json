@@ -1,20 +1,20 @@
 {
-  "niche": "Sunday Comfort Food Feasts",
+  "niche": "Rustic American Truck Aesthetics",
   "style": "split",
-  "banner_text": "WHICH COMFORT FEAST?",
-  "caption": "Nothing beats warming up after a chilly winter walk with an incredible homemade comfort meal. Are you grabbing a bowl of the classic cheesy baked ziti or diving into that crispy skillet cornbread chili? \ud83c\udf72\n\n#ComfortFood #SundayDinner #HomeCooking #WinterEats #USALife #ThisOrThat",
+  "banner_text": "PICK YOUR HILLY PUFF",
+  "caption": "Snow-dusted classic meets modern muscle. Which vintage pickup vibe fits your Saturday morning better? 1 or 2?\n\n#VintageTrucks #AmericanCars #WinterDrive #ClassicCars #USALife #ThisOrThat",
   "hashtags": [
-    "#ComfortFood",
-    "#SundayDinner",
-    "#HomeCooking",
-    "#WinterEats",
+    "#VintageTrucks",
+    "#AmericanCars",
+    "#WinterDrive",
+    "#ClassicCars",
     "#USALife",
     "#ThisOrThat"
   ],
-  "first_comment": "Are you team pasta bake or team hearty chili for a cozy weekend in?",
-  "image_prompt_1": "Split screen style, left side showing a freshly baked bubbling pan of cheesy baked ziti in a rustic farmhouse kitchen, warm steam rising, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "Split screen style, right side showing a cast iron skillet filled with thick beef chili topped with melted cheddar and jalape\u00f1os on a wooden table, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split screen photo comparing a bubbling pan of baked ziti and a cast iron skillet of hearty chili on a wooden table.",
-  "ai_source": "gemini:gemini-3.5-flash-lite",
-  "image_path": "generated_fb_posts/fb_viral_20261219_190219.jpg"
+  "first_comment": "What\u2019s the first thing you\u2019d load up in that truck bed today? Tell us below!",
+  "image_prompt_1": "1960s Ford F-100 pickup truck parked on a snowy dirt road in rural Vermont, deep snow accumulation, warm interior light glowing, rustic wooden barn in background, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "1970s Chevrolet C10 pickup truck parked on a private gravel driveway in rural Texas, bright but cold sun casting long shadows, tall dry grass and sagebrush around, clear blue sky, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split-screen comparing a snowy vintage Ford F-100 in Vermont and a sunny vintage Chevy C10 in Texas.",
+  "ai_source": "groq:qwen/qwen3.8-27b",
+  "image_path": "generated_fb_posts/fb_viral_20261220_014528.jpg"
 }
