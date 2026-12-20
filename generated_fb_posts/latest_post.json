@@ -1,20 +1,20 @@
 {
-  "niche": "Rustic American Truck Aesthetics",
+  "niche": "Vintage Barn Workshop vs Modern Heated Garage",
   "style": "split",
-  "banner_text": "PICK YOUR HILLY PUFF",
-  "caption": "Snow-dusted classic meets modern muscle. Which vintage pickup vibe fits your Saturday morning better? 1 or 2?\n\n#VintageTrucks #AmericanCars #WinterDrive #ClassicCars #USALife #ThisOrThat",
+  "banner_text": "WHICH WORKSHOP IS YOURS?",
+  "caption": "There is nothing quite like spending a freezing winter weekend building something with your own hands. Are you taking the rustic timber-frame barn or the sleek heated modern garage? \ud83d\udee0\ufe0f\n\n#DIYWoodworking #DreamGarage #MakerLife #WorkshopDesign #USALife #ThisOrThat",
   "hashtags": [
-    "#VintageTrucks",
-    "#AmericanCars",
-    "#WinterDrive",
-    "#ClassicCars",
+    "#DIYWoodworking",
+    "#DreamGarage",
+    "#MakerLife",
+    "#WorkshopDesign",
     "#USALife",
     "#ThisOrThat"
   ],
-  "first_comment": "What\u2019s the first thing you\u2019d load up in that truck bed today? Tell us below!",
-  "image_prompt_1": "1960s Ford F-100 pickup truck parked on a snowy dirt road in rural Vermont, deep snow accumulation, warm interior light glowing, rustic wooden barn in background, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "1970s Chevrolet C10 pickup truck parked on a private gravel driveway in rural Texas, bright but cold sun casting long shadows, tall dry grass and sagebrush around, clear blue sky, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split-screen comparing a snowy vintage Ford F-100 in Vermont and a sunny vintage Chevy C10 in Texas.",
-  "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261220_014528.jpg"
+  "first_comment": "Be honest, do you actually keep your workspace this clean or is yours covered in sawdust right now?",
+  "image_prompt_1": "Split screen side one: A rustic 19th-century Vermont barn converted into a cozy woodworking shop, featuring handcrafted wooden furniture, vintage hand planes on the workbench, warm amber pendant light glowing against aged timber walls, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "Split screen side two: A modern suburban two-car garage in Michigan transformed into a high-end heated workshop, organized tool chests, bright LED strip lighting, spotless epoxy floor, custom workbench with a half-built walnut coffee table, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split screen comparison of a rustic timber barn workshop versus a modern heated suburban garage workshop.",
+  "ai_source": "gemini:gemini-3.5-flash-lite",
+  "image_path": "generated_fb_posts/fb_viral_20261220_190938.jpg"
 }
