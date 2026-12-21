@@ -1,20 +1,20 @@
 {
-  "niche": "Vintage Barn Workshop vs Modern Heated Garage",
+  "niche": "Snowy Vermont Ski Chalet vs Maine Coastal Harbor",
   "style": "split",
-  "banner_text": "WHICH WORKSHOP IS YOURS?",
-  "caption": "There is nothing quite like spending a freezing winter weekend building something with your own hands. Are you taking the rustic timber-frame barn or the sleek heated modern garage? \ud83d\udee0\ufe0f\n\n#DIYWoodworking #DreamGarage #MakerLife #WorkshopDesign #USALife #ThisOrThat",
+  "banner_text": "WHICH WINTER ESCAPE?",
+  "caption": "If you could pack your bags this weekend, are you heading up to a snowy Vermont ski chalet or down to a quiet coastal Maine harbor? Tell us your pick below! \ud83c\udfd4\ufe0f\ud83c\udf0a\n\n#WinterGetaway #VermontLife #MaineCoast #CozyVibes #USALife #ThisOrThat",
   "hashtags": [
-    "#DIYWoodworking",
-    "#DreamGarage",
-    "#MakerLife",
-    "#WorkshopDesign",
+    "#WinterGetaway",
+    "#VermontLife",
+    "#MaineCoast",
+    "#CozyVibes",
     "#USALife",
     "#ThisOrThat"
   ],
-  "first_comment": "Be honest, do you actually keep your workspace this clean or is yours covered in sawdust right now?",
-  "image_prompt_1": "Split screen side one: A rustic 19th-century Vermont barn converted into a cozy woodworking shop, featuring handcrafted wooden furniture, vintage hand planes on the workbench, warm amber pendant light glowing against aged timber walls, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "Split screen side two: A modern suburban two-car garage in Michigan transformed into a high-end heated workshop, organized tool chests, bright LED strip lighting, spotless epoxy floor, custom workbench with a half-built walnut coffee table, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split screen comparison of a rustic timber barn workshop versus a modern heated suburban garage workshop.",
+  "first_comment": "Are you more of a snowy mountain peak person or a breezy ocean shoreline person in the winter?",
+  "image_prompt_1": "A warm, illuminated log ski chalet nestled deep in the snowy mountains of Vermont, smoke curling from the stone chimney at dusk, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "A charming weathered wooden harbor cabin overlooking a cold, calm Maine bay with lobster traps on the snowy dock at sunset, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split-screen comparison showing a cozy Vermont ski chalet in the snow versus a quiet Maine coastal harbor cabin at sunset.",
   "ai_source": "gemini:gemini-3.5-flash-lite",
-  "image_path": "generated_fb_posts/fb_viral_20261220_190938.jpg"
+  "image_path": "generated_fb_posts/fb_viral_20261221_015748.jpg"
 }
