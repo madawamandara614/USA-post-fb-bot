@@ -1,20 +1,20 @@
 {
-  "niche": "Snowy Vermont Ski Chalet vs Maine Coastal Harbor",
+  "niche": "Porch vs. Fireplace Winter Cozy",
   "style": "split",
-  "banner_text": "WHICH WINTER ESCAPE?",
-  "caption": "If you could pack your bags this weekend, are you heading up to a snowy Vermont ski chalet or down to a quiet coastal Maine harbor? Tell us your pick below! \ud83c\udfd4\ufe0f\ud83c\udf0a\n\n#WinterGetaway #VermontLife #MaineCoast #CozyVibes #USALife #ThisOrThat",
+  "banner_text": "COLD PORCH OR WARM FIRE?",
+  "caption": "Where do you want to be on a freezing Tuesday night? 1: Wrapped in a heavy knit on the heated porch watching snow flurry. 2: Buried deep in a velvet armchair with a wood-burning fire crackling. Tell me your vibe!\n\n#CozyHome #WinterVibes #ThisOrThat #USALife #IndoorNook #HolidayComfort",
   "hashtags": [
-    "#WinterGetaway",
-    "#VermontLife",
-    "#MaineCoast",
-    "#CozyVibes",
+    "#CozyHome",
+    "#WinterVibes",
+    "#ThisOrThat",
     "#USALife",
-    "#ThisOrThat"
+    "#IndoorNook",
+    "#HolidayComfort"
   ],
-  "first_comment": "Are you more of a snowy mountain peak person or a breezy ocean shoreline person in the winter?",
-  "image_prompt_1": "A warm, illuminated log ski chalet nestled deep in the snowy mountains of Vermont, smoke curling from the stone chimney at dusk, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "A charming weathered wooden harbor cabin overlooking a cold, calm Maine bay with lobster traps on the snowy dock at sunset, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split-screen comparison showing a cozy Vermont ski chalet in the snow versus a quiet Maine coastal harbor cabin at sunset.",
-  "ai_source": "gemini:gemini-3.5-flash-lite",
-  "image_path": "generated_fb_posts/fb_viral_20261221_015748.jpg"
+  "first_comment": "What is the one essential item you keep within reach on both sides? \ud83c\udf75",
+  "image_prompt_1": "A cozy American porch scene in the Pacific Northwest during a heavy snowfall, featuring a person wrapped in a thick cream-colored wool blanket sitting on a wicker chair, rain and snow mixing on the window pane, warm string lights glowing in the background, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "A rustic living room interior in the Appalachian Mountains, featuring a stone fireplace with a roaring orange fire, a person in flannel pajamas reading a hardcover book in a deep red leather armchair, steam rising from a mug of hot cocoa, snow visible through the window, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split screen showing a person on a snowy porch with a blanket versus a person reading by a fireplace indoors.",
+  "ai_source": "groq:qwen/qwen3.8-27b",
+  "image_path": "generated_fb_posts/fb_viral_20261221_222648.jpg"
 }
