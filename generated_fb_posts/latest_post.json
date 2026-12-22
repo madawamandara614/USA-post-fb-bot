@@ -1,20 +1,20 @@
 {
-  "niche": "Porch vs. Fireplace Winter Cozy",
+  "niche": "Classic American Muscle Car Showdown",
   "style": "split",
-  "banner_text": "COLD PORCH OR WARM FIRE?",
-  "caption": "Where do you want to be on a freezing Tuesday night? 1: Wrapped in a heavy knit on the heated porch watching snow flurry. 2: Buried deep in a velvet armchair with a wood-burning fire crackling. Tell me your vibe!\n\n#CozyHome #WinterVibes #ThisOrThat #USALife #IndoorNook #HolidayComfort",
+  "banner_text": "WHICH LEGEND ARE YOU DRIVING?",
+  "caption": "Nothing beats the raw sound of a vintage American V8 cruising down a snowy two-lane highway. If you had to pick just one for a winter road trip, are you taking the midnight blue 1969 Camaro or the cherry red 1970 Mustang? \ud83d\ude97\u2744\ufe0f\n\n#ClassicMuscle #AmericanMuscle #MuscleCarLife #CarCulture #USALife #ThisOrThat",
   "hashtags": [
-    "#CozyHome",
-    "#WinterVibes",
-    "#ThisOrThat",
+    "#ClassicMuscle",
+    "#AmericanMuscle",
+    "#MuscleCarLife",
+    "#CarCulture",
     "#USALife",
-    "#IndoorNook",
-    "#HolidayComfort"
+    "#ThisOrThat"
   ],
-  "first_comment": "What is the one essential item you keep within reach on both sides? \ud83c\udf75",
-  "image_prompt_1": "A cozy American porch scene in the Pacific Northwest during a heavy snowfall, featuring a person wrapped in a thick cream-colored wool blanket sitting on a wicker chair, rain and snow mixing on the window pane, warm string lights glowing in the background, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "A rustic living room interior in the Appalachian Mountains, featuring a stone fireplace with a roaring orange fire, a person in flannel pajamas reading a hardcover book in a deep red leather armchair, steam rising from a mug of hot cocoa, snow visible through the window, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split screen showing a person on a snowy porch with a blanket versus a person reading by a fireplace indoors.",
-  "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261221_222648.jpg"
+  "first_comment": "Drop a \ud83d\udd35 for the Camaro or a \ud83d\udd34 for the Mustang! Which one takes your vote?",
+  "image_prompt_1": "A pristine midnight blue 1969 Chevrolet Camaro SS parked on a cleared snowy asphalt road in upstate New York, gentle snow falling, chrome details glistening, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "A glossy cherry red 1970 Ford Mustang Boss 429 parked on a winter mountain overlook in Michigan with a frosted evergreen background, crisp morning light, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split screen photo of a midnight blue 1969 Camaro and a cherry red 1970 Mustang parked in scenic winter settings.",
+  "ai_source": "gemini:gemini-3.5-flash-lite",
+  "image_path": "generated_fb_posts/fb_viral_20261222_034544.jpg"
 }
