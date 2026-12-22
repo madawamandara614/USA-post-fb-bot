@@ -1,20 +1,20 @@
 {
-  "niche": "Classic American Muscle Car Showdown",
+  "niche": "Snowy Golden Retriever Trails",
   "style": "split",
-  "banner_text": "WHICH LEGEND ARE YOU DRIVING?",
-  "caption": "Nothing beats the raw sound of a vintage American V8 cruising down a snowy two-lane highway. If you had to pick just one for a winter road trip, are you taking the midnight blue 1969 Camaro or the cherry red 1970 Mustang? \ud83d\ude97\u2744\ufe0f\n\n#ClassicMuscle #AmericanMuscle #MuscleCarLife #CarCulture #USALife #ThisOrThat",
+  "banner_text": "TRAIL A OR TRAIL B?",
+  "caption": "Nothing beats a winter walk with your best friend. Which trail looks more peaceful to you: the quiet pine forest or the open snowy meadow? \ud83d\udc3e\u2744\ufe0f\n\n#GoldenRetriever #WinterHike #DogLovers #CozyVibes #USALife #ThisOrThat",
   "hashtags": [
-    "#ClassicMuscle",
-    "#AmericanMuscle",
-    "#MuscleCarLife",
-    "#CarCulture",
+    "#GoldenRetriever",
+    "#WinterHike",
+    "#DogLovers",
+    "#CozyVibes",
     "#USALife",
     "#ThisOrThat"
   ],
-  "first_comment": "Drop a \ud83d\udd35 for the Camaro or a \ud83d\udd34 for the Mustang! Which one takes your vote?",
-  "image_prompt_1": "A pristine midnight blue 1969 Chevrolet Camaro SS parked on a cleared snowy asphalt road in upstate New York, gentle snow falling, chrome details glistening, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "A glossy cherry red 1970 Ford Mustang Boss 429 parked on a winter mountain overlook in Michigan with a frosted evergreen background, crisp morning light, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split screen photo of a midnight blue 1969 Camaro and a cherry red 1970 Mustang parked in scenic winter settings.",
-  "ai_source": "gemini:gemini-3.5-flash-lite",
-  "image_path": "generated_fb_posts/fb_viral_20261222_034544.jpg"
+  "first_comment": "Do you prefer hiking with your dog in a forest or open space? Let us know below! \ud83d\udc47",
+  "image_prompt_1": "A happy golden retriever walking on a snowy path in a dense pine forest in Vermont, breath visible in cold air, surrounded by tall evergreens, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "A golden retriever trotting through a wide open snowy meadow in Montana, distant mountains in background, soft winter sunlight, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split screen of a golden retriever hiking in a snowy pine forest versus an open snowy meadow with mountains.",
+  "ai_source": "groq:qwen/qwen3.8-27b",
+  "image_path": "generated_fb_posts/fb_viral_20261222_204307.jpg"
 }
