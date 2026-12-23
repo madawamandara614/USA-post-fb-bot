@@ -1,20 +1,20 @@
 {
-  "niche": "Snowy Golden Retriever Trails",
+  "niche": "Winter Plant Therapy",
   "style": "split",
-  "banner_text": "TRAIL A OR TRAIL B?",
-  "caption": "Nothing beats a winter walk with your best friend. Which trail looks more peaceful to you: the quiet pine forest or the open snowy meadow? \ud83d\udc3e\u2744\ufe0f\n\n#GoldenRetriever #WinterHike #DogLovers #CozyVibes #USALife #ThisOrThat",
+  "banner_text": "PATIO VS. GARDEN?",
+  "caption": "It\u2019s freezing outside but your indoor green thumb is itching to grow. Are you team cozy patio herb pot or team full-scale winter vegetable garden? Tell us which setup wins your heart! \ud83c\udf3f\u2744\ufe0f\n\n#IndoorGardening #WinterCozy #USALifestyle #PlantParent #ThisOrThat #HomeComfort",
   "hashtags": [
-    "#GoldenRetriever",
-    "#WinterHike",
-    "#DogLovers",
-    "#CozyVibes",
-    "#USALife",
-    "#ThisOrThat"
+    "#IndoorGardening",
+    "#WinterCozy",
+    "#USALifestyle",
+    "#PlantParent",
+    "#ThisOrThat",
+    "#HomeComfort"
   ],
-  "first_comment": "Do you prefer hiking with your dog in a forest or open space? Let us know below! \ud83d\udc47",
-  "image_prompt_1": "A happy golden retriever walking on a snowy path in a dense pine forest in Vermont, breath visible in cold air, surrounded by tall evergreens, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "A golden retriever trotting through a wide open snowy meadow in Montana, distant mountains in background, soft winter sunlight, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split screen of a golden retriever hiking in a snowy pine forest versus an open snowy meadow with mountains.",
+  "first_comment": "What\u2019s the one plant you refuse to let die this winter?",
+  "image_prompt_1": "A cozy, heated enclosed backyard patio in a snowy American suburb, featuring a small potted rosemary plant on a rustic wooden table next to a steaming mug of hot cocoa, warm string lights glowing above, snow falling gently outside the glass walls, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "A spacious, well-lit kitchen table in a New England home filled with hydroponic vegetable trays and small seedlings, snow visible through the large window behind, soft warm indoor lighting reflecting off glass jars, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split screen showing a cozy snow-view patio with herbs versus a kitchen table filled with indoor vegetable seedlings.",
   "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261222_204307.jpg"
+  "image_path": "generated_fb_posts/fb_viral_20261223_031246.jpg"
 }
