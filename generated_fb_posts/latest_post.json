@@ -1,20 +1,20 @@
 {
-  "niche": "Winter Plant Therapy",
+  "niche": "Rainy Day Reading Nooks",
   "style": "split",
-  "banner_text": "PATIO VS. GARDEN?",
-  "caption": "It\u2019s freezing outside but your indoor green thumb is itching to grow. Are you team cozy patio herb pot or team full-scale winter vegetable garden? Tell us which setup wins your heart! \ud83c\udf3f\u2744\ufe0f\n\n#IndoorGardening #WinterCozy #USALifestyle #PlantParent #ThisOrThat #HomeComfort",
+  "banner_text": "WHICH NOOK WINS?",
+  "caption": "There\u2019s nothing quite like the sound of rain against the window while you curl up with a book. Are you team 'Cozy Bookshelf Corner' or 'Warm Fireplace Alcove'? Drop your pick below! \ud83d\udcd6\u2615\n\n#RainyDayVibes #CozyLiving #ReadingLovers #USALifestyle #IndoorJoy #CozyLivingRoom",
   "hashtags": [
-    "#IndoorGardening",
-    "#WinterCozy",
+    "#RainyDayVibes",
+    "#CozyLiving",
+    "#ReadingLovers",
     "#USALifestyle",
-    "#PlantParent",
-    "#ThisOrThat",
-    "#HomeComfort"
+    "#IndoorJoy",
+    "#CozyLivingRoom"
   ],
-  "first_comment": "What\u2019s the one plant you refuse to let die this winter?",
-  "image_prompt_1": "A cozy, heated enclosed backyard patio in a snowy American suburb, featuring a small potted rosemary plant on a rustic wooden table next to a steaming mug of hot cocoa, warm string lights glowing above, snow falling gently outside the glass walls, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "A spacious, well-lit kitchen table in a New England home filled with hydroponic vegetable trays and small seedlings, snow visible through the large window behind, soft warm indoor lighting reflecting off glass jars, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split screen showing a cozy snow-view patio with herbs versus a kitchen table filled with indoor vegetable seedlings.",
+  "first_comment": "Do you prefer sitting in an armchair or on a window seat when it rains?",
+  "image_prompt_1": "A cozy, sun-drenched living room corner in a historic New England home during a heavy rainstorm. A plush velvet armchair sits by a large window with rain streaks, a stack of hardcover books on a side table, and a steaming mug of tea. Warm wood tones, soft beige textiles, and a sense of quiet solitude. photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "A rustic, modern living room in a Pacific Northwest cabin with a roaring stone fireplace. A chunky knitted throw blanket drapes over a deep leather sofa. Rain hammers on the roof, visible through a rain-streaked glass door. Warm firelight contrasts with cool blue tones outside, creating a dramatic, inviting atmosphere. photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split screen of two cozy American living rooms: one by a rainy window with books, the other by a warm fireplace with a blanket.",
   "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261223_031246.jpg"
+  "image_path": "generated_fb_posts/fb_viral_20261223_202847.jpg"
 }
