@@ -1,20 +1,20 @@
 {
-  "niche": "Rainy Day Reading Nooks",
+  "niche": "Winter Morning Rituals",
   "style": "split",
-  "banner_text": "WHICH NOOK WINS?",
-  "caption": "There\u2019s nothing quite like the sound of rain against the window while you curl up with a book. Are you team 'Cozy Bookshelf Corner' or 'Warm Fireplace Alcove'? Drop your pick below! \ud83d\udcd6\u2615\n\n#RainyDayVibes #CozyLiving #ReadingLovers #USALifestyle #IndoorJoy #CozyLivingRoom",
+  "banner_text": "YOUR WINTER START?",
+  "caption": "Chill Canadian air or warm Gulf breeze? Choose your vibe: icy pine forest silence or sunny coastal calm. Which morning feels more like 'you' right now? \ud83c\udf4a\u2744\ufe0f\n\n#USAwinter #CozyLife #ThisOrThat #MountainLiving #CoastalVibes #AmericanLifestyle",
   "hashtags": [
-    "#RainyDayVibes",
-    "#CozyLiving",
-    "#ReadingLovers",
-    "#USALifestyle",
-    "#IndoorJoy",
-    "#CozyLivingRoom"
+    "#USAwinter",
+    "#CozyLife",
+    "#ThisOrThat",
+    "#MountainLiving",
+    "#CoastalVibes",
+    "#AmericanLifestyle"
   ],
-  "first_comment": "Do you prefer sitting in an armchair or on a window seat when it rains?",
-  "image_prompt_1": "A cozy, sun-drenched living room corner in a historic New England home during a heavy rainstorm. A plush velvet armchair sits by a large window with rain streaks, a stack of hardcover books on a side table, and a steaming mug of tea. Warm wood tones, soft beige textiles, and a sense of quiet solitude. photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "A rustic, modern living room in a Pacific Northwest cabin with a roaring stone fireplace. A chunky knitted throw blanket drapes over a deep leather sofa. Rain hammers on the roof, visible through a rain-streaked glass door. Warm firelight contrasts with cool blue tones outside, creating a dramatic, inviting atmosphere. photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split screen of two cozy American living rooms: one by a rainy window with books, the other by a warm fireplace with a blanket.",
+  "first_comment": "Do you pack a heavy coat or flip-flops for your weekend trip?",
+  "image_prompt_1": "Split screen side A: Close up of a steaming ceramic mug on a rustic wooden table inside a snowy mountain cabin, view of frost-covered pines through the window, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "Split screen side B: Wide shot of a sun-drenched Texas or Florida lakeside dock with a hammock, calm water, palm trees reflecting in the light, warm morning atmosphere, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split image showing a cozy snowy cabin view with a hot drink versus a sunny waterside dock with a hammock.",
   "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261223_202847.jpg"
+  "image_path": "generated_fb_posts/fb_viral_20261224_030504.jpg"
 }
