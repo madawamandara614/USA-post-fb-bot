@@ -1,20 +1,20 @@
 {
-  "niche": "Winter Morning Rituals",
+  "niche": "Snowy Cabin Library vs Fireside Sunroom",
   "style": "split",
-  "banner_text": "YOUR WINTER START?",
-  "caption": "Chill Canadian air or warm Gulf breeze? Choose your vibe: icy pine forest silence or sunny coastal calm. Which morning feels more like 'you' right now? \ud83c\udf4a\u2744\ufe0f\n\n#USAwinter #CozyLife #ThisOrThat #MountainLiving #CoastalVibes #AmericanLifestyle",
+  "banner_text": "WHICH COZY NOOK?",
+  "caption": "Nothing beats hiding away from the chilly winter weather with a great book or a warm cup of coffee. Which of these peaceful spots would you rather spend your snowy weekend afternoon in? \u2615\ud83d\udcd6\n\n#CozyVibes #WinterReading #HomeSweetHome #CabinLife #USALife #ThisOrThat",
   "hashtags": [
-    "#USAwinter",
-    "#CozyLife",
-    "#ThisOrThat",
-    "#MountainLiving",
-    "#CoastalVibes",
-    "#AmericanLifestyle"
+    "#CozyVibes",
+    "#WinterReading",
+    "#HomeSweetHome",
+    "#CabinLife",
+    "#USALife",
+    "#ThisOrThat"
   ],
-  "first_comment": "Do you pack a heavy coat or flip-flops for your weekend trip?",
-  "image_prompt_1": "Split screen side A: Close up of a steaming ceramic mug on a rustic wooden table inside a snowy mountain cabin, view of frost-covered pines through the window, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "Split screen side B: Wide shot of a sun-drenched Texas or Florida lakeside dock with a hammock, calm water, palm trees reflecting in the light, warm morning atmosphere, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split image showing a cozy snowy cabin view with a hot drink versus a sunny waterside dock with a hammock.",
-  "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261224_030504.jpg"
+  "first_comment": "Are you taking the quiet cabin library or the sunroom by the roaring fire today?",
+  "image_prompt_1": "Split screen left side: A rustic wooden cabin library in Aspen Colorado filled with floor-to-ceiling bookshelves, heavy leather armchairs, and thick snow falling softly outside a large frosted window, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "Split screen right side: A bright, plant-filled indoor sunroom in upstate New York featuring a crackling stone fireplace, plush cream-colored throws, steaming mugs of hot cocoa, and frost on the panes, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split screen image showing a rustic snow-covered cabin library on the left and a warm, plant-filled fireside sunroom on the right.",
+  "ai_source": "gemini:gemini-3.5-flash-lite",
+  "image_path": "generated_fb_posts/fb_viral_20261224_203033.jpg"
 }
