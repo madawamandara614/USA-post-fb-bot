@@ -1,20 +1,20 @@
 {
-  "niche": "Snowy Cabin Library vs Fireside Sunroom",
+  "niche": "Winter Smokehouse Showdown",
   "style": "split",
-  "banner_text": "WHICH COZY NOOK?",
-  "caption": "Nothing beats hiding away from the chilly winter weather with a great book or a warm cup of coffee. Which of these peaceful spots would you rather spend your snowy weekend afternoon in? \u2615\ud83d\udcd6\n\n#CozyVibes #WinterReading #HomeSweetHome #CabinLife #USALife #ThisOrThat",
+  "banner_text": "SMOKE IT OR GRILL IT?",
+  "caption": "The debatable winter dinner: are you a low-and-slow offset smoker purist or a high-heat charcoal grill speedster? Drop your team below (Team Smoke or Team Char). \ud83d\udd25\ud83c\udf56\n\n#BackyardBBQ #SmokerLife #FoodBattle #USALife #WinterDinner #CookingCommunity",
   "hashtags": [
-    "#CozyVibes",
-    "#WinterReading",
-    "#HomeSweetHome",
-    "#CabinLife",
+    "#BackyardBBQ",
+    "#SmokerLife",
+    "#FoodBattle",
     "#USALife",
-    "#ThisOrThat"
+    "#WinterDinner",
+    "#CookingCommunity"
   ],
-  "first_comment": "Are you taking the quiet cabin library or the sunroom by the roaring fire today?",
-  "image_prompt_1": "Split screen left side: A rustic wooden cabin library in Aspen Colorado filled with floor-to-ceiling bookshelves, heavy leather armchairs, and thick snow falling softly outside a large frosted window, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "Split screen right side: A bright, plant-filled indoor sunroom in upstate New York featuring a crackling stone fireplace, plush cream-colored throws, steaming mugs of hot cocoa, and frost on the panes, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split screen image showing a rustic snow-covered cabin library on the left and a warm, plant-filled fireside sunroom on the right.",
-  "ai_source": "gemini:gemini-3.5-flash-lite",
-  "image_path": "generated_fb_posts/fb_viral_20261224_203033.jpg"
+  "first_comment": "Bonus points if you tell us your go-to sauce to go with it!",
+  "image_prompt_1": "A rustic red offset smoker in a snowy Texas backyard, thick white smoke billowing from the stack, a man in a flannel shirt checking the temperature gauge, snow-covered wood pile nearby, warm glow from the firebox, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "A sleek black Weber kettle charcoal grill on a snowy Minneapolis patio, glowing orange charcoal briquettes visible, a woman in a puffer jacket flipping ribs, warm string lights in the background, fresh snow on the deck railing, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split view of a snowy backyard featuring a smoking offset smoker on one side and a charcoal grill on the other.",
+  "ai_source": "groq:qwen/qwen3.8-27b",
+  "image_path": "generated_fb_posts/fb_viral_20261225_025720.jpg"
 }
