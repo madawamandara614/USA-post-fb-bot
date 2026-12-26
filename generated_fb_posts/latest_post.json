@@ -1,20 +1,20 @@
 {
-  "niche": "Off-Grid Winter Retreats",
+  "niche": "Tiny Home Kitchen Lifestyles",
   "style": "split",
-  "banner_text": "SILENT SNOW VS WOODY HEAT",
-  "caption": "Which winter vibe is your soul craving right now? 1: The crystal-clear silence of a deep forest cabin. 2: The warm, crackling romance of a wood-burning stove in a tiny home. Pick your sanctuary below! \ud83c\udf28\ufe0f\ud83d\udd25\n\n#OffGridLiving #TinyHomeLife #WinterRuralLife #CozySeason #AmericanOutdoors #ThisOrThat",
+  "banner_text": "TINY HOME KITCHEN BATTLE",
+  "caption": "Which cozy tiny home kitchen setup would you choose for your off-grid winter retreat? Pick your favorite vibe below! \u2744\ufe0f\ud83c\udf72\n\n#TinyLiving #OffGridLife #AmericanDreams #CozyKitchen #WinterVibes #ThisOrThat",
   "hashtags": [
-    "#OffGridLiving",
-    "#TinyHomeLife",
-    "#WinterRuralLife",
-    "#CozySeason",
-    "#AmericanOutdoors",
+    "#TinyLiving",
+    "#OffGridLife",
+    "#AmericanDreams",
+    "#CozyKitchen",
+    "#WinterVibes",
     "#ThisOrThat"
   ],
-  "first_comment": "What\u2019s the first treat you\u2019d make right after settling into your chosen spot? \ud83c\udf4e",
-  "image_prompt_1": "Ultra-realistic horizontal editorial view of a secluded, snow-covered timber cabin in the deep woods of Oregon, large windows reflecting white pine trees, steam rising from a nearby ventilation pipe, peaceful solitude, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "Ultra-realistic horizontal editorial view of the cozy interior of a tiny home in North Carolina, featuring a glowing wood-burning stove in the center, thick wool blankets draped over a rustic wood bench, warm amber light illuminating dark wooden beams, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Comparison of a snowy outdoor timber cabin view versus a cozy indoor tiny home with a burning wood stove.",
+  "first_comment": "Do you prefer the open sight lines or the enclosed warmth? \ud83c\udfe0",
+  "image_prompt_1": "A ultra-realistic horizontal shot of a cozy A-frame tiny home kitchen in snowy Colorado, featuring exposed wooden beams, a small wood-burning stove, and a window overlooking pine trees, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "An ultra-realistic horizontal shot of a modern loft-style tiny home kitchen in urban retreat Michigan, featuring sleek steel accents, a skylight pouring in snow-capped light, and minimalist white cabinetry, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Two distinct tiny home kitchens: one rustic with wood stove in snow, another modern with skylight in city winter.",
   "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261226_025007.jpg"
+  "image_path": "generated_fb_posts/fb_viral_20261226_191842.jpg"
 }
