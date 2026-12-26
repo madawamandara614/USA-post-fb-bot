@@ -1,20 +1,20 @@
 {
-  "niche": "Snowy Winter Baking Kitchens",
+  "niche": "Off-Grid Winter Retreats",
   "style": "split",
-  "banner_text": "WHICH KITCHEN DO YOU WANT?",
-  "caption": "Nothing beats baking on a freezing winter weekend when the snow is falling outside. Would you rather whip up sweet treats in this rustic farmhouse kitchen or a sleek modern baking station? \ud83c\udfe1\u2744\ufe0f\n\n#WinterBaking #CozyKitchen #HomeCooking #USALife #BakersOfIG #ThisOrThat",
+  "banner_text": "SILENT SNOW VS WOODY HEAT",
+  "caption": "Which winter vibe is your soul craving right now? 1: The crystal-clear silence of a deep forest cabin. 2: The warm, crackling romance of a wood-burning stove in a tiny home. Pick your sanctuary below! \ud83c\udf28\ufe0f\ud83d\udd25\n\n#OffGridLiving #TinyHomeLife #WinterRuralLife #CozySeason #AmericanOutdoors #ThisOrThat",
   "hashtags": [
-    "#WinterBaking",
-    "#CozyKitchen",
-    "#HomeCooking",
-    "#USALife",
-    "#BakersOfIG",
+    "#OffGridLiving",
+    "#TinyHomeLife",
+    "#WinterRuralLife",
+    "#CozySeason",
+    "#AmericanOutdoors",
     "#ThisOrThat"
   ],
-  "first_comment": "Are you Team Sweet Cookies or Team Warm Bread on a snowy day?",
-  "image_prompt_1": "Split screen side A: A cozy rustic American farmhouse kitchen with flour dusted on a wooden counter, warm string lights, a window showing falling snow outside, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "Split screen side B: A bright modern suburban American kitchen with marble countertops, stainless steel mixer, and large windows overlooking a snowy backyard, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split screen comparison showing two different American winter kitchens prepared for baking with snowy windows.",
-  "ai_source": "gemini:gemini-3.5-flash-lite",
-  "image_path": "generated_fb_posts/fb_viral_20261225_202732.jpg"
+  "first_comment": "What\u2019s the first treat you\u2019d make right after settling into your chosen spot? \ud83c\udf4e",
+  "image_prompt_1": "Ultra-realistic horizontal editorial view of a secluded, snow-covered timber cabin in the deep woods of Oregon, large windows reflecting white pine trees, steam rising from a nearby ventilation pipe, peaceful solitude, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "Ultra-realistic horizontal editorial view of the cozy interior of a tiny home in North Carolina, featuring a glowing wood-burning stove in the center, thick wool blankets draped over a rustic wood bench, warm amber light illuminating dark wooden beams, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Comparison of a snowy outdoor timber cabin view versus a cozy indoor tiny home with a burning wood stove.",
+  "ai_source": "groq:qwen/qwen3.8-27b",
+  "image_path": "generated_fb_posts/fb_viral_20261226_025007.jpg"
 }
