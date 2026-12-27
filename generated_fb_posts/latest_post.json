@@ -1,20 +1,20 @@
 {
-  "niche": "Snowy Mountain Sunroom vs Frosted Cedar Porch Swing",
+  "niche": "Vintage Pickup Truck Christmas Trees",
   "style": "split",
-  "banner_text": "WHICH COZY SPOT?",
-  "caption": "Nothing beats slowing down on a crisp winter afternoon with a warm mug in hand. Would you rather unwind in this sunlit mountain glassroom or sway on the frosted cedar porch swing? Let us know your pick below!\n\n#WinterCozy #PorchSwing #MountainLiving #CozyVibes #USALife #ThisOrThat",
+  "banner_text": "WHICH TRUCK & TREE?",
+  "caption": "Nothing beats cruising through a Vermont tree farm to find the ultimate holiday pine. Are you loading up the classic red farm truck or the vintage turquoise cruiser?\n\n#VintageTrucks #ChristmasTreeFarm #HolidayTraditions #CozyVibes #VermontLife #ThisOrThat",
   "hashtags": [
-    "#WinterCozy",
-    "#PorchSwing",
-    "#MountainLiving",
+    "#VintageTrucks",
+    "#ChristmasTreeFarm",
+    "#HolidayTraditions",
     "#CozyVibes",
-    "#USALife",
+    "#VermontLife",
     "#ThisOrThat"
   ],
-  "first_comment": "If you had to pick just one for an entire snow day weekend, which one is calling your name?",
-  "image_prompt_1": "Split-screen left side: A bright mountain sunroom in a wooden cabin in Colorado filled with plush knitted blankets, steaming hot cocoa on a rustic wooden table, and frosted pine trees outside the large glass windows, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "Split-screen right side: A deep-seated wooden porch swing hanging from a covered timber porch in Tennessee, draped with a thick plaid wool blanket, surrounded by soft powdery snow on the railing, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Side-by-side comparison of a sunlit mountain glassroom and a snowy wooden porch swing draped in cozy blankets.",
+  "first_comment": "Are you Team Red Truck or Team Turquoise for your holiday hauling?",
+  "image_prompt_1": "A split screen showing the left side: a restored vintage 1950s cherry red pickup truck parked in a snowy Vermont pine tree farm, loaded with a freshly cut balsam fir tree tied to the roof with red plaid ribbon, soft winter snowflakes falling, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "A split screen showing the right side: a classic vintage turquoise pickup truck parked outside a rustic wooden barn in upstate New York, a massive frosted Christmas tree in the truck bed dusted with fresh white snow, morning sunlight glowing through the pine branches, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split screen photo showing a vintage red pickup truck and a vintage turquoise pickup truck loaded with Christmas trees in snowy winter settings.",
   "ai_source": "gemini:gemini-3.5-flash-lite",
-  "image_path": "generated_fb_posts/fb_viral_20261227_022353.jpg"
+  "image_path": "generated_fb_posts/fb_viral_20261227_192933.jpg"
 }
