@@ -1,20 +1,20 @@
 {
-  "niche": "Tiny Home Kitchen Lifestyles",
+  "niche": "Snowy Mountain Sunroom vs Frosted Cedar Porch Swing",
   "style": "split",
-  "banner_text": "TINY HOME KITCHEN BATTLE",
-  "caption": "Which cozy tiny home kitchen setup would you choose for your off-grid winter retreat? Pick your favorite vibe below! \u2744\ufe0f\ud83c\udf72\n\n#TinyLiving #OffGridLife #AmericanDreams #CozyKitchen #WinterVibes #ThisOrThat",
+  "banner_text": "WHICH COZY SPOT?",
+  "caption": "Nothing beats slowing down on a crisp winter afternoon with a warm mug in hand. Would you rather unwind in this sunlit mountain glassroom or sway on the frosted cedar porch swing? Let us know your pick below!\n\n#WinterCozy #PorchSwing #MountainLiving #CozyVibes #USALife #ThisOrThat",
   "hashtags": [
-    "#TinyLiving",
-    "#OffGridLife",
-    "#AmericanDreams",
-    "#CozyKitchen",
-    "#WinterVibes",
+    "#WinterCozy",
+    "#PorchSwing",
+    "#MountainLiving",
+    "#CozyVibes",
+    "#USALife",
     "#ThisOrThat"
   ],
-  "first_comment": "Do you prefer the open sight lines or the enclosed warmth? \ud83c\udfe0",
-  "image_prompt_1": "A ultra-realistic horizontal shot of a cozy A-frame tiny home kitchen in snowy Colorado, featuring exposed wooden beams, a small wood-burning stove, and a window overlooking pine trees, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "An ultra-realistic horizontal shot of a modern loft-style tiny home kitchen in urban retreat Michigan, featuring sleek steel accents, a skylight pouring in snow-capped light, and minimalist white cabinetry, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Two distinct tiny home kitchens: one rustic with wood stove in snow, another modern with skylight in city winter.",
-  "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261226_191842.jpg"
+  "first_comment": "If you had to pick just one for an entire snow day weekend, which one is calling your name?",
+  "image_prompt_1": "Split-screen left side: A bright mountain sunroom in a wooden cabin in Colorado filled with plush knitted blankets, steaming hot cocoa on a rustic wooden table, and frosted pine trees outside the large glass windows, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "Split-screen right side: A deep-seated wooden porch swing hanging from a covered timber porch in Tennessee, draped with a thick plaid wool blanket, surrounded by soft powdery snow on the railing, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Side-by-side comparison of a sunlit mountain glassroom and a snowy wooden porch swing draped in cozy blankets.",
+  "ai_source": "gemini:gemini-3.5-flash-lite",
+  "image_path": "generated_fb_posts/fb_viral_20261227_022353.jpg"
 }
