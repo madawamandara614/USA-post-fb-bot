@@ -1,20 +1,20 @@
 {
-  "niche": "Vintage Pickup Truck Christmas Trees",
+  "niche": "Winter Book Nook Aesthetics",
   "style": "split",
-  "banner_text": "WHICH TRUCK & TREE?",
-  "caption": "Nothing beats cruising through a Vermont tree farm to find the ultimate holiday pine. Are you loading up the classic red farm truck or the vintage turquoise cruiser?\n\n#VintageTrucks #ChristmasTreeFarm #HolidayTraditions #CozyVibes #VermontLife #ThisOrThat",
+  "banner_text": "WHICH NOOK IS YOURS?",
+  "caption": "Are you team 'Snowy Window Seat' with a thick wool blanket or 'Cedar Built-In' next to a crackling fireplace? Pick your winter sanctuary below. \ud83d\udcda\u2744\ufe0f\n\n#CozyReading #WinterHome #BookLovers #USALife #ThisOrThat #CozyVibes",
   "hashtags": [
-    "#VintageTrucks",
-    "#ChristmasTreeFarm",
-    "#HolidayTraditions",
-    "#CozyVibes",
-    "#VermontLife",
-    "#ThisOrThat"
+    "#CozyReading",
+    "#WinterHome",
+    "#BookLovers",
+    "#USALife",
+    "#ThisOrThat",
+    "#CozyVibes"
   ],
-  "first_comment": "Are you Team Red Truck or Team Turquoise for your holiday hauling?",
-  "image_prompt_1": "A split screen showing the left side: a restored vintage 1950s cherry red pickup truck parked in a snowy Vermont pine tree farm, loaded with a freshly cut balsam fir tree tied to the roof with red plaid ribbon, soft winter snowflakes falling, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "A split screen showing the right side: a classic vintage turquoise pickup truck parked outside a rustic wooden barn in upstate New York, a massive frosted Christmas tree in the truck bed dusted with fresh white snow, morning sunlight glowing through the pine branches, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split screen photo showing a vintage red pickup truck and a vintage turquoise pickup truck loaded with Christmas trees in snowy winter settings.",
-  "ai_source": "gemini:gemini-3.5-flash-lite",
-  "image_path": "generated_fb_posts/fb_viral_20261227_192933.jpg"
+  "first_comment": "What\u2019s the one book you\u2019re dying to finish this season? \ud83d\udc47",
+  "image_prompt_1": "A cozy winter reading nook in a New England farmhouse featuring a deep velvet armchair by a large window covered in fresh snow, warm glow from a nearby hearth, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "A rustic Pacific Northwest cabin library featuring custom built-in wooden shelves, a roll-top desk, thick wool throws, and a view of foggy pine trees through a glass door, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split screen showing a snowy window seat reading nook and a rustic wooden home library shelf setup.",
+  "ai_source": "groq:qwen/qwen3.8-27b",
+  "image_path": "generated_fb_posts/fb_viral_20261228_024416.jpg"
 }
