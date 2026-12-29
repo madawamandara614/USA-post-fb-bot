@@ -1,20 +1,20 @@
 {
-  "niche": "Winter Family Photo Spots",
+  "niche": "Northwest Winter Glamping",
   "style": "split",
-  "banner_text": "WEEKEND PHOTO SPOT?",
-  "caption": "Bundling up for the perfect family portrait this weekend? Are you team rustic barn or team cozy garage? Pick your favorite vibe below. \ud83d\udcf8\u2744\ufe0f\n\n#FamilyPhoto #WinterVibes #USAWeekend #RusticCharm #CozyWinter #ThisOrThat",
+  "banner_text": "PINE OR CEDAR VIEW?",
+  "caption": "Bundling up for the weekend, where are you choosing to spend your cozy hours? Pick your perfect winter hideaway and tell us why it wins in the comments. \ud83c\udfd4\ufe0f\u2615\n\n#GlampingLife #WinterVibes #PacificNorthwest #CozyHome #USAFacebook #ThisOrThat",
   "hashtags": [
-    "#FamilyPhoto",
+    "#GlampingLife",
     "#WinterVibes",
-    "#USAWeekend",
-    "#RusticCharm",
-    "#CozyWinter",
+    "#PacificNorthwest",
+    "#CozyHome",
+    "#USAFacebook",
     "#ThisOrThat"
   ],
-  "first_comment": "Which spot gets the best golden hour light for your neighborhood?",
-  "image_prompt_1": "A wide-angle shot of a historic red wood barn in rural Vermont, dusted with fresh snow, with a vintage ladder leaning against the side and warm light glowing from a small window, surrounded by icy pine trees, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "An interior view of a clean, organized suburban garage in Ohio, featuring a cozy recliner, a string of warm Christmas lights, and a patchwork quilt on a bench, with snow falling softly visible through the open overhead door, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Side by side comparison of a snowy red barn exterior and a cozy lit garage interior.",
+  "first_comment": "Do you need a dedicated comfy chair or do you prefer lounging on the big rug with a blanket?",
+  "image_prompt_1": "Interior view of a rustic pine log glamping dome in Oregon, featuring a tall stone fireplace, thick white linens, and snow-covered pine trees visible through large panoramic windows. photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "Cozy corner of a silver fir cedar A-frame cabin in Washington, showcasing a heated stone wall, a vintage leather armchair, and frosted spruce branches outside the glass. photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split-screen showing two distinct cozy winter glamping interiors: a pine log dome and a cedar A-frame cabin.",
   "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261229_043554.jpg"
+  "image_path": "generated_fb_posts/fb_viral_20261229_214619.jpg"
 }
