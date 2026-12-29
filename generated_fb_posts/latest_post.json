@@ -1,20 +1,20 @@
 {
-  "niche": "Winter Treehouse & Glamping Vibes",
+  "niche": "Winter Family Photo Spots",
   "style": "split",
-  "banner_text": "TREEHOUSE OR TENT? PICK!",
-  "caption": "Snow is piling up fast and it\u2019s time to choose your ultimate winter hideaway. Are you team cozy wooden treehouse with a fireplace or the sleek luxury of a heated glamping tent with floor-to-ceiling views? Drop your pick (1 or 2) below! \u2744\ufe0f\ud83c\udfd5\ufe0f\n\n#GlampingLife #WinterTravel #TreehouseGoals #USAVacation #CozyChill #ThisOrThat",
+  "banner_text": "WEEKEND PHOTO SPOT?",
+  "caption": "Bundling up for the perfect family portrait this weekend? Are you team rustic barn or team cozy garage? Pick your favorite vibe below. \ud83d\udcf8\u2744\ufe0f\n\n#FamilyPhoto #WinterVibes #USAWeekend #RusticCharm #CozyWinter #ThisOrThat",
   "hashtags": [
-    "#GlampingLife",
-    "#WinterTravel",
-    "#TreehouseGoals",
-    "#USAVacation",
-    "#CozyChill",
+    "#FamilyPhoto",
+    "#WinterVibes",
+    "#USAWeekend",
+    "#RusticCharm",
+    "#CozyWinter",
     "#ThisOrThat"
   ],
-  "first_comment": "Which vibe would you want to be writing a book in right now?",
-  "image_prompt_1": "A stunning ultra-realistic horizontal view of a rustic wooden treehouse nestled in a snowy pine forest, warm amber light glowing from large windows, two people sipping cocoa looking out at the falling snow, cozy wool blankets on a deck, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "A modern luxury geodesic glamping tent in a cleared snowy field under starry skies, interior visible through clear panels showing a king-sized bed with plush white linens and a small fireplace, condensation on the outside glass, serene and peaceful atmosphere, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split image comparing a cozy snowy treehouse interior with a modern heated glamping tent in winter.",
+  "first_comment": "Which spot gets the best golden hour light for your neighborhood?",
+  "image_prompt_1": "A wide-angle shot of a historic red wood barn in rural Vermont, dusted with fresh snow, with a vintage ladder leaning against the side and warm light glowing from a small window, surrounded by icy pine trees, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "An interior view of a clean, organized suburban garage in Ohio, featuring a cozy recliner, a string of warm Christmas lights, and a patchwork quilt on a bench, with snow falling softly visible through the open overhead door, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Side by side comparison of a snowy red barn exterior and a cozy lit garage interior.",
   "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261229_000739.jpg"
+  "image_path": "generated_fb_posts/fb_viral_20261229_043554.jpg"
 }
