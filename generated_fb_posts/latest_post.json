@@ -1,20 +1,20 @@
 {
-  "niche": "Winter Book Nook Aesthetics",
+  "niche": "Winter Treehouse & Glamping Vibes",
   "style": "split",
-  "banner_text": "WHICH NOOK IS YOURS?",
-  "caption": "Are you team 'Snowy Window Seat' with a thick wool blanket or 'Cedar Built-In' next to a crackling fireplace? Pick your winter sanctuary below. \ud83d\udcda\u2744\ufe0f\n\n#CozyReading #WinterHome #BookLovers #USALife #ThisOrThat #CozyVibes",
+  "banner_text": "TREEHOUSE OR TENT? PICK!",
+  "caption": "Snow is piling up fast and it\u2019s time to choose your ultimate winter hideaway. Are you team cozy wooden treehouse with a fireplace or the sleek luxury of a heated glamping tent with floor-to-ceiling views? Drop your pick (1 or 2) below! \u2744\ufe0f\ud83c\udfd5\ufe0f\n\n#GlampingLife #WinterTravel #TreehouseGoals #USAVacation #CozyChill #ThisOrThat",
   "hashtags": [
-    "#CozyReading",
-    "#WinterHome",
-    "#BookLovers",
-    "#USALife",
-    "#ThisOrThat",
-    "#CozyVibes"
+    "#GlampingLife",
+    "#WinterTravel",
+    "#TreehouseGoals",
+    "#USAVacation",
+    "#CozyChill",
+    "#ThisOrThat"
   ],
-  "first_comment": "What\u2019s the one book you\u2019re dying to finish this season? \ud83d\udc47",
-  "image_prompt_1": "A cozy winter reading nook in a New England farmhouse featuring a deep velvet armchair by a large window covered in fresh snow, warm glow from a nearby hearth, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "A rustic Pacific Northwest cabin library featuring custom built-in wooden shelves, a roll-top desk, thick wool throws, and a view of foggy pine trees through a glass door, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split screen showing a snowy window seat reading nook and a rustic wooden home library shelf setup.",
+  "first_comment": "Which vibe would you want to be writing a book in right now?",
+  "image_prompt_1": "A stunning ultra-realistic horizontal view of a rustic wooden treehouse nestled in a snowy pine forest, warm amber light glowing from large windows, two people sipping cocoa looking out at the falling snow, cozy wool blankets on a deck, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "A modern luxury geodesic glamping tent in a cleared snowy field under starry skies, interior visible through clear panels showing a king-sized bed with plush white linens and a small fireplace, condensation on the outside glass, serene and peaceful atmosphere, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split image comparing a cozy snowy treehouse interior with a modern heated glamping tent in winter.",
   "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261228_024416.jpg"
+  "image_path": "generated_fb_posts/fb_viral_20261229_000739.jpg"
 }
