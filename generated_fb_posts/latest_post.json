@@ -1,20 +1,20 @@
 {
-  "niche": "Lake Freeze vs Alpine Peak",
+  "niche": "Diner vs Home Breakfast",
   "style": "split",
-  "banner_text": "STEEL OR SUMMIT?",
-  "caption": "Are team frozen lake or team alpine peak? Pick your perfect winter hideaway below. Which view makes your toes curl in the best way? \ud83c\udfd4\ufe0f\u2744\ufe0f\n\n#WinterVibes #NatureLovers #USAOutdoors #CozySeason #ThisOrThat #ScreenshotIt",
+  "banner_text": "WHICH BREAKFAST?",
+  "caption": "Are you team 'Classic County Diner' for that crispy bacon and bottomless coffee, or do you prefer a slow, cozy Sunday scramble in your own kitchen? Tell us which plate you'd grab on a snowy morning! \u2615\ufe0f\ud83e\udd5e\n\n#DinerLife #BreakfastLovers #CozyWinter #USAFood #ThisOrThat #SlowMornings",
   "hashtags": [
-    "#WinterVibes",
-    "#NatureLovers",
-    "#USAOutdoors",
-    "#CozySeason",
+    "#DinerLife",
+    "#BreakfastLovers",
+    "#CozyWinter",
+    "#USAFood",
     "#ThisOrThat",
-    "#ScreenshotIt"
+    "#SlowMornings"
   ],
-  "first_comment": "Be honest, which one would you pick for a two-day escape? Drop a 1 or 2! \ud83d\udc47",
-  "image_prompt_1": "Aerial view of a pristine frozen lake in Michigan surrounded by pine trees, ice fishing shacks with yellow lights, snow-covered ice surface, serene winter mood, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "Close-up view of a snowy mountain chalet balcony in Colorado overlooking a deep alpine valley, warm glowing windows, heavy snow accumulation on eaves, majestic peaks in background, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split screen of a Michigan frozen lake with shacks and a Colorado mountain chalet balcony.",
+  "first_comment": "What is the one breakfast item you absolutely cannot skip? \ud83d\udc47",
+  "image_prompt_1": "Interior of a vintage 1950s American diner booth with red vinyl seats, a stainless steel table holding a sizzling plate of sunny side up eggs, thick-cut bacon, and a large mug of black coffee, warm overhead neon lights reflecting on the chrome, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "Bright modern farmhouse kitchen interior with large windows showing snowy oak trees outside, a rustic wooden table set with a cast-iron skillet of fluffy scrambled eggs, golden buttermilk pancakes with maple syrup, and a ceramic mug of latte, soft morning light streaming in, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split screen comparing a classic red vinyl diner breakfast with bacon and eggs versus a cozy home kitchen scene with pancakes and scrambled eggs on a wooden table.",
   "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261230_032303.jpg"
+  "image_path": "generated_fb_posts/fb_viral_20261230_210719.jpg"
 }
