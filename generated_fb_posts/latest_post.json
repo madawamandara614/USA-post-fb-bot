@@ -1,20 +1,20 @@
 {
-  "niche": "Northwest Winter Glamping",
+  "niche": "Lake Freeze vs Alpine Peak",
   "style": "split",
-  "banner_text": "PINE OR CEDAR VIEW?",
-  "caption": "Bundling up for the weekend, where are you choosing to spend your cozy hours? Pick your perfect winter hideaway and tell us why it wins in the comments. \ud83c\udfd4\ufe0f\u2615\n\n#GlampingLife #WinterVibes #PacificNorthwest #CozyHome #USAFacebook #ThisOrThat",
+  "banner_text": "STEEL OR SUMMIT?",
+  "caption": "Are team frozen lake or team alpine peak? Pick your perfect winter hideaway below. Which view makes your toes curl in the best way? \ud83c\udfd4\ufe0f\u2744\ufe0f\n\n#WinterVibes #NatureLovers #USAOutdoors #CozySeason #ThisOrThat #ScreenshotIt",
   "hashtags": [
-    "#GlampingLife",
     "#WinterVibes",
-    "#PacificNorthwest",
-    "#CozyHome",
-    "#USAFacebook",
-    "#ThisOrThat"
+    "#NatureLovers",
+    "#USAOutdoors",
+    "#CozySeason",
+    "#ThisOrThat",
+    "#ScreenshotIt"
   ],
-  "first_comment": "Do you need a dedicated comfy chair or do you prefer lounging on the big rug with a blanket?",
-  "image_prompt_1": "Interior view of a rustic pine log glamping dome in Oregon, featuring a tall stone fireplace, thick white linens, and snow-covered pine trees visible through large panoramic windows. photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "Cozy corner of a silver fir cedar A-frame cabin in Washington, showcasing a heated stone wall, a vintage leather armchair, and frosted spruce branches outside the glass. photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split-screen showing two distinct cozy winter glamping interiors: a pine log dome and a cedar A-frame cabin.",
+  "first_comment": "Be honest, which one would you pick for a two-day escape? Drop a 1 or 2! \ud83d\udc47",
+  "image_prompt_1": "Aerial view of a pristine frozen lake in Michigan surrounded by pine trees, ice fishing shacks with yellow lights, snow-covered ice surface, serene winter mood, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "Close-up view of a snowy mountain chalet balcony in Colorado overlooking a deep alpine valley, warm glowing windows, heavy snow accumulation on eaves, majestic peaks in background, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split screen of a Michigan frozen lake with shacks and a Colorado mountain chalet balcony.",
   "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261229_214619.jpg"
+  "image_path": "generated_fb_posts/fb_viral_20261230_032303.jpg"
 }
