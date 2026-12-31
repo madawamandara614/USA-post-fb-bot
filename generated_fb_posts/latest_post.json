@@ -1,20 +1,20 @@
 {
-  "niche": "Vintage American Pickup Trucks",
+  "niche": "Classic American Diner Breakfasts",
   "style": "split",
-  "banner_text": "WHICH RIDE YOU TAKING?",
-  "caption": "Nothing beats cruising down a snowy country road in a classic American truck packed with holiday cheer. If you had to hop into one of these two vintage beauties for a weekend drive, which one are you picking?\n\n#VintageTrucks #ClassicTrucks #WinterDrive #AmericanHeritage #CozyVibes #ThisOrThat",
+  "banner_text": "WHICH BREAKFAST COMBO?",
+  "caption": "Nothing beats waking up on a crisp winter morning to a hearty breakfast at a local American diner. Are you going with the fluffy buttermilk pancakes or the loaded hashbrown skillet? \ud83e\udd5e\ud83c\udf73\n\n#DinerBreakfast #MorningFuel #ComfortFood #USALife #ThisOrThat #WeekendVibes",
   "hashtags": [
-    "#VintageTrucks",
-    "#ClassicTrucks",
-    "#WinterDrive",
-    "#AmericanHeritage",
-    "#CozyVibes",
-    "#ThisOrThat"
+    "#DinerBreakfast",
+    "#MorningFuel",
+    "#ComfortFood",
+    "#USALife",
+    "#ThisOrThat",
+    "#WeekendVibes"
   ],
-  "first_comment": "Are you taking the cherry red farm truck or the frosty forest green beauty? Let us know below!",
-  "image_prompt_1": "Split screen left side: A pristine vintage 1970s bright red Ford pickup truck parked in a snowy Vermont apple orchard, wooden stake bed filled with wrapped presents and freshly cut pine branches, soft winter snowfall, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "Split screen right side: A restored vintage 1960s forest green Chevrolet pickup truck parked outside a rustic Montana log cabin, dusted with fresh powder snow, glowing warm cabin lights in the background, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split screen showing two vintage American pickup trucks in snowy winter settings, one red and one green.",
+  "first_comment": "Drop a \ud83e\udd5e for the pancakes or a \ud83c\udf73 for the skillet in the comments!",
+  "image_prompt_1": "A classic retro American diner booth with a plate of golden fluffy buttermilk pancakes dripping with maple syrup and melting butter next to a steaming mug of black coffee, morning sunlight streaming through the window, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "A steaming hot cast-iron skillet loaded with crispy hashbrowns, melted cheddar cheese, sunny-side-up eggs, and crispy bacon served at a vintage counter in a classic American diner, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split-screen comparison showing a stack of fluffy pancakes on one side and a loaded cheesy hashbrown skillet on the other inside a classic American diner.",
   "ai_source": "gemini:gemini-3.5-flash-lite",
-  "image_path": "generated_fb_posts/fb_viral_20261231_033129.jpg"
+  "image_path": "generated_fb_posts/fb_viral_20261231_211535.jpg"
 }
