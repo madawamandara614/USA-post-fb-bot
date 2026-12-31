@@ -1,20 +1,20 @@
 {
-  "niche": "Diner vs Home Breakfast",
+  "niche": "Vintage American Pickup Trucks",
   "style": "split",
-  "banner_text": "WHICH BREAKFAST?",
-  "caption": "Are you team 'Classic County Diner' for that crispy bacon and bottomless coffee, or do you prefer a slow, cozy Sunday scramble in your own kitchen? Tell us which plate you'd grab on a snowy morning! \u2615\ufe0f\ud83e\udd5e\n\n#DinerLife #BreakfastLovers #CozyWinter #USAFood #ThisOrThat #SlowMornings",
+  "banner_text": "WHICH RIDE YOU TAKING?",
+  "caption": "Nothing beats cruising down a snowy country road in a classic American truck packed with holiday cheer. If you had to hop into one of these two vintage beauties for a weekend drive, which one are you picking?\n\n#VintageTrucks #ClassicTrucks #WinterDrive #AmericanHeritage #CozyVibes #ThisOrThat",
   "hashtags": [
-    "#DinerLife",
-    "#BreakfastLovers",
-    "#CozyWinter",
-    "#USAFood",
-    "#ThisOrThat",
-    "#SlowMornings"
+    "#VintageTrucks",
+    "#ClassicTrucks",
+    "#WinterDrive",
+    "#AmericanHeritage",
+    "#CozyVibes",
+    "#ThisOrThat"
   ],
-  "first_comment": "What is the one breakfast item you absolutely cannot skip? \ud83d\udc47",
-  "image_prompt_1": "Interior of a vintage 1950s American diner booth with red vinyl seats, a stainless steel table holding a sizzling plate of sunny side up eggs, thick-cut bacon, and a large mug of black coffee, warm overhead neon lights reflecting on the chrome, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "Bright modern farmhouse kitchen interior with large windows showing snowy oak trees outside, a rustic wooden table set with a cast-iron skillet of fluffy scrambled eggs, golden buttermilk pancakes with maple syrup, and a ceramic mug of latte, soft morning light streaming in, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split screen comparing a classic red vinyl diner breakfast with bacon and eggs versus a cozy home kitchen scene with pancakes and scrambled eggs on a wooden table.",
-  "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20261230_210719.jpg"
+  "first_comment": "Are you taking the cherry red farm truck or the frosty forest green beauty? Let us know below!",
+  "image_prompt_1": "Split screen left side: A pristine vintage 1970s bright red Ford pickup truck parked in a snowy Vermont apple orchard, wooden stake bed filled with wrapped presents and freshly cut pine branches, soft winter snowfall, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "Split screen right side: A restored vintage 1960s forest green Chevrolet pickup truck parked outside a rustic Montana log cabin, dusted with fresh powder snow, glowing warm cabin lights in the background, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split screen showing two vintage American pickup trucks in snowy winter settings, one red and one green.",
+  "ai_source": "gemini:gemini-3.5-flash-lite",
+  "image_path": "generated_fb_posts/fb_viral_20261231_033129.jpg"
 }
