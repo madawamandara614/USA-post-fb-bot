@@ -1,20 +1,20 @@
 {
-  "niche": "Classic American Diner Breakfasts",
+  "niche": "Holiday Porch & Sunroom Vibes",
   "style": "split",
-  "banner_text": "WHICH BREAKFAST COMBO?",
-  "caption": "Nothing beats waking up on a crisp winter morning to a hearty breakfast at a local American diner. Are you going with the fluffy buttermilk pancakes or the loaded hashbrown skillet? \ud83e\udd5e\ud83c\udf73\n\n#DinerBreakfast #MorningFuel #ComfortFood #USALife #ThisOrThat #WeekendVibes",
+  "banner_text": "PORCH OR WINDOW?",
+  "caption": "There\u2019s no cozier way to watch the snow fall. Do you prefer slow-swinging on a heated porch chair or snuggling in a glass-walled sunroom with a mug? Pick 1 or 2 below! \u2615\u2744\ufe0f\n\n#CozyWinter #SunroomLiving #AmericanFrontPorch #HolidayComfort #ThisOrThat #USAHolidays",
   "hashtags": [
-    "#DinerBreakfast",
-    "#MorningFuel",
-    "#ComfortFood",
-    "#USALife",
+    "#CozyWinter",
+    "#SunroomLiving",
+    "#AmericanFrontPorch",
+    "#HolidayComfort",
     "#ThisOrThat",
-    "#WeekendVibes"
+    "#USAHolidays"
   ],
-  "first_comment": "Drop a \ud83e\udd5e for the pancakes or a \ud83c\udf73 for the skillet in the comments!",
-  "image_prompt_1": "A classic retro American diner booth with a plate of golden fluffy buttermilk pancakes dripping with maple syrup and melting butter next to a steaming mug of black coffee, morning sunlight streaming through the window, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "A steaming hot cast-iron skillet loaded with crispy hashbrowns, melted cheddar cheese, sunny-side-up eggs, and crispy bacon served at a vintage counter in a classic American diner, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split-screen comparison showing a stack of fluffy pancakes on one side and a loaded cheesy hashbrown skillet on the other inside a classic American diner.",
-  "ai_source": "gemini:gemini-3.5-flash-lite",
-  "image_path": "generated_fb_posts/fb_viral_20261231_211535.jpg"
+  "first_comment": "What\u2019s the one drink you absolutely need in hand to make either spot perfect?",
+  "image_prompt_1": "A rustic wooden front porch in the Northeast US covered in fresh snow, featuring a teal Adirondack chair with a chunky knit blanket and a string of warm white fairy lights, a view of a bare maple tree, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "A bright interior view of a glass-walled sunroom in a New England farmhouse, featuring a wicker armchair with plaid cushions facing a snowy pine forest, a ceramic mug on a small side table, warm interior lamps glowing against the twilight, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Side-by-side comparison of a snowy front porch with an Adirondack chair and a cozy sunroom with a view of winter woods.",
+  "ai_source": "groq:qwen/qwen3.8-27b",
+  "image_path": "generated_fb_posts/fb_viral_20270101_033851.jpg"
 }
