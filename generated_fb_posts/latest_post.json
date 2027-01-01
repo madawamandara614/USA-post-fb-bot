@@ -1,20 +1,20 @@
 {
-  "niche": "Holiday Porch & Sunroom Vibes",
+  "niche": "Vermont Maple Lodge vs Maine Lighthouse Kitchen",
   "style": "split",
-  "banner_text": "PORCH OR WINDOW?",
-  "caption": "There\u2019s no cozier way to watch the snow fall. Do you prefer slow-swinging on a heated porch chair or snuggling in a glass-walled sunroom with a mug? Pick 1 or 2 below! \u2615\u2744\ufe0f\n\n#CozyWinter #SunroomLiving #AmericanFrontPorch #HolidayComfort #ThisOrThat #USAHolidays",
+  "banner_text": "WHICH COZY ESCAPE?",
+  "caption": "If you could trade the snow for a weekend, would you cozy up in a rustic Vermont maple lodge by the woodstove or a historic Maine coastal kitchen watching the waves? Tell us your pick in the comments! \ud83c\udfd4\ufe0f\ud83c\udf0a\n\n#WinterGetaway #CozyVibes #VermontLife #MaineCoast #CabinLife #ThisOrThat",
   "hashtags": [
-    "#CozyWinter",
-    "#SunroomLiving",
-    "#AmericanFrontPorch",
-    "#HolidayComfort",
-    "#ThisOrThat",
-    "#USAHolidays"
+    "#WinterGetaway",
+    "#CozyVibes",
+    "#VermontLife",
+    "#MaineCoast",
+    "#CabinLife",
+    "#ThisOrThat"
   ],
-  "first_comment": "What\u2019s the one drink you absolutely need in hand to make either spot perfect?",
-  "image_prompt_1": "A rustic wooden front porch in the Northeast US covered in fresh snow, featuring a teal Adirondack chair with a chunky knit blanket and a string of warm white fairy lights, a view of a bare maple tree, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "A bright interior view of a glass-walled sunroom in a New England farmhouse, featuring a wicker armchair with plaid cushions facing a snowy pine forest, a ceramic mug on a small side table, warm interior lamps glowing against the twilight, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Side-by-side comparison of a snowy front porch with an Adirondack chair and a cozy sunroom with a view of winter woods.",
-  "ai_source": "groq:qwen/qwen3.8-27b",
-  "image_path": "generated_fb_posts/fb_viral_20270101_033851.jpg"
+  "first_comment": "Are you taking the snowy mountain woods or the salty ocean breeze this weekend?",
+  "image_prompt_1": "Split screen style left side, rustic timber frame living room in a Vermont lodge with a roaring stone fireplace, steaming mugs of hot cider on a reclaimed wood coffee table, knitted blankets, snowy pine trees visible through large windows, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "Split screen style right side, charming historic coastal Maine kitchen with white beadboard walls, a large window overlooking a snowy rocky shoreline and crashing waves, a Dutch oven simmering on a vintage stove, warm pendant light, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split screen showing a cozy Vermont timber lodge living room with a stone fireplace on the left and a coastal Maine kitchen with ocean views on the right.",
+  "ai_source": "gemini:gemini-3.5-flash-lite",
+  "image_path": "generated_fb_posts/fb_viral_20270101_213856.jpg"
 }
