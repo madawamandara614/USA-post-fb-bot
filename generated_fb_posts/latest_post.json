@@ -1,20 +1,20 @@
 {
-  "niche": "Vermont Maple Lodge vs Maine Lighthouse Kitchen",
+  "niche": "Glamping Treehouse Stays",
   "style": "split",
-  "banner_text": "WHICH COZY ESCAPE?",
-  "caption": "If you could trade the snow for a weekend, would you cozy up in a rustic Vermont maple lodge by the woodstove or a historic Maine coastal kitchen watching the waves? Tell us your pick in the comments! \ud83c\udfd4\ufe0f\ud83c\udf0a\n\n#WinterGetaway #CozyVibes #VermontLife #MaineCoast #CabinLife #ThisOrThat",
+  "banner_text": "WHICH TREEHOUSE ESCAPE?",
+  "caption": "If you could trade the snow for a weekend up in the trees, which cozy getaway are you choosing first? Tell us your pick in the comments below! \ud83c\udf32\u2728\n\n#TreehouseLife #GlampingHub #CozyVibes #WeekendGetaway #WanderlustUSA #ThisOrThat",
   "hashtags": [
-    "#WinterGetaway",
+    "#TreehouseLife",
+    "#GlampingHub",
     "#CozyVibes",
-    "#VermontLife",
-    "#MaineCoast",
-    "#CabinLife",
+    "#WeekendGetaway",
+    "#WanderlustUSA",
     "#ThisOrThat"
   ],
-  "first_comment": "Are you taking the snowy mountain woods or the salty ocean breeze this weekend?",
-  "image_prompt_1": "Split screen style left side, rustic timber frame living room in a Vermont lodge with a roaring stone fireplace, steaming mugs of hot cider on a reclaimed wood coffee table, knitted blankets, snowy pine trees visible through large windows, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "image_prompt_2": "Split screen style right side, charming historic coastal Maine kitchen with white beadboard walls, a large window overlooking a snowy rocky shoreline and crashing waves, a Dutch oven simmering on a vintage stove, warm pendant light, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
-  "alt_text": "Split screen showing a cozy Vermont timber lodge living room with a stone fireplace on the left and a coastal Maine kitchen with ocean views on the right.",
+  "first_comment": "Are you taking the high suspension bridge or keeping your feet firmly on the ground?",
+  "image_prompt_1": "Split-screen photography, left side: a luxurious wooden treehouse cabin nestled among giant pine trees in Oregon, glowing warm string lights on the wrap-around deck, snowy forest floor, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "image_prompt_2": "Split-screen photography, right side: a modern geodesic dome glamping tent set high on a wooden platform in the Blue Ridge Mountains, cozy interior warm lighting spilling through the clear panoramic window, winter twilight sky, photorealistic editorial photography, natural golden lighting, sharp focus, no text, no watermark, no numbers",
+  "alt_text": "Split screen photo comparing a glowing wooden treehouse cabin in Oregon and a modern glass geodesic glamping dome in the Blue Ridge Mountains.",
   "ai_source": "gemini:gemini-3.5-flash-lite",
-  "image_path": "generated_fb_posts/fb_viral_20270101_213856.jpg"
+  "image_path": "generated_fb_posts/fb_viral_20270102_031405.jpg"
 }
